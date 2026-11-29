@@ -379,7 +379,7 @@
     {
      "id": 555104,
      "data": "2026-11-29T19:00:00Z",
-     "status": "IN_PLAY",
+     "status": "FINISHED",
      "rodada": 37,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -401,7 +401,7 @@
     {
      "id": 555109,
      "data": "2026-11-29T19:00:00Z",
-     "status": "IN_PLAY",
+     "status": "FINISHED",
      "rodada": 37,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -416,14 +416,14 @@
       "sigla": "SAN",
       "escudo": "https://crests.football-data.org/6685.png"
      },
-     "gols_casa": 1,
+     "gols_casa": 2,
      "gols_fora": 3,
      "liga": "BSA"
     },
     {
      "id": 555106,
      "data": "2026-11-29T21:30:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "rodada": 37,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -438,14 +438,14 @@
       "sigla": "RBB",
       "escudo": "https://crests.football-data.org/4286.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 1,
+     "gols_fora": 0,
      "liga": "BSA"
     },
     {
      "id": 555103,
      "data": "2026-11-29T21:30:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "rodada": 37,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -460,14 +460,14 @@
       "sigla": "FBP",
       "escudo": "https://crests.football-data.org/1767.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 3,
+     "gols_fora": 1,
      "liga": "BSA"
     },
     {
      "id": 555107,
      "data": "2026-11-29T21:30:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "rodada": 37,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -482,14 +482,14 @@
       "sigla": "CAP",
       "escudo": "https://crests.football-data.org/1768.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 2,
+     "gols_fora": 0,
      "liga": "BSA"
     },
     {
      "id": 555100,
      "data": "2026-11-29T22:30:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "rodada": 37,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -504,8 +504,8 @@
       "sigla": "VAS",
       "escudo": "https://crests.football-data.org/1780.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 0,
+     "gols_fora": 0,
      "liga": "BSA"
     },
     {
@@ -2522,7 +2522,7 @@
     {
      "id": 564764,
      "data": "2026-11-29T20:00:00Z",
-     "status": "IN_PLAY",
+     "status": "FINISHED",
      "rodada": 14,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -2537,8 +2537,8 @@
       "sigla": "SEV",
       "escudo": "https://crests.football-data.org/559.png"
      },
-     "gols_casa": 0,
-     "gols_fora": 2,
+     "gols_casa": 2,
+     "gols_fora": 4,
      "liga": "PD"
     },
     {
@@ -3098,7 +3098,7 @@
     {
      "id": 558511,
      "data": "2026-11-29T19:45:00Z",
-     "status": "IN_PLAY",
+     "status": "FINISHED",
      "rodada": 13,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -3113,7 +3113,7 @@
       "sigla": "JUV",
       "escudo": "https://crests.football-data.org/109.png"
      },
-     "gols_casa": 1,
+     "gols_casa": 3,
      "gols_fora": 0,
      "liga": "SA"
     },
@@ -4146,7 +4146,7 @@
     {
      "id": 559615,
      "data": "2026-11-29T19:45:00Z",
-     "status": "IN_PLAY",
+     "status": "FINISHED",
      "rodada": 12,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -4162,7 +4162,7 @@
       "escudo": "https://crests.football-data.org/548.png"
      },
      "gols_casa": 1,
-     "gols_fora": 1,
+     "gols_fora": 3,
      "liga": "FL1"
     },
     {
@@ -4194,24 +4194,6 @@
   "nome": "Flamengo",
   "proximos": [
    {
-    "id": "401841333",
-    "data": "2026-11-29T19:00Z",
-    "competicao": "Brasileirão",
-    "estado": "in",
-    "detalhe": "90'",
-    "local": "Couto Pereira",
-    "casa": {
-     "nome": "Coritiba",
-     "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/3456.png",
-     "gols": "2"
-    },
-    "fora": {
-     "nome": "Flamengo",
-     "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/819.png",
-     "gols": "2"
-    }
-   },
-   {
     "id": "401841341",
     "data": "2026-12-03T00:30Z",
     "competicao": "Brasileirão",
@@ -4231,6 +4213,24 @@
    }
   ],
   "ultimos": [
+   {
+    "id": "401841333",
+    "data": "2026-11-29T19:00Z",
+    "competicao": "Brasileirão",
+    "estado": "post",
+    "detalhe": "FT",
+    "local": "Couto Pereira",
+    "casa": {
+     "nome": "Coritiba",
+     "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/3456.png",
+     "gols": "2"
+    },
+    "fora": {
+     "nome": "Flamengo",
+     "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/819.png",
+     "gols": "2"
+    }
+   },
    {
     "id": "401841322",
     "data": "2026-11-21T19:30Z",
@@ -4302,26 +4302,8 @@
      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/819.png",
      "gols": "4"
     }
-   },
-   {
-    "id": "401841286",
-    "data": "2026-10-26T23:00Z",
-    "competicao": "Brasileirão",
-    "estado": "post",
-    "detalhe": "FT",
-    "local": "Estadio do Maracana",
-    "casa": {
-     "nome": "Flamengo",
-     "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/819.png",
-     "gols": "3"
-    },
-    "fora": {
-     "nome": "Atlético-MG",
-     "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/7632.png",
-     "gols": "2"
-    }
    }
   ]
  },
- "atualizado_em": "2026-11-29T20:58:11.786600+00:00"
+ "atualizado_em": "2026-11-29T22:51:07.731165+00:00"
 }
