@@ -379,7 +379,7 @@
     {
      "id": 555101,
      "data": "2026-11-29T00:00:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 37,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -394,8 +394,8 @@
       "sigla": "BAH",
       "escudo": "https://crests.football-data.org/1777.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 1,
+     "gols_fora": 2,
      "liga": "BSA"
     },
     {
@@ -1903,7 +1903,7 @@
     {
      "id": 560656,
      "data": "2026-11-29T12:00:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 12,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1918,14 +1918,14 @@
       "sigla": "LIV",
       "escudo": "https://crests.football-data.org/64.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 1,
+     "gols_fora": 1,
      "liga": "PL"
     },
     {
      "id": 560659,
      "data": "2026-11-29T14:05:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 12,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1940,14 +1940,14 @@
       "sigla": "NEW",
       "escudo": "https://crests.football-data.org/67.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 0,
+     "gols_fora": 1,
      "liga": "PL"
     },
     {
      "id": 560661,
      "data": "2026-11-29T14:05:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 12,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1962,14 +1962,14 @@
       "sigla": "HUL",
       "escudo": "https://crests.football-data.org/322.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 2,
+     "gols_fora": 3,
      "liga": "PL"
     },
     {
      "id": 560657,
      "data": "2026-11-29T14:05:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 12,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1984,14 +1984,14 @@
       "sigla": "BOU",
       "escudo": "https://crests.football-data.org/bournemouth.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 1,
+     "gols_fora": 2,
      "liga": "PL"
     },
     {
      "id": 560660,
      "data": "2026-11-29T14:05:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 12,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -2006,8 +2006,8 @@
       "sigla": "TOT",
       "escudo": "https://crests.football-data.org/73.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 0,
+     "gols_fora": 2,
      "liga": "PL"
     },
     {
@@ -2677,7 +2677,7 @@
     {
      "id": 564761,
      "data": "2026-11-29T13:00:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 14,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -2692,14 +2692,14 @@
       "sigla": "OSA",
       "escudo": "https://crests.football-data.org/79.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 1,
+     "gols_fora": 1,
      "liga": "PD"
     },
     {
      "id": 564766,
      "data": "2026-11-29T15:15:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "rodada": 14,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -2714,8 +2714,8 @@
       "sigla": "FCB",
       "escudo": "https://crests.football-data.org/81.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 1,
+     "gols_fora": 2,
      "liga": "PD"
     },
     {
@@ -3231,7 +3231,7 @@
     {
      "id": 558517,
      "data": "2026-11-29T11:30:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 13,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -3246,14 +3246,14 @@
       "sigla": "FIO",
       "escudo": "https://crests.football-data.org/99.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 1,
+     "gols_fora": 0,
      "liga": "SA"
     },
     {
      "id": 558509,
      "data": "2026-11-29T14:00:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 13,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -3268,8 +3268,8 @@
       "sigla": "NAP",
       "escudo": "https://crests.football-data.org/113.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 0,
+     "gols_fora": 0,
      "liga": "SA"
     },
     {
@@ -3777,7 +3777,7 @@
     {
      "id": 565873,
      "data": "2026-11-29T14:30:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "rodada": 11,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -3792,8 +3792,8 @@
       "sigla": "RBL",
       "escudo": "https://crests.football-data.org/721.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 2,
+     "gols_fora": 2,
      "liga": "BL1"
     },
     {
@@ -4257,7 +4257,7 @@
     {
      "id": 559619,
      "data": "2026-11-29T14:00:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 12,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -4272,14 +4272,14 @@
       "sigla": "MAR",
       "escudo": "https://crests.football-data.org/516.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 0,
+     "gols_fora": 2,
      "liga": "FL1"
     },
     {
      "id": 559618,
      "data": "2026-11-29T16:15:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "rodada": 12,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -4294,8 +4294,8 @@
       "sigla": "REN",
       "escudo": "https://crests.football-data.org/529.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 1,
+     "gols_fora": 0,
      "liga": "FL1"
     },
     {
@@ -4456,5 +4456,5 @@
    }
   ]
  },
- "atualizado_em": "2026-11-28T23:57:12.784989+00:00"
+ "atualizado_em": "2026-11-29T16:28:40.821185+00:00"
 }
