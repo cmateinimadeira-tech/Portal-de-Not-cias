@@ -2589,7 +2589,7 @@
     {
      "id": 564770,
      "data": "2026-12-04T20:00:00Z",
-     "status": "IN_PLAY",
+     "status": "TIMED",
      "rodada": 15,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -2604,8 +2604,8 @@
       "sigla": "ESP",
       "escudo": "https://crests.football-data.org/80.png"
      },
-     "gols_casa": 1,
-     "gols_fora": 1,
+     "gols_casa": null,
+     "gols_fora": null,
      "liga": "PD"
     },
     {
@@ -3143,7 +3143,7 @@
     {
      "id": 558502,
      "data": "2026-12-04T19:45:00Z",
-     "status": "IN_PLAY",
+     "status": "TIMED",
      "rodada": 14,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -3158,8 +3158,8 @@
       "sigla": "ROM",
       "escudo": "https://crests.football-data.org/100.png"
      },
-     "gols_casa": 1,
-     "gols_fora": 0,
+     "gols_casa": null,
+     "gols_fora": null,
      "liga": "SA"
     },
     {
@@ -3645,7 +3645,7 @@
     {
      "id": 565882,
      "data": "2026-12-04T19:30:00Z",
-     "status": "IN_PLAY",
+     "status": "TIMED",
      "rodada": 12,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -3660,8 +3660,8 @@
       "sigla": "SCP",
       "escudo": "https://crests.football-data.org/29.png"
      },
-     "gols_casa": 1,
-     "gols_fora": 0,
+     "gols_casa": null,
+     "gols_fora": null,
      "liga": "BL1"
     },
     {
@@ -4125,7 +4125,7 @@
     {
      "id": 559609,
      "data": "2026-12-04T19:45:00Z",
-     "status": "IN_PLAY",
+     "status": "TIMED",
      "rodada": 13,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -4140,8 +4140,8 @@
       "sigla": "PSG",
       "escudo": "https://crests.football-data.org/524.png"
      },
-     "gols_casa": 0,
-     "gols_fora": 2,
+     "gols_casa": null,
+     "gols_fora": null,
      "liga": "FL1"
     },
     {
@@ -4419,5 +4419,5 @@
    }
   ]
  },
- "atualizado_em": "2026-12-04T21:14:11.216337+00:00"
+ "atualizado_em": "2026-12-04T21:58:28.298213+00:00"
 }
