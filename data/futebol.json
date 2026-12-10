@@ -817,7 +817,7 @@
        "time": {
         "id": 10233,
         "nome": "Sabah FK",
-        "sigla": "SAB",
+        "sigla": null,
         "escudo": "https://crests.football-data.org/10233.png"
        },
        "pj": 6,
@@ -1062,7 +1062,7 @@
     {
      "id": 575423,
      "data": "2026-12-09T17:45:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 6,
      "fase": "LEAGUE_STAGE",
      "casa": {
@@ -1077,14 +1077,14 @@
       "sigla": "SHD",
       "escudo": "https://crests.football-data.org/1887.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 0,
+     "gols_fora": 3,
      "liga": "CL"
     },
     {
      "id": 575422,
      "data": "2026-12-09T17:45:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 6,
      "fase": "LEAGUE_STAGE",
      "casa": {
@@ -1099,14 +1099,14 @@
       "sigla": "COM",
       "escudo": "https://crests.football-data.org/7397.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 0,
+     "gols_fora": 0,
      "liga": "CL"
     },
     {
      "id": 575317,
      "data": "2026-12-09T20:00:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 6,
      "fase": "LEAGUE_STAGE",
      "casa": {
@@ -1121,14 +1121,14 @@
       "sigla": "FEN",
       "escudo": "https://crests.football-data.org/613.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 2,
+     "gols_fora": 2,
      "liga": "CL"
     },
     {
      "id": 575286,
      "data": "2026-12-09T20:00:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 6,
      "fase": "LEAGUE_STAGE",
      "casa": {
@@ -1143,14 +1143,14 @@
       "sigla": "INT",
       "escudo": "https://crests.football-data.org/108.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 2,
+     "gols_fora": 1,
      "liga": "CL"
     },
     {
      "id": 575295,
      "data": "2026-12-09T20:00:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 6,
      "fase": "LEAGUE_STAGE",
      "casa": {
@@ -1165,14 +1165,14 @@
       "sigla": "FCP",
       "escudo": "https://crests.football-data.org/503.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 1,
+     "gols_fora": 2,
      "liga": "CL"
     },
     {
      "id": 575315,
      "data": "2026-12-09T20:00:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 6,
      "fase": "LEAGUE_STAGE",
      "casa": {
@@ -1187,14 +1187,14 @@
       "sigla": "FK",
       "escudo": "https://crests.football-data.org/5721.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 4,
+     "gols_fora": 0,
      "liga": "CL"
     },
     {
      "id": 575280,
      "data": "2026-12-09T20:00:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 6,
      "fase": "LEAGUE_STAGE",
      "casa": {
@@ -1209,14 +1209,14 @@
       "sigla": "RMA",
       "escudo": "https://crests.football-data.org/86.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 2,
+     "gols_fora": 4,
      "liga": "CL"
     },
     {
      "id": 575322,
      "data": "2026-12-09T20:00:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 6,
      "fase": "LEAGUE_STAGE",
      "casa": {
@@ -1231,14 +1231,14 @@
       "sigla": "LIL",
       "escudo": "https://crests.football-data.org/521.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 0,
+     "gols_fora": 1,
      "liga": "CL"
     },
     {
      "id": 575290,
      "data": "2026-12-09T20:00:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 6,
      "fase": "LEAGUE_STAGE",
      "casa": {
@@ -1253,8 +1253,8 @@
       "sigla": "ATL",
       "escudo": "https://crests.football-data.org/78.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 1,
+     "gols_fora": 1,
      "liga": "CL"
     }
    ]
@@ -1570,226 +1570,6 @@
    ],
    "jogos": [
     {
-     "id": 560676,
-     "data": "2026-12-05T12:30:00Z",
-     "status": "FINISHED",
-     "rodada": 14,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 61,
-      "nome": "Chelsea",
-      "sigla": "CHE",
-      "escudo": "https://crests.football-data.org/61.png"
-     },
-     "fora": {
-      "id": 64,
-      "nome": "Liverpool",
-      "sigla": "LIV",
-      "escudo": "https://crests.football-data.org/64.png"
-     },
-     "gols_casa": 3,
-     "gols_fora": 0,
-     "liga": "PL"
-    },
-    {
-     "id": 560678,
-     "data": "2026-12-05T15:00:00Z",
-     "status": "FINISHED",
-     "rodada": 14,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 1044,
-      "nome": "Bournemouth",
-      "sigla": "BOU",
-      "escudo": "https://crests.football-data.org/bournemouth.png"
-     },
-     "fora": {
-      "id": 322,
-      "nome": "Hull City",
-      "sigla": "HUL",
-      "escudo": "https://crests.football-data.org/322.png"
-     },
-     "gols_casa": 0,
-     "gols_fora": 2,
-     "liga": "PL"
-    },
-    {
-     "id": 560674,
-     "data": "2026-12-05T15:00:00Z",
-     "status": "FINISHED",
-     "rodada": 14,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 341,
-      "nome": "Leeds United",
-      "sigla": "LEE",
-      "escudo": "https://crests.football-data.org/341.png"
-     },
-     "fora": {
-      "id": 349,
-      "nome": "Ipswich Town",
-      "sigla": "IPS",
-      "escudo": "https://crests.football-data.org/349.png"
-     },
-     "gols_casa": 2,
-     "gols_fora": 1,
-     "liga": "PL"
-    },
-    {
-     "id": 560679,
-     "data": "2026-12-05T15:00:00Z",
-     "status": "FINISHED",
-     "rodada": 14,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 58,
-      "nome": "Aston Villa",
-      "sigla": "AVL",
-      "escudo": "https://crests.football-data.org/58.png"
-     },
-     "fora": {
-      "id": 354,
-      "nome": "Crystal Palace",
-      "sigla": "CRY",
-      "escudo": "https://crests.football-data.org/354.png"
-     },
-     "gols_casa": 3,
-     "gols_fora": 3,
-     "liga": "PL"
-    },
-    {
-     "id": 560673,
-     "data": "2026-12-05T16:35:00Z",
-     "status": "FINISHED",
-     "rodada": 14,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 66,
-      "nome": "Man United",
-      "sigla": "MUN",
-      "escudo": "https://crests.football-data.org/66.png"
-     },
-     "fora": {
-      "id": 1076,
-      "nome": "Coventry City",
-      "sigla": "COV",
-      "escudo": "https://crests.football-data.org/1076.png"
-     },
-     "gols_casa": 3,
-     "gols_fora": 1,
-     "liga": "PL"
-    },
-    {
-     "id": 560680,
-     "data": "2026-12-05T17:30:00Z",
-     "status": "FINISHED",
-     "rodada": 14,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 351,
-      "nome": "Nottingham",
-      "sigla": "NOT",
-      "escudo": "https://crests.football-data.org/351.png"
-     },
-     "fora": {
-      "id": 397,
-      "nome": "Brighton Hove",
-      "sigla": "BHA",
-      "escudo": "https://crests.football-data.org/397.png"
-     },
-     "gols_casa": 0,
-     "gols_fora": 0,
-     "liga": "PL"
-    },
-    {
-     "id": 560677,
-     "data": "2026-12-05T20:00:00Z",
-     "status": "FINISHED",
-     "rodada": 14,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 402,
-      "nome": "Brentford",
-      "sigla": "BRE",
-      "escudo": "https://crests.football-data.org/402.png"
-     },
-     "fora": {
-      "id": 65,
-      "nome": "Man City",
-      "sigla": "MCI",
-      "escudo": "https://crests.football-data.org/65.png"
-     },
-     "gols_casa": 1,
-     "gols_fora": 1,
-     "liga": "PL"
-    },
-    {
-     "id": 560675,
-     "data": "2026-12-06T14:00:00Z",
-     "status": "FINISHED",
-     "rodada": 14,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 67,
-      "nome": "Newcastle",
-      "sigla": "NEW",
-      "escudo": "https://crests.football-data.org/67.png"
-     },
-     "fora": {
-      "id": 71,
-      "nome": "Sunderland",
-      "sigla": "SUN",
-      "escudo": "https://crests.football-data.org/71.png"
-     },
-     "gols_casa": 0,
-     "gols_fora": 1,
-     "liga": "PL"
-    },
-    {
-     "id": 560681,
-     "data": "2026-12-06T14:00:00Z",
-     "status": "FINISHED",
-     "rodada": 14,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 62,
-      "nome": "Everton",
-      "sigla": "EVE",
-      "escudo": "https://crests.football-data.org/62.png"
-     },
-     "fora": {
-      "id": 63,
-      "nome": "Fulham",
-      "sigla": "FUL",
-      "escudo": "https://crests.football-data.org/63.png"
-     },
-     "gols_casa": 2,
-     "gols_fora": 2,
-     "liga": "PL"
-    },
-    {
-     "id": 560672,
-     "data": "2026-12-06T16:30:00Z",
-     "status": "FINISHED",
-     "rodada": 14,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 73,
-      "nome": "Tottenham",
-      "sigla": "TOT",
-      "escudo": "https://crests.football-data.org/73.png"
-     },
-     "fora": {
-      "id": 57,
-      "nome": "Arsenal",
-      "sigla": "ARS",
-      "escudo": "https://crests.football-data.org/57.png"
-     },
-     "gols_casa": 1,
-     "gols_fora": 1,
-     "liga": "PL"
-    },
-    {
      "id": 560691,
      "data": "2026-12-12T15:00:00Z",
      "status": "TIMED",
@@ -1878,28 +1658,6 @@
      "liga": "PL"
     },
     {
-     "id": 560682,
-     "data": "2026-12-13T14:00:00Z",
-     "status": "TIMED",
-     "rodada": 15,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 71,
-      "nome": "Sunderland",
-      "sigla": "SUN",
-      "escudo": "https://crests.football-data.org/71.png"
-     },
-     "fora": {
-      "id": 351,
-      "nome": "Nottingham",
-      "sigla": "NOT",
-      "escudo": "https://crests.football-data.org/351.png"
-     },
-     "gols_casa": null,
-     "gols_fora": null,
-     "liga": "PL"
-    },
-    {
      "id": 560685,
      "data": "2026-12-13T14:00:00Z",
      "status": "TIMED",
@@ -1916,6 +1674,28 @@
       "nome": "Everton",
       "sigla": "EVE",
       "escudo": "https://crests.football-data.org/62.png"
+     },
+     "gols_casa": null,
+     "gols_fora": null,
+     "liga": "PL"
+    },
+    {
+     "id": 560682,
+     "data": "2026-12-13T14:00:00Z",
+     "status": "TIMED",
+     "rodada": 15,
+     "fase": "REGULAR_SEASON",
+     "casa": {
+      "id": 71,
+      "nome": "Sunderland",
+      "sigla": "SUN",
+      "escudo": "https://crests.football-data.org/71.png"
+     },
+     "fora": {
+      "id": 351,
+      "nome": "Nottingham",
+      "sigla": "NOT",
+      "escudo": "https://crests.football-data.org/351.png"
      },
      "gols_casa": null,
      "gols_fora": null,
@@ -1982,6 +1762,28 @@
       "nome": "Man United",
       "sigla": "MUN",
       "escudo": "https://crests.football-data.org/66.png"
+     },
+     "gols_casa": null,
+     "gols_fora": null,
+     "liga": "PL"
+    },
+    {
+     "id": 560684,
+     "data": "2026-12-14T20:00:00Z",
+     "status": "TIMED",
+     "rodada": 15,
+     "fase": "REGULAR_SEASON",
+     "casa": {
+      "id": 322,
+      "nome": "Hull City",
+      "sigla": "HUL",
+      "escudo": "https://crests.football-data.org/322.png"
+     },
+     "fora": {
+      "id": 73,
+      "nome": "Tottenham",
+      "sigla": "TOT",
+      "escudo": "https://crests.football-data.org/73.png"
      },
      "gols_casa": null,
      "gols_fora": null,
@@ -2073,6 +1875,21 @@
       {
        "pos": 6,
        "time": {
+        "id": 77,
+        "nome": "Athletic",
+        "sigla": "ATH",
+        "escudo": "https://crests.football-data.org/77.png"
+       },
+       "pj": 15,
+       "v": 6,
+       "e": 5,
+       "d": 4,
+       "sg": 9,
+       "pts": 23
+      },
+      {
+       "pos": 7,
+       "time": {
         "id": 92,
         "nome": "Real Sociedad",
         "sigla": "RSO",
@@ -2086,7 +1903,7 @@
        "pts": 22
       },
       {
-       "pos": 7,
+       "pos": 8,
        "time": {
         "id": 94,
         "nome": "Villarreal",
@@ -2099,21 +1916,6 @@
        "d": 6,
        "sg": 4,
        "pts": 21
-      },
-      {
-       "pos": 8,
-       "time": {
-        "id": 77,
-        "nome": "Athletic",
-        "sigla": "ATH",
-        "escudo": "https://crests.football-data.org/77.png"
-       },
-       "pj": 14,
-       "v": 5,
-       "e": 5,
-       "d": 4,
-       "sg": 4,
-       "pts": 20
       },
       {
        "pos": 9,
@@ -2183,11 +1985,11 @@
         "sigla": "RAY",
         "escudo": "https://crests.football-data.org/87.png"
        },
-       "pj": 14,
+       "pj": 15,
        "v": 5,
        "e": 3,
-       "d": 6,
-       "sg": -5,
+       "d": 7,
+       "sg": -10,
        "pts": 18
       },
       {
@@ -2300,182 +2102,6 @@
    ],
    "jogos": [
     {
-     "id": 564772,
-     "data": "2026-12-05T13:00:00Z",
-     "status": "FINISHED",
-     "rodada": 15,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 5335,
-      "nome": "Santander",
-      "sigla": "SAN",
-      "escudo": "https://crests.football-data.org/5335.png"
-     },
-     "fora": {
-      "id": 560,
-      "nome": "Deportivo",
-      "sigla": "DEP",
-      "escudo": "https://crests.football-data.org/560.png"
-     },
-     "gols_casa": 1,
-     "gols_fora": 2,
-     "liga": "PD"
-    },
-    {
-     "id": 564777,
-     "data": "2026-12-05T15:15:00Z",
-     "status": "FINISHED",
-     "rodada": 15,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 87,
-      "nome": "Rayo Vallecano",
-      "sigla": "RAY",
-      "escudo": "https://crests.football-data.org/87.png"
-     },
-     "fora": {
-      "id": 88,
-      "nome": "Levante",
-      "sigla": "LEV",
-      "escudo": "https://crests.football-data.org/88.png"
-     },
-     "gols_casa": 2,
-     "gols_fora": 1,
-     "liga": "PD"
-    },
-    {
-     "id": 564776,
-     "data": "2026-12-05T17:30:00Z",
-     "status": "FINISHED",
-     "rodada": 15,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 94,
-      "nome": "Villarreal",
-      "sigla": "VIL",
-      "escudo": "https://crests.football-data.org/94.png"
-     },
-     "fora": {
-      "id": 92,
-      "nome": "Real Sociedad",
-      "sigla": "RSO",
-      "escudo": "https://crests.football-data.org/92.png"
-     },
-     "gols_casa": 3,
-     "gols_fora": 1,
-     "liga": "PD"
-    },
-    {
-     "id": 564773,
-     "data": "2026-12-05T20:00:00Z",
-     "status": "FINISHED",
-     "rodada": 15,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 81,
-      "nome": "Barça",
-      "sigla": "FCB",
-      "escudo": "https://crests.football-data.org/81.png"
-     },
-     "fora": {
-      "id": 558,
-      "nome": "Celta",
-      "sigla": "CEL",
-      "escudo": "https://crests.football-data.org/558.png"
-     },
-     "gols_casa": 4,
-     "gols_fora": 1,
-     "liga": "PD"
-    },
-    {
-     "id": 564768,
-     "data": "2026-12-06T13:00:00Z",
-     "status": "FINISHED",
-     "rodada": 15,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 79,
-      "nome": "Osasuna",
-      "sigla": "OSA",
-      "escudo": "https://crests.football-data.org/79.png"
-     },
-     "fora": {
-      "id": 285,
-      "nome": "Elche",
-      "sigla": "ELC",
-      "escudo": "https://crests.football-data.org/285.png"
-     },
-     "gols_casa": 2,
-     "gols_fora": 0,
-     "liga": "PD"
-    },
-    {
-     "id": 564775,
-     "data": "2026-12-06T15:15:00Z",
-     "status": "FINISHED",
-     "rodada": 15,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 77,
-      "nome": "Athletic",
-      "sigla": "ATH",
-      "escudo": "https://crests.football-data.org/77.png"
-     },
-     "fora": {
-      "id": 86,
-      "nome": "Real Madrid",
-      "sigla": "RMA",
-      "escudo": "https://crests.football-data.org/86.png"
-     },
-     "gols_casa": 1,
-     "gols_fora": 1,
-     "liga": "PD"
-    },
-    {
-     "id": 564774,
-     "data": "2026-12-06T17:30:00Z",
-     "status": "FINISHED",
-     "rodada": 15,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 82,
-      "nome": "Getafe",
-      "sigla": "GET",
-      "escudo": "https://crests.football-data.org/82.png"
-     },
-     "fora": {
-      "id": 95,
-      "nome": "Valencia",
-      "sigla": "VAL",
-      "escudo": "https://crests.football-data.org/95.png"
-     },
-     "gols_casa": 0,
-     "gols_fora": 3,
-     "liga": "PD"
-    },
-    {
-     "id": 564771,
-     "data": "2026-12-06T20:00:00Z",
-     "status": "FINISHED",
-     "rodada": 15,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 78,
-      "nome": "Atleti",
-      "sigla": "ATL",
-      "escudo": "https://crests.football-data.org/78.png"
-     },
-     "fora": {
-      "id": 90,
-      "nome": "Real Betis",
-      "sigla": "BET",
-      "escudo": "https://crests.football-data.org/90.png"
-     },
-     "gols_casa": 5,
-     "gols_fora": 6,
-     "liga": "PD"
-    },
-    {
      "id": 564769,
      "data": "2026-12-07T20:00:00Z",
      "status": "FINISHED",
@@ -2500,7 +2126,7 @@
     {
      "id": 564698,
      "data": "2026-12-09T19:00:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 8,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -2516,7 +2142,7 @@
       "escudo": "https://crests.football-data.org/77.png"
      },
      "gols_casa": 0,
-     "gols_fora": 0,
+     "gols_fora": 5,
      "liga": "PD"
     },
     {
@@ -2712,6 +2338,28 @@
       "nome": "Osasuna",
       "sigla": "OSA",
       "escudo": "https://crests.football-data.org/79.png"
+     },
+     "gols_casa": null,
+     "gols_fora": null,
+     "liga": "PD"
+    },
+    {
+     "id": 564778,
+     "data": "2026-12-14T20:00:00Z",
+     "status": "TIMED",
+     "rodada": 16,
+     "fase": "REGULAR_SEASON",
+     "casa": {
+      "id": 80,
+      "nome": "Espanyol",
+      "sigla": "ESP",
+      "escudo": "https://crests.football-data.org/80.png"
+     },
+     "fora": {
+      "id": 558,
+      "nome": "Celta",
+      "sigla": "CEL",
+      "escudo": "https://crests.football-data.org/558.png"
      },
      "gols_casa": null,
      "gols_fora": null,
@@ -3030,160 +2678,6 @@
    ],
    "jogos": [
     {
-     "id": 558507,
-     "data": "2026-12-05T14:00:00Z",
-     "status": "FINISHED",
-     "rodada": 14,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 5911,
-      "nome": "Monza",
-      "sigla": "MON",
-      "escudo": "https://crests.football-data.org/5911.png"
-     },
-     "fora": {
-      "id": 7397,
-      "nome": "Como 1907",
-      "sigla": "COM",
-      "escudo": "https://crests.football-data.org/7397.png"
-     },
-     "gols_casa": 2,
-     "gols_fora": 0,
-     "liga": "SA"
-    },
-    {
-     "id": 558501,
-     "data": "2026-12-05T17:00:00Z",
-     "status": "FINISHED",
-     "rodada": 14,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 470,
-      "nome": "Frosinone",
-      "sigla": "FRO",
-      "escudo": "https://crests.football-data.org/470.png"
-     },
-     "fora": {
-      "id": 108,
-      "nome": "Inter",
-      "sigla": "INT",
-      "escudo": "https://crests.football-data.org/108.png"
-     },
-     "gols_casa": 4,
-     "gols_fora": 4,
-     "liga": "SA"
-    },
-    {
-     "id": 558508,
-     "data": "2026-12-05T19:45:00Z",
-     "status": "FINISHED",
-     "rodada": 14,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 113,
-      "nome": "Napoli",
-      "sigla": "NAP",
-      "escudo": "https://crests.football-data.org/113.png"
-     },
-     "fora": {
-      "id": 5890,
-      "nome": "Lecce",
-      "sigla": "USL",
-      "escudo": "https://crests.football-data.org/5890.png"
-     },
-     "gols_casa": 0,
-     "gols_fora": 1,
-     "liga": "SA"
-    },
-    {
-     "id": 558499,
-     "data": "2026-12-06T11:30:00Z",
-     "status": "FINISHED",
-     "rodada": 14,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 107,
-      "nome": "Genoa",
-      "sigla": "GEN",
-      "escudo": "https://crests.football-data.org/107.png"
-     },
-     "fora": {
-      "id": 586,
-      "nome": "Torino",
-      "sigla": "TOR",
-      "escudo": "https://crests.football-data.org/586.png"
-     },
-     "gols_casa": 2,
-     "gols_fora": 2,
-     "liga": "SA"
-    },
-    {
-     "id": 558504,
-     "data": "2026-12-06T14:00:00Z",
-     "status": "FINISHED",
-     "rodada": 14,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 110,
-      "nome": "Lazio",
-      "sigla": "LAZ",
-      "escudo": "https://crests.football-data.org/110.png"
-     },
-     "fora": {
-      "id": 102,
-      "nome": "Atalanta",
-      "sigla": "ATA",
-      "escudo": "https://crests.football-data.org/102.png"
-     },
-     "gols_casa": 2,
-     "gols_fora": 2,
-     "liga": "SA"
-    },
-    {
-     "id": 558500,
-     "data": "2026-12-06T17:00:00Z",
-     "status": "FINISHED",
-     "rodada": 14,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 109,
-      "nome": "Juventus",
-      "sigla": "JUV",
-      "escudo": "https://crests.football-data.org/109.png"
-     },
-     "fora": {
-      "id": 115,
-      "nome": "Udinese",
-      "sigla": "UDI",
-      "escudo": "https://crests.football-data.org/115.png"
-     },
-     "gols_casa": 4,
-     "gols_fora": 0,
-     "liga": "SA"
-    },
-    {
-     "id": 558505,
-     "data": "2026-12-06T19:45:00Z",
-     "status": "FINISHED",
-     "rodada": 14,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 98,
-      "nome": "Milan",
-      "sigla": "MIL",
-      "escudo": "https://crests.football-data.org/98.png"
-     },
-     "fora": {
-      "id": 112,
-      "nome": "Parma",
-      "sigla": "PAR",
-      "escudo": "https://crests.football-data.org/112.png"
-     },
-     "gols_casa": 1,
-     "gols_fora": 0,
-     "liga": "SA"
-    },
-    {
      "id": 558506,
      "data": "2026-12-07T17:30:00Z",
      "status": "FINISHED",
@@ -3398,6 +2892,50 @@
       "nome": "Milan",
       "sigla": "MIL",
       "escudo": "https://crests.football-data.org/98.png"
+     },
+     "gols_casa": null,
+     "gols_fora": null,
+     "liga": "SA"
+    },
+    {
+     "id": 558497,
+     "data": "2026-12-14T17:30:00Z",
+     "status": "TIMED",
+     "rodada": 15,
+     "fase": "REGULAR_SEASON",
+     "casa": {
+      "id": 102,
+      "nome": "Atalanta",
+      "sigla": "ATA",
+      "escudo": "https://crests.football-data.org/102.png"
+     },
+     "fora": {
+      "id": 107,
+      "nome": "Genoa",
+      "sigla": "GEN",
+      "escudo": "https://crests.football-data.org/107.png"
+     },
+     "gols_casa": null,
+     "gols_fora": null,
+     "liga": "SA"
+    },
+    {
+     "id": 558496,
+     "data": "2026-12-14T19:45:00Z",
+     "status": "TIMED",
+     "rodada": 15,
+     "fase": "REGULAR_SEASON",
+     "casa": {
+      "id": 109,
+      "nome": "Juventus",
+      "sigla": "JUV",
+      "escudo": "https://crests.football-data.org/109.png"
+     },
+     "fora": {
+      "id": 5911,
+      "nome": "Monza",
+      "sigla": "MON",
+      "escudo": "https://crests.football-data.org/5911.png"
      },
      "gols_casa": null,
      "gols_fora": null,
@@ -3686,182 +3224,6 @@
    ],
    "jogos": [
     {
-     "id": 565883,
-     "data": "2026-12-05T14:30:00Z",
-     "status": "FINISHED",
-     "rodada": 12,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 16,
-      "nome": "Augsburg",
-      "sigla": "FCA",
-      "escudo": "https://crests.football-data.org/16.png"
-     },
-     "fora": {
-      "id": 1,
-      "nome": "1. FC Köln",
-      "sigla": "KOE",
-      "escudo": "https://crests.football-data.org/1.png"
-     },
-     "gols_casa": 2,
-     "gols_fora": 0,
-     "liga": "BL1"
-    },
-    {
-     "id": 565881,
-     "data": "2026-12-05T14:30:00Z",
-     "status": "FINISHED",
-     "rodada": 12,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 17,
-      "nome": "Freiburg",
-      "sigla": "SCF",
-      "escudo": "https://crests.football-data.org/17.png"
-     },
-     "fora": {
-      "id": 2,
-      "nome": "Hoffenheim",
-      "sigla": "TSG",
-      "escudo": "https://crests.football-data.org/2.png"
-     },
-     "gols_casa": 1,
-     "gols_fora": 1,
-     "liga": "BL1"
-    },
-    {
-     "id": 565877,
-     "data": "2026-12-05T14:30:00Z",
-     "status": "FINISHED",
-     "rodada": 12,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 3,
-      "nome": "Leverkusen",
-      "sigla": "B04",
-      "escudo": "https://crests.football-data.org/3.png"
-     },
-     "fora": {
-      "id": 18,
-      "nome": "M'gladbach",
-      "sigla": "BMG",
-      "escudo": "https://crests.football-data.org/18.png"
-     },
-     "gols_casa": 3,
-     "gols_fora": 1,
-     "liga": "BL1"
-    },
-    {
-     "id": 565879,
-     "data": "2026-12-05T14:30:00Z",
-     "status": "FINISHED",
-     "rodada": 12,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 721,
-      "nome": "RB Leipzig",
-      "sigla": "RBL",
-      "escudo": "https://crests.football-data.org/721.png"
-     },
-     "fora": {
-      "id": 15,
-      "nome": "Mainz",
-      "sigla": "M05",
-      "escudo": "https://crests.football-data.org/15.png"
-     },
-     "gols_casa": 1,
-     "gols_fora": 3,
-     "liga": "BL1"
-    },
-    {
-     "id": 565875,
-     "data": "2026-12-05T14:30:00Z",
-     "status": "FINISHED",
-     "rodada": 12,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 28,
-      "nome": "Union Berlin",
-      "sigla": "UNB",
-      "escudo": "https://crests.football-data.org/28.png"
-     },
-     "fora": {
-      "id": 7,
-      "nome": "HSV",
-      "sigla": "HSV",
-      "escudo": "https://crests.football-data.org/7.png"
-     },
-     "gols_casa": 1,
-     "gols_fora": 2,
-     "liga": "BL1"
-    },
-    {
-     "id": 565878,
-     "data": "2026-12-05T17:30:00Z",
-     "status": "FINISHED",
-     "rodada": 12,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 19,
-      "nome": "Frankfurt",
-      "sigla": "SGE",
-      "escudo": "https://crests.football-data.org/19.png"
-     },
-     "fora": {
-      "id": 12,
-      "nome": "Bremen",
-      "sigla": "SVW",
-      "escudo": "https://crests.football-data.org/12.png"
-     },
-     "gols_casa": 2,
-     "gols_fora": 1,
-     "liga": "BL1"
-    },
-    {
-     "id": 565876,
-     "data": "2026-12-06T14:30:00Z",
-     "status": "FINISHED",
-     "rodada": 12,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 6,
-      "nome": "Schalke",
-      "sigla": "S04",
-      "escudo": "https://crests.football-data.org/6.png"
-     },
-     "fora": {
-      "id": 4,
-      "nome": "Dortmund",
-      "sigla": "BVB",
-      "escudo": "https://crests.football-data.org/4.png"
-     },
-     "gols_casa": 0,
-     "gols_fora": 1,
-     "liga": "BL1"
-    },
-    {
-     "id": 565880,
-     "data": "2026-12-06T16:30:00Z",
-     "status": "FINISHED",
-     "rodada": 12,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 719,
-      "nome": "Elversberg",
-      "sigla": "ELV",
-      "escudo": "https://crests.football-data.org/719.png"
-     },
-     "fora": {
-      "id": 10,
-      "nome": "Stuttgart",
-      "sigla": "VFB",
-      "escudo": "https://crests.football-data.org/10.png"
-     },
-     "gols_casa": 5,
-     "gols_fora": 2,
-     "liga": "BL1"
-    },
-    {
      "id": 565888,
      "data": "2026-12-11T19:30:00Z",
      "status": "TIMED",
@@ -3906,6 +3268,28 @@
      "liga": "BL1"
     },
     {
+     "id": 565890,
+     "data": "2026-12-12T14:30:00Z",
+     "status": "TIMED",
+     "rodada": 13,
+     "fase": "REGULAR_SEASON",
+     "casa": {
+      "id": 1,
+      "nome": "1. FC Köln",
+      "sigla": "KOE",
+      "escudo": "https://crests.football-data.org/1.png"
+     },
+     "fora": {
+      "id": 721,
+      "nome": "RB Leipzig",
+      "sigla": "RBL",
+      "escudo": "https://crests.football-data.org/721.png"
+     },
+     "gols_casa": null,
+     "gols_fora": null,
+     "liga": "BL1"
+    },
+    {
      "id": 565886,
      "data": "2026-12-12T14:30:00Z",
      "status": "TIMED",
@@ -3944,28 +3328,6 @@
       "nome": "Elversberg",
       "sigla": "ELV",
       "escudo": "https://crests.football-data.org/719.png"
-     },
-     "gols_casa": null,
-     "gols_fora": null,
-     "liga": "BL1"
-    },
-    {
-     "id": 565890,
-     "data": "2026-12-12T14:30:00Z",
-     "status": "TIMED",
-     "rodada": 13,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 1,
-      "nome": "1. FC Köln",
-      "sigla": "KOE",
-      "escudo": "https://crests.football-data.org/1.png"
-     },
-     "fora": {
-      "id": 721,
-      "nome": "RB Leipzig",
-      "sigla": "RBL",
-      "escudo": "https://crests.football-data.org/721.png"
      },
      "gols_casa": null,
      "gols_fora": null,
@@ -4342,182 +3704,6 @@
    ],
    "jogos": [
     {
-     "id": 559606,
-     "data": "2026-12-05T16:15:00Z",
-     "status": "FINISHED",
-     "rodada": 13,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 521,
-      "nome": "Lille",
-      "sigla": "LIL",
-      "escudo": "https://crests.football-data.org/521.png"
-     },
-     "fora": {
-      "id": 519,
-      "nome": "Auxerre",
-      "sigla": "AJA",
-      "escudo": "https://crests.football-data.org/519.png"
-     },
-     "gols_casa": 1,
-     "gols_fora": 1,
-     "liga": "FL1"
-    },
-    {
-     "id": 559605,
-     "data": "2026-12-05T19:45:00Z",
-     "status": "FINISHED",
-     "rodada": 13,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 546,
-      "nome": "RC Lens",
-      "sigla": "RCL",
-      "escudo": "https://crests.football-data.org/546.png"
-     },
-     "fora": {
-      "id": 533,
-      "nome": "Le Havre",
-      "sigla": "HAC",
-      "escudo": "https://crests.football-data.org/533.png"
-     },
-     "gols_casa": 0,
-     "gols_fora": 1,
-     "liga": "FL1"
-    },
-    {
-     "id": 559610,
-     "data": "2026-12-05T19:45:00Z",
-     "status": "FINISHED",
-     "rodada": 13,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 576,
-      "nome": "Strasbourg",
-      "sigla": "RC ",
-      "escudo": "https://crests.football-data.org/576.png"
-     },
-     "fora": {
-      "id": 525,
-      "nome": "Lorient",
-      "sigla": "FCL",
-      "escudo": "https://crests.football-data.org/525.png"
-     },
-     "gols_casa": 0,
-     "gols_fora": 2,
-     "liga": "FL1"
-    },
-    {
-     "id": 559611,
-     "data": "2026-12-05T19:45:00Z",
-     "status": "FINISHED",
-     "rodada": 13,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 1045,
-      "nome": "Paris FC",
-      "sigla": "PFC",
-      "escudo": "https://crests.football-data.org/1045.png"
-     },
-     "fora": {
-      "id": 535,
-      "nome": "Le Mans",
-      "sigla": "LMF",
-      "escudo": "https://crests.football-data.org/535.png"
-     },
-     "gols_casa": 0,
-     "gols_fora": 0,
-     "liga": "FL1"
-    },
-    {
-     "id": 559604,
-     "data": "2026-12-05T19:45:00Z",
-     "status": "FINISHED",
-     "rodada": 13,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 548,
-      "nome": "Monaco",
-      "sigla": "ASM",
-      "escudo": "https://crests.football-data.org/548.png"
-     },
-     "fora": {
-      "id": 532,
-      "nome": "Angers SCO",
-      "sigla": "ANG",
-      "escudo": "https://crests.football-data.org/532.png"
-     },
-     "gols_casa": 2,
-     "gols_fora": 1,
-     "liga": "FL1"
-    },
-    {
-     "id": 559603,
-     "data": "2026-12-06T14:00:00Z",
-     "status": "FINISHED",
-     "rodada": 13,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 531,
-      "nome": "Troyes",
-      "sigla": "ETR",
-      "escudo": "https://crests.football-data.org/531.png"
-     },
-     "fora": {
-      "id": 523,
-      "nome": "Olympique Lyon",
-      "sigla": "LYO",
-      "escudo": "https://crests.football-data.org/523.png"
-     },
-     "gols_casa": 1,
-     "gols_fora": 2,
-     "liga": "FL1"
-    },
-    {
-     "id": 559608,
-     "data": "2026-12-06T16:15:00Z",
-     "status": "FINISHED",
-     "rodada": 13,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 529,
-      "nome": "Stade Rennais",
-      "sigla": "REN",
-      "escudo": "https://crests.football-data.org/529.png"
-     },
-     "fora": {
-      "id": 512,
-      "nome": "Brest",
-      "sigla": "BRE",
-      "escudo": "https://crests.football-data.org/512.png"
-     },
-     "gols_casa": 4,
-     "gols_fora": 3,
-     "liga": "FL1"
-    },
-    {
-     "id": 559607,
-     "data": "2026-12-06T19:45:00Z",
-     "status": "FINISHED",
-     "rodada": 13,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 516,
-      "nome": "Marseille",
-      "sigla": "MAR",
-      "escudo": "https://crests.football-data.org/516.png"
-     },
-     "fora": {
-      "id": 522,
-      "nome": "Nice",
-      "sigla": "NIC",
-      "escudo": "https://crests.football-data.org/522.png"
-     },
-     "gols_casa": 1,
-     "gols_fora": 0,
-     "liga": "FL1"
-    },
-    {
      "id": 559602,
      "data": "2026-12-11T19:45:00Z",
      "status": "TIMED",
@@ -4556,6 +3742,28 @@
       "nome": "Paris FC",
       "sigla": "PFC",
       "escudo": "https://crests.football-data.org/1045.png"
+     },
+     "gols_casa": null,
+     "gols_fora": null,
+     "liga": "FL1"
+    },
+    {
+     "id": 559598,
+     "data": "2026-12-12T19:45:00Z",
+     "status": "TIMED",
+     "rodada": 14,
+     "fase": "REGULAR_SEASON",
+     "casa": {
+      "id": 512,
+      "nome": "Brest",
+      "sigla": "BRE",
+      "escudo": "https://crests.football-data.org/512.png"
+     },
+     "fora": {
+      "id": 531,
+      "nome": "Troyes",
+      "sigla": "ETR",
+      "escudo": "https://crests.football-data.org/531.png"
      },
      "gols_casa": null,
      "gols_fora": null,
@@ -4622,28 +3830,6 @@
       "nome": "RC Lens",
       "sigla": "RCL",
       "escudo": "https://crests.football-data.org/546.png"
-     },
-     "gols_casa": null,
-     "gols_fora": null,
-     "liga": "FL1"
-    },
-    {
-     "id": 559598,
-     "data": "2026-12-12T19:45:00Z",
-     "status": "TIMED",
-     "rodada": 14,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 512,
-      "nome": "Brest",
-      "sigla": "BRE",
-      "escudo": "https://crests.football-data.org/512.png"
-     },
-     "fora": {
-      "id": 531,
-      "nome": "Troyes",
-      "sigla": "ETR",
-      "escudo": "https://crests.football-data.org/531.png"
      },
      "gols_casa": null,
      "gols_fora": null,
@@ -4833,5 +4019,5 @@
    }
   ]
  },
- "atualizado_em": "2026-12-09T22:21:58.770042+00:00"
+ "atualizado_em": "2026-12-10T03:45:31.800926+00:00"
 }
