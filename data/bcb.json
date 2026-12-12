@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T06:13:01.655810+00:00",
+ "atualizado_em": "2026-12-12T06:11:26.436357+00:00",
  "selic": {
   "valor": 13.75,
   "anterior": 14.0,
@@ -9,18 +9,18 @@
   "fonte": "https://www3.bcb.gov.br/sgspub/"
  },
  "ipca": {
-  "mes": "2026-10-01",
-  "mensal": 0.14,
-  "mensal_anterior": 0.82,
-  "acum12": 4.63,
-  "acum12_anterior": 4.58,
+  "mes": "2026-11-01",
+  "mensal": 0.36,
+  "mensal_anterior": 0.14,
+  "acum12": 4.82,
+  "acum12_anterior": 4.63,
   "rotulo": "IPCA",
   "fonte": "https://www3.bcb.gov.br/sgspub/"
  },
  "dolar": {
-  "valor": 5.7344,
-  "anterior": 5.6853,
-  "data": "2026-12-10",
+  "valor": 5.7407,
+  "anterior": 5.7344,
+  "data": "2026-12-11",
   "rotulo": "Dólar (PTAX venda)",
   "fonte": "https://www3.bcb.gov.br/sgspub/"
  },
