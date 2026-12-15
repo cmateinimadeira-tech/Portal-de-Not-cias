@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14T03:59:57.784886+00:00",
+ "atualizado_em": "2026-12-15T10:20:56.536766+00:00",
  "selic": {
   "valor": 13.75,
   "anterior": 14.0,
@@ -18,47 +18,47 @@
   "fonte": "https://www3.bcb.gov.br/sgspub/"
  },
  "dolar": {
-  "valor": 5.7407,
-  "anterior": 5.7344,
-  "data": "2026-12-11",
+  "valor": 5.7686,
+  "anterior": 5.7407,
+  "data": "2026-12-14",
   "rotulo": "Dólar (PTAX venda)",
   "fonte": "https://www3.bcb.gov.br/sgspub/"
  },
  "focus": {
-  "data": "2026-12-04",
+  "data": "2026-12-11",
   "ano": 2026,
   "linhas": [
    {
     "rotulo": "IPCA",
     "unidade": "%",
-    "ano": 5.1822,
-    "ano_4sem": 5.2195,
-    "prox": 5.316,
-    "prox_4sem": 4.9005
+    "ano": 5.2,
+    "ano_4sem": 5.1082,
+    "prox": 5.3188,
+    "prox_4sem": 5.0
    },
    {
     "rotulo": "Selic fim de ano",
     "unidade": "% a.a.",
-    "ano": 13.75,
+    "ano": null,
     "ano_4sem": 13.75,
     "prox": 13.0,
-    "prox_4sem": 12.5
+    "prox_4sem": 12.75
    },
    {
     "rotulo": "PIB",
     "unidade": "%",
-    "ano": 1.7,
-    "ano_4sem": 1.7546,
-    "prox": 0.7061,
-    "prox_4sem": 1.1513
+    "ano": 1.6974,
+    "ano_4sem": 1.7215,
+    "prox": 0.7,
+    "prox_4sem": 1.0224
    },
    {
     "rotulo": "Dólar fim de ano",
     "unidade": "R$",
     "ano": 5.6,
-    "ano_4sem": 5.35,
-    "prox": 5.5,
-    "prox_4sem": 5.4
+    "ano_4sem": 5.4,
+    "prox": 5.5022,
+    "prox_4sem": 5.45
    }
   ],
   "fonte": "https://www.bcb.gov.br/publicacoes/focus"
