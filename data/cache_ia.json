@@ -1,268 +1,490 @@
 {
  "macro": {
-  "chave": "34c7628c304956ea",
+  "chave": "2820169cc02dd9b5",
   "grupos": [
    {
-    "titulo": "Declarações de Lula sobre Donald Trump e G20",
+    "titulo": "Troca de prisioneiros entre Ucrânia e Rússia com mediação",
     "ids": [
-     "c11571edf549",
-     "ad715410f155"
+     "d5b970996f50"
     ]
    },
    {
-    "titulo": "Aprovação de projeto de lei sobre repasse da taxa do Inmetro",
+    "titulo": "Investigação sobre a Nvidia e seu conselho de administração",
     "ids": [
-     "ec76eb471f2f"
+     "575dfd7592c3",
+     "4caafac88122"
     ]
    },
    {
-    "titulo": "Aprovação de marco legal para infraestruturas do mercado financeiro no Senado",
+    "titulo": "Negociações salariais na Volkswagen e risco de greve",
     "ids": [
-     "744b7d62fffd"
+     "5cf45b6d96ce"
     ]
    },
    {
-    "titulo": "Alerta sobre modelo fiscal e monetário brasileiro",
+    "titulo": "Bloco político em apoio à reeleição na Câmara",
+    "ids": [
+     "6b36de2e82cd"
+    ]
+   },
+   {
+    "titulo": "Mudança no financiamento da BBC no Reino Unido",
+    "ids": [
+     "659db766e47a"
+    ]
+   },
+   {
+    "titulo": "Declarações de dirigente do Fed sobre inflação nos EUA",
+    "ids": [
+     "df1ee02e1c79"
+    ]
+   },
+   {
+    "titulo": "Concurso público da SES-DF",
+    "ids": [
+     "04c02380c6ff"
+    ]
+   },
+   {
+    "titulo": "Impactos da reforma tributária em diferentes setores",
+    "ids": [
+     "1270e73fd560",
+     "4374e1ec8234"
+    ]
+   },
+   {
+    "titulo": "Veto de projeto sobre alterações nos textos da Bíblia",
+    "ids": [
+     "426254e176f9",
+     "7df4144c47dc"
+    ]
+   },
+   {
+    "titulo": "Desempenho do Ibovespa e do dólar no mercado financeiro",
+    "ids": [
+     "26d039e9147e",
+     "bde3c0b9fc8a",
+     "b76464f35c56",
+     "229bdd5dbddf"
+    ]
+   },
+   {
+    "titulo": "Ações sociais e institucionais de apoio à ABADS",
+    "ids": [
+     "62288bfcf57d",
+     "7b37d1284550"
+    ]
+   },
+   {
+    "titulo": "Desempenho das bolsas americanas e do setor de tecnologia",
+    "ids": [
+     "b803b656dd80",
+     "3fa291efbe3b"
+    ]
+   },
+   {
+    "titulo": "Ranking de cursos de medicina no Enade",
+    "ids": [
+     "b7b1f19d7a5e"
+    ]
+   },
+   {
+    "titulo": "Exoneração de secretário de Educação de São Paulo",
+    "ids": [
+     "379b6a0145fc"
+    ]
+   },
+   {
+    "titulo": "Acordo de cooperação entre companhias aéreas",
+    "ids": [
+     "23dfa32d757f"
+    ]
+   },
+   {
+    "titulo": "Repercussão da cúpula do G20 e atuação internacional de Lula",
+    "ids": [
+     "f562f54c37e8",
+     "d3805e993fe3",
+     "d8bf528457c9",
+     "9e0d3bf4be82"
+    ]
+   },
+   {
+    "titulo": "Crescimento dos ETFs de renda fixa na B3",
+    "ids": [
+     "c13debbd5733"
+    ]
+   },
+   {
+    "titulo": "Vazamento de dados de chaves Pix no Paraná",
+    "ids": [
+     "a7d20e97ecd0",
+     "ebc389833811"
+    ]
+   },
+   {
+    "titulo": "Operação policial contra extorsão no Rio de Janeiro",
+    "ids": [
+     "ec10dff113d4"
+    ]
+   },
+   {
+    "titulo": "Projeções e mercado de fundos imobiliários (FIIs)",
+    "ids": [
+     "4062f64ec845",
+     "7f7b28c33f26"
+    ]
+   },
+   {
+    "titulo": "Movoluções e disputas políticas eleitorais",
+    "ids": [
+     "3c6965f11b5b"
+    ]
+   },
+   {
+    "titulo": "Final de reality show televisivo",
+    "ids": [
+     "637d20a5c6fd"
+    ]
+   },
+   {
+    "titulo": "Negociações e recusa de ofertas de aquisição entre empresas",
+    "ids": [
+     "9ba39b3804fe"
+    ]
+   },
+   {
+    "titulo": "Pesquisa de opinião sobre o governo brasileiro",
+    "ids": [
+     "8556632ba766"
+    ]
+   },
+   {
+    "titulo": "Retirada de recursos de investidores estrangeiros da bolsa",
+    "ids": [
+     "5cca4139e9e8"
+    ]
+   },
+   {
+    "titulo": "Resgate e transferência de animais silvestres",
+    "ids": [
+     "986c39e19427"
+    ]
+   },
+   {
+    "titulo": "Atratividade de títulos da dívida dos EUA",
+    "ids": [
+     "84911f20b93b"
+    ]
+   },
+   {
+    "titulo": "Debates sobre relacionamentos e intimidade",
+    "ids": [
+     "c3fce20f1c1d"
+    ]
+   },
+   {
+    "titulo": "Transição para a escala de trabalho 5x2 e debates laborais",
+    "ids": [
+     "fcb78352f97e",
+     "da0b603fa663",
+     "a978829bc182",
+     "e27afa6584d2",
+     "97f10ade717d",
+     "d7125f486142",
+     "bface5a04134"
+    ]
+   },
+   {
+    "titulo": "Turismo em Maricá",
+    "ids": [
+     "6adc8c21a9b9"
+    ]
+   },
+   {
+    "titulo": "Ferramentas financeiras e gestão de risco no agronegócio",
+    "ids": [
+     "8bc87e6a0b0b"
+    ]
+   },
+   {
+    "titulo": "Condições climáticas e temporais em São Paulo",
+    "ids": [
+     "96348b2522a7"
+    ]
+   },
+   {
+    "titulo": "Herança de bilionário para funcionários",
+    "ids": [
+     "ac8f61af1099"
+    ]
+   },
+   {
+    "titulo": "Casos de violência e conflitos urbanos registrados em vídeos",
+    "ids": [
+     "445ccdce9a8b"
+    ]
+   },
+   {
+    "titulo": "Conflitos geopolíticos no Oriente Médio e interceptação de mísseis",
+    "ids": [
+     "c307ee7954df",
+     "a91c5aa55205"
+    ]
+   },
+   {
+    "titulo": "Manutenção do cronograma da reforma tributária",
+    "ids": [
+     "5036a1f92863",
+     "f84cdd6b87f5",
+     "c08f4b58e2d9"
+    ]
+   },
+   {
+    "titulo": "Estudos sobre divisão de tarefas domésticas entre gêneros",
+    "ids": [
+     "f9fd8b1e32a8",
+     "fdf51af6a567"
+    ]
+   },
+   {
+    "titulo": "Apreensão de drogas pelas autoridades",
+    "ids": [
+     "f66ba2a919b5"
+    ]
+   },
+   {
+    "titulo": "Discussões sobre alianças comerciais e geopolíticas internacionais",
+    "ids": [
+     "1a3cfee14937"
+    ]
+   },
+   {
+    "titulo": "Identificação da origem de peças em veículos nacionais",
+    "ids": [
+     "d1b446a7f5f2"
+    ]
+   },
+   {
+    "titulo": "Sancionamento de tributação sobre grandes empresas de tecnologia",
+    "ids": [
+     "a2f5de0af10f",
+     "eb631da39217",
+     "1a338db88f43",
+     "de68060840a0",
+     "279a8642b274"
+    ]
+   },
+   {
+    "titulo": "Projeções econômicas regionais para o Espírito Santo",
+    "ids": [
+     "f48bf41e611f"
+    ]
+   },
+   {
+    "titulo": "Relações comerciais e estratégicas entre Brasil e Estados Unidos",
+    "ids": [
+     "77330d080a7a"
+    ]
+   },
+   {
+    "titulo": "Debates jurídicos e institucionais eleitorais",
+    "ids": [
+     "0fdb45d1135a"
+    ]
+   },
+   {
+    "titulo": "Consumo de energia elétrica no país",
+    "ids": [
+     "0640d0231545"
+    ]
+   },
+   {
+    "titulo": "Eventos e registros curiosos durante cúpulas internacionais",
+    "ids": [
+     "71357583f56b"
+    ]
+   },
+   {
+    "titulo": "Quitação de dívidas e situação financeira de clubes de futebol",
+    "ids": [
+     "f1a1d7fa36ea"
+    ]
+   },
+   {
+    "titulo": "Decisões judiciais envolvendo figuras políticas e mandatos",
+    "ids": [
+     "5d638e97b92d",
+     "11915e0a848f"
+    ]
+   },
+   {
+    "titulo": "Cotações de ativos financeiros específicos",
+    "ids": [
+     "09be7d985fc8",
+     "e3da614ad508"
+    ]
+   },
+   {
+    "titulo": "Ampliação de vagas para seleções na Copa do Mundo",
+    "ids": [
+     "7e961c570c08"
+    ]
+   },
+   {
+    "titulo": "Incêndios em marinas e embarcações",
+    "ids": [
+     "f21cfb15e6af"
+    ]
+   },
+   {
+    "titulo": "Propostas e estudos sobre transporte público e tarifas",
+    "ids": [
+     "f4fb193e13ff"
+    ]
+   },
+   {
+    "titulo": "Competições esportivas e ocorrências em maratonas",
+    "ids": [
+     "473d98458056"
+    ]
+   },
+   {
+    "titulo": "Uso de inteligência artificial em rotinas empresariais",
+    "ids": [
+     "27d654334cf9"
+    ]
+   },
+   {
+    "titulo": "Estratégias de investimento corporativo e industrial para 2027",
+    "ids": [
+     "3bd3cab66cd9"
+    ]
+   },
+   {
+    "titulo": "Políticas da União Europeia sobre minerais e reciclagem",
+    "ids": [
+     "e7b38133c0f7"
+    ]
+   },
+   {
+    "titulo": "Desafios de saúde pública relacionados ao envelhecimento populacional",
+    "ids": [
+     "61ad30dbe307"
+    ]
+   },
+   {
+    "titulo": "Mudanças no valor de mercado de grandes marcas e conglomerados",
+    "ids": [
+     "1f9e40b70ff1",
+     "39c5af04fa58"
+    ]
+   },
+   {
+    "titulo": "Definições e escolhas em seleções de futebol",
+    "ids": [
+     "f0293399c083"
+    ]
+   },
+   {
+    "titulo": "Expectativas e teorias sobre produções cinematográficas",
+    "ids": [
+     "d5f8e81aa3b0",
+     "a139151b2aa0"
+    ]
+   },
+   {
+    "titulo": "Fuso e aquisições no setor farmacêutico",
+    "ids": [
+     "f62dd36b55fa"
+    ]
+   },
+   {
+    "titulo": "Avaliação de hotéis e turismo no litoral brasileiro",
+    "ids": [
+     "35caea0005dc"
+    ]
+   },
+   {
+    "titulo": "Projeções fiscais e superávit para o governo federal",
+    "ids": [
+     "708dd61e861b"
+    ]
+   },
+   {
+    "titulo": "Estudos sobre engajamento e propósito no ambiente de trabalho",
+    "ids": [
+     "7ae9cd524c69"
+    ]
+   },
+   {
+    "titulo": "Reflexões sobre liderança inspiradas em obras audiovisuais",
+    "ids": [
+     "fad6be43fb5d"
+    ]
+   },
+   {
+    "titulo": "Desempenho e quedas no mercado de criptomoedas",
+    "ids": [
+     "1e507d5da986"
+    ]
+   },
+   {
+    "titulo": "Erros de formatação e itens sem conteúdo informativo",
+    "ids": [
+     "6ae2e2dd0bb5",
+     "fa102705dd9b",
+     "fc9f17d65406",
+     "6902b3026052"
+    ]
+   },
+   {
+    "titulo": "Estratégias de expansão de gestão de fortunas por instituições financeiras",
+    "ids": [
+     "f60b75e31429"
+    ]
+   },
+   {
+    "titulo": "Impactos econômicos de crimes cibernéticos contra empresas",
+    "ids": [
+     "5b349ef7b8c3"
+    ]
+   },
+   {
+    "titulo": "Análises sobre os rumos da política fiscal e monetária brasileira",
     "ids": [
      "79ba8ee22a11"
     ]
    },
    {
-    "titulo": "Situação financeira de seguradoras no seguro de crédito",
+    "titulo": "Desempenho do setor de seguros de crédito",
     "ids": [
      "f10fda3b8b53"
     ]
    },
    {
-    "titulo": "Investimentos da Genial no ramo imobiliário",
+    "titulo": "Investimentos e atuação de empresas no setor imobiliário",
     "ids": [
      "5f62f269461f"
     ]
    },
    {
-    "titulo": "Declarações de Lula sobre big techs e regulação",
-    "ids": [
-     "de68060840a0"
-    ]
-   },
-   {
-    "titulo": "Julgamento no STF sobre Lei da Dosimetria",
-    "ids": [
-     "5547acbc9443"
-    ]
-   },
-   {
-    "titulo": "Aprovação de projeto que pune bancos por discriminação a políticos",
-    "ids": [
-     "7a1e0f68a762",
-     "722a318edc70",
-     "982df914b960",
-     "f5944f494876"
-    ]
-   },
-   {
-    "titulo": "Discussões no Congresso sobre pautas fiscais",
+    "titulo": "Modificações orçamentárias e benefícios fiscais no Congresso",
     "ids": [
      "24084bd0e813"
     ]
    },
    {
-    "titulo": "Aprovação do projeto do Desenrola Brasil 3.0",
+    "titulo": "Checagem de fatos sobre vídeos de eventos políticos",
     "ids": [
-     "79e9e02ee4e5",
-     "1f0e26a7cdfd",
-     "c6ff7fcda5de"
+     "3b72d9c78273",
+     "5ff3860de1b6"
     ]
    },
    {
-    "titulo": "Resultados de loterias",
+    "titulo": "Recessão na China volta à lista de riscos para mercados globais do BofA após 11 anos",
     "ids": [
-     "4aba1b11eb97",
-     "1a2bac042d99",
-     "f13829c82fee",
-     "33eebb155b30"
-    ]
-   },
-   {
-    "titulo": "Projeções para o mercado de energia em 2027",
-    "ids": [
-     "5b672ec87759"
-    ]
-   },
-   {
-    "titulo": "Estimativa de idosos com demência no Brasil",
-    "ids": [
-     "97b776aed0f1"
-    ]
-   },
-   {
-    "titulo": "Decisão do STF sobre transição do fim da escala de trabalho",
-    "ids": [
-     "b3d91300be65",
-     "2f35de578caa",
-     "fffd73798f14"
-    ]
-   },
-   {
-    "titulo": "Entrega de aeronave Boeing à Southwest Airlines",
-    "ids": [
-     "3fb9d481481a"
-    ]
-   },
-   {
-    "titulo": "Discussões sobre salvaguardas para IA",
-    "ids": [
-     "c49540261045"
-    ]
-   },
-   {
-    "titulo": "Revisão no grupo de controle da WEG",
-    "ids": [
-     "b26dc64d4668"
-    ]
-   },
-   {
-    "titulo": "Aprovação de novo CEO global da JBS",
-    "ids": [
-     "32b117d5bd74",
-     "5630a0984ade",
-     "d58a64da9c47"
-    ]
-   },
-   {
-    "titulo": "Desafios na transição para nova jornada de trabalho",
-    "ids": [
-     "53ce6c0ff2d6"
-    ]
-   },
-   {
-    "titulo": "Assunção de cargo na Fazenda",
-    "ids": [
-     "fe6ecdc73ddb"
-    ]
-   },
-   {
-    "titulo": "Aprovação de projeto que amplia Lei da Reciprocidade Econômica no Senado",
-    "ids": [
-     "1a6930be1dbe"
-    ]
-   },
-   {
-    "titulo": "Aprovação de proventos pela WEG",
-    "ids": [
-     "afe8c6216b6b"
-    ]
-   },
-   {
-    "titulo": "Encontro entre Lula e Xi no G20 com foco em cooperação",
-    "ids": [
-     "56f3c4c79545",
-     "fc29430fd0f2"
-    ]
-   },
-   {
-    "titulo": "Depoimento do CEO da Nvidia",
-    "ids": [
-     "56fa39e31f64"
-    ]
-   },
-   {
-    "titulo": "Ausência do Brasil na Declaração de Doral do G20",
-    "ids": [
-     "d7dc044f6468",
-     "9a76dfa54e67",
-     "a143179ff03f"
-    ]
-   },
-   {
-    "titulo": "Regras para renovação automática da CNH",
-    "ids": [
-     "c11914575941"
-    ]
-   },
-   {
-    "titulo": "Pesquisa sobre tentativas de golpes no Brasil",
-    "ids": [
-     "73b3f290c2de"
-    ]
-   },
-   {
-    "titulo": "Iniciativa de distrito de inovação em São Paulo",
-    "ids": [
-     "a2a6ca8acd33"
-    ]
-   },
-   {
-    "titulo": "Vazamento de dados pessoais de clientes da Gol",
-    "ids": [
-     "bf9560405f80",
-     "37576eb73af1"
-    ]
-   },
-   {
-    "titulo": "Estratégias financeiras e de gestão da CSN",
-    "ids": [
-     "6dda2bf3ca49"
-    ]
-   },
-   {
-    "titulo": "Reação viral de jogadores de futebol a comentarista",
-    "ids": [
-     "d6ff49f950a6"
-    ]
-   },
-   {
-    "titulo": "Tramitação de piso salarial para farmacêuticos",
-    "ids": [
-     "b8248ed95262"
-    ]
-   },
-   {
-    "titulo": "Discussões no Senado sobre fim da reeleição",
-    "ids": [
-     "1e700a210025"
-    ]
-   },
-   {
-    "titulo": "Declarações polêmicas de deputada sobre futebol feminino",
-    "ids": [
-     "47c66b8931fd"
-    ]
-   },
-   {
-    "titulo": "Uso de inteligência artificial por empresa russa para recrutamento",
-    "ids": [
-     "b19d0bd0ae99"
-    ]
-   },
-   {
-    "titulo": "Proposta da União Europeia sobre demissões por inteligência artificial",
-    "ids": [
-     "103c5c2936c5"
-    ]
-   },
-   {
-    "titulo": "Filme brasileiro fora da disputa do Oscar",
-    "ids": [
-     "8523575de187"
-    ]
-   },
-   {
-    "titulo": "Negociações para venda de fatia da Armani",
-    "ids": [
-     "f123d4a296b4"
-    ]
-   },
-   {
-    "titulo": "STF forma maioria para extinguir ação sobre segundo turno no Rio",
-    "ids": [
-     "1201a3f29f7c"
-    ]
-   },
-   {
-    "titulo": "FMI libera recursos para a Argentina",
-    "ids": [
-     "52cba2488c9c"
+     "d24bb4ba104a"
     ]
    }
   ],
@@ -606,49 +828,382 @@
   }
  },
  "ciencia": {
-  "chave": "53b676077b0fed33",
+  "chave": "e83845b55da3cc05",
   "grupos": [
    {
-    "titulo": "Vazamento de dados da Gol",
+    "titulo": "Gov.br apresenta lentidão e instabilidade",
     "ids": [
-     "dede7d2d8284",
-     "d530ee5b72e3",
+     "9dda30e99dfb"
+    ]
+   },
+   {
+    "titulo": "Governo sanciona lei de tributação para big techs",
+    "ids": [
+     "3c889ef3f957",
+     "a2f5de0af10f",
+     "eb631da39217"
+    ]
+   },
+   {
+    "titulo": "Ataque cibernético e vazamento de dados na Gol",
+    "ids": [
      "0b376ba2b874",
      "bf9560405f80"
     ]
    },
    {
-    "titulo": "Resultados de loterias",
+    "titulo": "Wikipedia gasta mais com servidores devido a bots de IA",
     "ids": [
-     "ce2cd44b92a5",
-     "0a390565e50f",
-     "2e06a1b93ee6"
+     "4df134b1fa4c",
+     "901a18ca3a60"
     ]
    },
    {
-    "titulo": "Avanços e novos recursos de IA",
+    "titulo": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
     "ids": [
-     "22734879a24f",
-     "4cf63bae03a7",
-     "feadc9f5b3eb"
+     "a16eaa8ece8b"
+    ]
+   },
+   {
+    "titulo": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
+    "ids": [
+     "c1ab7ba9798c"
+    ]
+   },
+   {
+    "titulo": "Galaxy Tab S11 para produtividade tem melhor oferta para o Natal na Amazon",
+    "ids": [
+     "8c9cc0a2f12c"
+    ]
+   },
+   {
+    "titulo": "Everyone's pivoting to military space—except this deep space startup",
+    "ids": [
+     "af7e9de724f6"
+    ]
+   },
+   {
+    "titulo": "A mineração do futuro e o futuro da mineração",
+    "ids": [
+     "df878f04d58f"
+    ]
+   },
+   {
+    "titulo": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
+    "ids": [
+     "dff2770b7ef3"
+    ]
+   },
+   {
+    "titulo": "Gemini começa a chegar às caixinhas smart do Google no Brasil",
+    "ids": [
+     "97878890dfb1"
+    ]
+   },
+   {
+    "titulo": "Samsung Vision AI: a nova geração de TVs OLED e Neo QLED chegou com tudo",
+    "ids": [
+     "7f392a961b9d"
+    ]
+   },
+   {
+    "titulo": "Ofertas do dia: 8 produtos de tecnologia com até 66% OFF",
+    "ids": [
+     "88c5383c6b19"
+    ]
+   },
+   {
+    "titulo": "Motorola Edge 70 Fusion Plus (512 GB) tem 43% OFF no Magazine Luiza",
+    "ids": [
+     "ce5d40c268cf"
+    ]
+   },
+   {
+    "titulo": "The Download: The internet’s bot takeover and introducing AI @ Work",
+    "ids": [
+     "a37920c92225"
+    ]
+   },
+   {
+    "titulo": "Astra consegue prever senha do celular só pelo movimento dos dedos",
+    "ids": [
+     "daf5543b272a"
+    ]
+   },
+   {
+    "titulo": "Análise: Lula endurece a política externa mas fica isolado no G20",
+    "ids": [
+     "d3805e993fe3"
+    ]
+   },
+   {
+    "titulo": "LG em destaque: smart TVs 4K com tecnologia NanoCell em oferta na Amazon",
+    "ids": [
+     "1b0a78ff8be1"
+    ]
+   },
+   {
+    "titulo": "O Brasil tem 1.680 operações de games. O gargalo não é criar. É distribuir.",
+    "ids": [
+     "3c9207c41cbf"
+    ]
+   },
+   {
+    "titulo": "PlayStation resgata visual clássico dos anos 2000 com nova coleção para PS5",
+    "ids": [
+     "97fcad6421eb"
+    ]
+   },
+   {
+    "titulo": "Avride’s delivery robots are taking over Jersey City — your town could be next",
+    "ids": [
+     "6ebf9fa8259e"
+    ]
+   },
+   {
+    "titulo": "Playdate is getting a $30 price cut",
+    "ids": [
+     "29613040017f"
+    ]
+   },
+   {
+    "titulo": "Bots have taken over the internet. The data confirms it",
+    "ids": [
+     "c2431685fe9b"
+    ]
+   },
+   {
+    "titulo": "Funcionários chineses da BYD denunciam ameaças e pressão na fábrica",
+    "ids": [
+     "02be62660055"
+    ]
+   },
+   {
+    "titulo": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
+    "ids": [
+     "4ffe440aa5cb"
+    ]
+   },
+   {
+    "titulo": "Modernizing enterprise infrastructure for AI",
+    "ids": [
+     "e5d3209b7348"
+    ]
+   },
+   {
+    "titulo": "iPhones e Airpods com até 29% de desconto na Amazon",
+    "ids": [
+     "a9bc90c396d6"
+    ]
+   },
+   {
+    "titulo": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+    "ids": [
+     "c08d0e268cda"
+    ]
+   },
+   {
+    "titulo": "Shopee e YouTube se unem em novo plano",
+    "ids": [
+     "70145d83d5bb"
+    ]
+   },
+   {
+    "titulo": "Novo tecido combina resfriamento da pele e ação antibacteriana; material ficou 12,3 °C mais frio que o algodão",
+    "ids": [
+     "cc5169867eb8"
+    ]
+   },
+   {
+    "titulo": "Brasil avalia retaliação aos EUA com big techs e minerais críticos",
+    "ids": [
+     "77330d080a7a"
+    ]
+   },
+   {
+    "titulo": "Indústria concentra acordos coletivos em desacordo com regras da 5x2",
+    "ids": [
+     "e27afa6584d2"
+    ]
+   },
+   {
+    "titulo": "Speedrun: o que é, como nasceu e como o cenário funciona no Brasil.",
+    "ids": [
+     "c69b3e5b9d2d"
+    ]
+   },
+   {
+    "titulo": "Motorola confirma data de anúncio de novo celular dobrável compacto",
+    "ids": [
+     "0138ce6bf0c7"
+    ]
+   },
+   {
+    "titulo": "Siri AI makes the HomePod Mini 2 smarter but slower",
+    "ids": [
+     "005962fefba5"
+    ]
+   },
+   {
+    "titulo": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+    "ids": [
+     "3e457bc6400d"
+    ]
+   },
+   {
+    "titulo": "Making data security an advantage in the AI era",
+    "ids": [
+     "466db88afb32"
+    ]
+   },
+   {
+    "titulo": "Vídeo: Premiê da Armênia faz tour de quarto de resort de Trump no G20",
+    "ids": [
+     "71357583f56b"
+    ]
+   },
+   {
+    "titulo": "Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’",
+    "ids": [
+     "1f98ce11aeb9"
+    ]
+   },
+   {
+    "titulo": "Corinthians quita transfer ban e evita rebaixamento no Brasileirão; entenda",
+    "ids": [
+     "f1a1d7fa36ea"
+    ]
+   },
+   {
+    "titulo": "Flávio Dino suspende diplomação de Deltan Dallagnol",
+    "ids": [
+     "5d638e97b92d"
+    ]
+   },
+   {
+    "titulo": "Toffoli nega adiamento de nova fase da reforma tributaria",
+    "ids": [
+     "c08f4b58e2d9"
+    ]
+   },
+   {
+    "titulo": "Governo abre consulta pública para regulamentar táxis voadores no país",
+    "ids": [
+     "966448db0b8c"
+    ]
+   },
+   {
+    "titulo": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+    "ids": [
+     "cae0bbd1e356"
+    ]
+   },
+   {
+    "titulo": "Promoções de Natal em eletrodomésticos e eletroportáteis",
+    "ids": [
+     "6cbc5b579386"
+    ]
+   },
+   {
+    "titulo": "Bife, linguado e torta de limão: Veja o menu do jantar entre Trump e Xi",
+    "ids": [
+     "b908d9bb873b"
+    ]
+   },
+   {
+    "titulo": "Tragédia no México: corredora morre durante maratona em Monterrey",
+    "ids": [
+     "473d98458056"
+    ]
+   },
+   {
+    "titulo": "Astra remonta documentos picados em 20 minutos",
+    "ids": [
+     "ffc9f40fe4da"
+    ]
+   },
+   {
+    "titulo": "Fungo de Chernobyl pode ajudar a proteger astronautas no espaço",
+    "ids": [
+     "ff0616d15b72"
+    ]
+   },
+   {
+    "titulo": "Apple agora permite assinaturas de aplicativos em grupo na App Store",
+    "ids": [
+     "4a26828e554c"
+    ]
+   },
+   {
+    "titulo": "Caso rope jump: TJSP concede habeas corpus e determina soltura de réu",
+    "ids": [
+     "5784b48055aa"
+    ]
+   },
+   {
+    "titulo": "Governo veta projeto de lei que proíbe alterações nos textos da Bíblia",
+    "ids": [
+     "7df4144c47dc"
+    ]
+   },
+   {
+    "titulo": "Técnico da Itália abre as portas para bisneto de Mussolini: \"Tem qualidade\"",
+    "ids": [
+     "f0293399c083"
+    ]
+   },
+   {
+    "titulo": "Dispositivo de IA da OpenAI tem possíveis especificações e preços vazados",
+    "ids": [
+     "c8a588709c19"
+    ]
+   },
+   {
+    "titulo": "Apple Music ganha karaokê com gravação de vídeo selfie; saiba como usar",
+    "ids": [
+     "4afe89200df9"
+    ]
+   },
+   {
+    "titulo": "Introducing AI @ Work",
+    "ids": [
+     "f539c31fd319"
+    ]
+   },
+   {
+    "titulo": "CEO da Nvidia admite outros casos com estrangeiras, diz agência",
+    "ids": [
+     "205161ff5f9d"
+    ]
+   },
+   {
+    "titulo": "Inteligência artificial poderia criar um jogo como GTA 6, sugere diretor de operações da Epic Games",
+    "ids": [
+     "f70cab54663e"
+    ]
+   },
+   {
+    "titulo": "Celular intermediário novo ou topo de linha da geração passada? Veja o que vale mais a pena e conheça opções",
+    "ids": [
+     "f289a01a5982"
+    ]
+   },
+   {
+    "titulo": "Está falando com uma pessoa ou com um robô? Marco da IA prevê identificação obrigatória de interações automatizadas",
+    "ids": [
+     "83a3e82bc4e8"
+    ]
+   },
+   {
+    "titulo": "Astra consegue identificar a escrita apenas pelo movimento da sua mão",
+    "ids": [
+     "2788976a2b7d"
     ]
    },
    {
     "titulo": "Governo brasileiro testa IA de fronteira contra ciberataques",
     "ids": [
      "891b83be1ab7"
-    ]
-   },
-   {
-    "titulo": "Sky blue is the future of LG’s RGB LED TVs",
-    "ids": [
-     "ea8c565ef7db"
-    ]
-   },
-   {
-    "titulo": "EUA querem investir R$ 275 bilhões em infraestrutura de IA para uso militar",
-    "ids": [
-     "56dabb826496"
     ]
    },
    {
@@ -676,27 +1231,9 @@
     ]
    },
    {
-    "titulo": "Mina the Hollower e mais jogos da Steam com até 95% OFF na Nuuvem; confira",
+    "titulo": "OpenAI afirma que resolveu novo problema matemático que vale US$ 1 milhão",
     "ids": [
-     "a68dae878abe"
-    ]
-   },
-   {
-    "titulo": "Smartwatch em promoção: escolha o seu e monitore cada passo do dia",
-    "ids": [
-     "f8bc2ac4ccee"
-    ]
-   },
-   {
-    "titulo": "Anthropic revela que tem muito mais agentes de IA ‘empregados’ do que humanos",
-    "ids": [
-     "a1568514cf69"
-    ]
-   },
-   {
-    "titulo": "Gemini’s computer use is now free on Mac",
-    "ids": [
-     "940236a6ee9b"
+     "4cf63bae03a7"
     ]
    },
    {
@@ -706,57 +1243,9 @@
     ]
    },
    {
-    "titulo": "GTA VI no Xbox e mais: confira uma seleção de jogos em promoção na Amazon",
-    "ids": [
-     "50fdbf4ddf82"
-    ]
-   },
-   {
     "titulo": "Motorola Edge 70 Pro (256 GB) fica abaixo de R$ 3 mil com cupom no Magalu",
     "ids": [
      "c0af1cdd24b7"
-    ]
-   },
-   {
-    "titulo": "Lula critica G20 por ignorar mudanças climáticas: “Contramão da realidade”",
-    "ids": [
-     "980af3aee527"
-    ]
-   },
-   {
-    "titulo": "The New York Times reaches AI licensing deal with Google",
-    "ids": [
-     "4c8e7aa07bec"
-    ]
-   },
-   {
-    "titulo": "Jason e Lucia são rasos? Rockstar Games explica a construção do casal de GTA 6",
-    "ids": [
-     "af264b61bac9"
-    ]
-   },
-   {
-    "titulo": "Seleção de fones de ouvido com até 50% off na Amazon",
-    "ids": [
-     "7402961cfb6c"
-    ]
-   },
-   {
-    "titulo": "Motorola Signature (256 GB) tem menor preço que já vimos com cupom",
-    "ids": [
-     "36639dc531df"
-    ]
-   },
-   {
-    "titulo": "Skylight’s latest smart calendars have returned to their best price of the year",
-    "ids": [
-     "554b81af1228"
-    ]
-   },
-   {
-    "titulo": "CEO da Cloudflare prevê que a IA tornará a internet mais segura, mas faz alerta",
-    "ids": [
-     "836c1952a276"
     ]
    },
    {
@@ -766,99 +1255,9 @@
     ]
    },
    {
-    "titulo": "HBO Max sofre alta de preços de até 23,4%",
-    "ids": [
-     "5750f1fb16ed"
-    ]
-   },
-   {
-    "titulo": "Grand Theft Auto VI on PS5 is discounted for the first time",
-    "ids": [
-     "449c02b97dd5"
-    ]
-   },
-   {
-    "titulo": "Bluesky gets an edit button",
-    "ids": [
-     "2dd5a532cfe0"
-    ]
-   },
-   {
-    "titulo": "GTA 6 agora roda melhor em PCs top de linha do que no PS5 e Xbox Series",
-    "ids": [
-     "cbd4cac30d4d"
-    ]
-   },
-   {
-    "titulo": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
-    "ids": [
-     "56a640d47819"
-    ]
-   },
-   {
-    "titulo": "Crise das memórias pode começar a perder força em 2028, aponta análise",
-    "ids": [
-     "6e5f48089511"
-    ]
-   },
-   {
-    "titulo": "Of course the Avengers sat down with Kai Cenat",
-    "ids": [
-     "c1367d9c080c"
-    ]
-   },
-   {
-    "titulo": "AI is getting smarter — and better at hiding what it’s up to",
-    "ids": [
-     "4afa42db7b1f"
-    ]
-   },
-   {
-    "titulo": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-    "ids": [
-     "901a18ca3a60"
-    ]
-   },
-   {
-    "titulo": "Mouse Logitech com fio: 8 modelos pra comprar em 2026",
-    "ids": [
-     "27e8b4539207"
-    ]
-   },
-   {
-    "titulo": "Muse AI now has a Windows app",
-    "ids": [
-     "3765540da7d1"
-    ]
-   },
-   {
-    "titulo": "Apple começa a vender os primeiros Mac Minis montados nos EUA",
-    "ids": [
-     "ca4a18d6be36"
-    ]
-   },
-   {
-    "titulo": "Melhor mouse custo-benefício: 10 modelos que valem a pena em 2026",
-    "ids": [
-     "070c819f5c2e"
-    ]
-   },
-   {
-    "titulo": "Como conseguir robux de graça? Saiba ganhar créditos para gastar no jogo",
-    "ids": [
-     "a876201758a4"
-    ]
-   },
-   {
     "titulo": "Empresa russa usou IA para recrutar estrangeiros para guerra na Ucrânia, dizem OpenAI, Meta e Anthropic",
     "ids": [
      "b19d0bd0ae99"
-    ]
-   },
-   {
-    "titulo": "“IA para Todos”: Coreia do Sul dá agentes para 52 milhões de pessoas",
-    "ids": [
-     "909e2ac8099f"
     ]
    },
    {
@@ -874,18 +1273,6 @@
     ]
    },
    {
-    "titulo": "Idosas jogam GTA 6 em casa de repouso: jogo ajuda a ‘esquecer momentos de tristeza’",
-    "ids": [
-     "cd7e5511be42"
-    ]
-   },
-   {
-    "titulo": "Celulares podem sair de fábrica com memória RAM reciclada para driblar crise",
-    "ids": [
-     "0bc0fcc14de8"
-    ]
-   },
-   {
     "titulo": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
     "ids": [
      "4eafc3202637"
@@ -895,12 +1282,6 @@
     "titulo": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
     "ids": [
      "78ea7fe20efa"
-    ]
-   },
-   {
-    "titulo": "Reino Unido ordena à Meta que mantenha agentes de IA de terceiros no WhatsApp",
-    "ids": [
-     "58dfa1c508b7"
     ]
    },
    {
@@ -964,45 +1345,9 @@
     ]
    },
    {
-    "titulo": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-    "ids": [
-     "23e05a0a597a"
-    ]
-   },
-   {
-    "titulo": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-    "ids": [
-     "9e8863d4cbef"
-    ]
-   },
-   {
-    "titulo": "Circle, dona da criptomoeda USDC, pede licença ao Banco Central para atuar no Brasil",
-    "ids": [
-     "54f18fbd0f25"
-    ]
-   },
-   {
-    "titulo": "Google lança assistente de IA que avisa sobre e-mails urgentes, organiza a agenda e executa tarefas em segundo plano",
-    "ids": [
-     "d77ed5e74e57"
-    ]
-   },
-   {
     "titulo": "We might be easier to clone than we think",
     "ids": [
      "f87c9385f8d3"
-    ]
-   },
-   {
-    "titulo": "O testamento de Warren Buffett: da secretária à parceira de cartas, veja quem dividirá a fortuna",
-    "ids": [
-     "b217b2ce78af"
-    ]
-   },
-   {
-    "titulo": "Onda de ataques com IA atinge Nasa e outros órgãos dos EUA",
-    "ids": [
-     "872014f56779"
     ]
    },
    {
@@ -1525,145 +1870,208 @@
   }
  },
  "carros": {
-  "chave": "14c49f1f1d7d6c9f",
+  "chave": "b098f6280b94c2cd",
   "grupos": [
    {
-    "titulo": "Etiqueta do Inmetro para consumo de carros",
+    "titulo": "Flagra da única Ferrari F80 no Brasil",
+    "ids": [
+     "5453b67717d6"
+    ]
+   },
+   {
+    "titulo": "Planos e chegada de novos carros da Nissan ao Brasil",
+    "ids": [
+     "98cf2513c64c"
+    ]
+   },
+   {
+    "titulo": "Nova etiqueta com origem das peças em carros vendidos no Brasil",
+    "ids": [
+     "d1b446a7f5f2"
+    ]
+   },
+   {
+    "titulo": "Cemitério de carros elétricos chineses na França",
+    "ids": [
+     "0a65f47a7f0f"
+    ]
+   },
+   {
+    "titulo": "Nova bateria chinesa para carros elétricos de recarga ultrarrápida",
+    "ids": [
+     "ef2149161cff"
+    ]
+   },
+   {
+    "titulo": "Regras sobre pane seca e falta de combustível em veículos",
+    "ids": [
+     "18c2070860e3"
+    ]
+   },
+   {
+    "titulo": "Crescimento de vendas da BYD no Brasil",
+    "ids": [
+     "9fec50a3f4ff"
+    ]
+   },
+   {
+    "titulo": "Como interpretar a etiqueta de consumo do Inmetro",
     "ids": [
      "7427adedeb1b"
     ]
    },
    {
-    "titulo": "Mercedes-AMG C53 elétrico",
+    "titulo": "Lançamento do Mercedes-AMG C53 elétrico",
     "ids": [
      "00a2634b6214"
     ]
    },
    {
-    "titulo": "Falsidade sobre vídeo de briga em fábrica da BYD",
+    "titulo": "Lançamento e avaliações do novo Fiat Argo X",
+    "ids": [
+     "87c93343b0c9",
+     "63848b7fb1c7",
+     "3abb14a2f9d8"
+    ]
+   },
+   {
+    "titulo": "Tabela FIPE de modelos Chevrolet Corvette",
+    "ids": [
+     "fdde11382dc0"
+    ]
+   },
+   {
+    "titulo": "Tabela FIPE de modelos Honda Fit",
+    "ids": [
+     "fc130b5c7e0b"
+    ]
+   },
+   {
+    "titulo": "Tabela FIPE de modelos Chevrolet Captiva",
+    "ids": [
+     "d17ec8541ab5"
+    ]
+   },
+   {
+    "titulo": "Tabela FIPE de modelos Chevrolet Corsa",
+    "ids": [
+     "8d919a17b36f"
+    ]
+   },
+   {
+    "titulo": "Checagem de fatos sobre vídeo de briga na fábrica da BYD",
     "ids": [
      "3c8c107a3b75"
     ]
    },
    {
-    "titulo": "Produção do hatch Geely EX2 no Brasil",
+    "titulo": "Tabela FIPE de modelos Chevrolet D-20",
     "ids": [
-     "66424cbe2c59",
-     "2e10060484bc"
+     "aff13ad63ff3"
     ]
    },
    {
-    "titulo": "Dúvidas comuns sobre carros no Google",
+    "titulo": "Tabela FIPE de modelos Chevrolet Astra",
+    "ids": [
+     "24f21db1e2c6",
+     "6df5a194b51a"
+    ]
+   },
+   {
+    "titulo": "Podcast Motor1 sobre pilotagem para mulheres e BMW F 450 GS",
+    "ids": [
+     "0ab4edd27f26"
+    ]
+   },
+   {
+    "titulo": "Produção nacional do hatch elétrico Geely EX2",
+    "ids": [
+     "7f99227a9929",
+     "66424cbe2c59"
+    ]
+   },
+   {
+    "titulo": "Confirmação da nova picape Ford Frontline",
+    "ids": [
+     "c23db0015e81"
+    ]
+   },
+   {
+    "titulo": "Tabela FIPE de modelos Chevrolet C-10",
+    "ids": [
+     "e1a2cb15c6a9"
+    ]
+   },
+   {
+    "titulo": "Tabela FIPE de modelos Hyundai HB20",
+    "ids": [
+     "5ff24d665ea7",
+     "18b806407713",
+     "26580773c06c"
+    ]
+   },
+   {
+    "titulo": "Tabela FIPE de modelos Chevrolet A-20",
+    "ids": [
+     "add523f6aa64"
+    ]
+   },
+   {
+    "titulo": "Trajetória da Bajaj no mercado brasileiro",
+    "ids": [
+     "54cc412abf26"
+    ]
+   },
+   {
+    "titulo": "Disputa de vendas entre BYD King e Toyota Corolla",
+    "ids": [
+     "76dc13c760e7"
+    ]
+   },
+   {
+    "titulo": "Dúvidas mais comuns dos motoristas brasileiros no Google",
     "ids": [
      "5e2a670de8b9"
     ]
    },
    {
-    "titulo": "Avaliações e impressões do Fiat Argo X",
+    "titulo": "Atualizações do VW Virtus na Índia",
     "ids": [
-     "63848b7fb1c7",
-     "0374a1be874c",
-     "3abb14a2f9d8"
+     "f3f17af5bbd7"
     ]
    },
    {
-    "titulo": "Busca por medidas de pneus no Brasil",
+    "titulo": "Situação financeira da Volvo e relação com a Geely",
+    "ids": [
+     "a0dc4e3da769"
+    ]
+   },
+   {
+    "titulo": "Estudo sobre os pneus mais buscados no Brasil em 2026",
     "ids": [
      "7029b24b4c90"
     ]
    },
    {
-    "titulo": "SUVs mais vendidos em novembro",
+    "titulo": "Ranking de vendas de SUVs em novembro",
     "ids": [
      "499da51a9684"
     ]
    },
    {
-    "titulo": "Guia de compra da Ford Ranger usada",
-    "ids": [
-     "a1e467e4155d"
-    ]
-   },
-   {
-    "titulo": "Toyota Tacoma no Brasil em 2030",
+    "titulo": "Planos da Toyota para a picape Tacoma no Brasil",
     "ids": [
      "e71cedca1fbc"
     ]
    },
    {
-    "titulo": "Consumo de picapes médias usadas",
-    "ids": [
-     "5b547b46fb05"
-    ]
-   },
-   {
-    "titulo": "Lançamento do BMW M3 elétrico",
-    "ids": [
-     "b2930503b20b"
-    ]
-   },
-   {
-    "titulo": "Nova regulamentação para baterias de carros elétricos na China",
-    "ids": [
-     "abf7574bbe34"
-    ]
-   },
-   {
-    "titulo": "Uso de sistemas de 48 volts em montadoras",
-    "ids": [
-     "fbbbfa05f2b3"
-    ]
-   },
-   {
-    "titulo": "Regras para o curso de reciclagem da CNH",
-    "ids": [
-     "3fc2baf52bac"
-    ]
-   },
-   {
-    "titulo": "Apresentação do novo Nissan Skyline em Tóquio",
-    "ids": [
-     "db659ee86102"
-    ]
-   },
-   {
-    "titulo": "Custos de manter o carro na garagem",
+    "titulo": "Análise de custos para quem usa pouco o carro",
     "ids": [
      "fa34f33f4ab4"
     ]
    },
    {
-    "titulo": "Renovação automática da CNH vencida",
-    "ids": [
-     "2e669b21e3e3"
-    ]
-   },
-   {
-    "titulo": "Lote de reservas da CFMoto",
-    "ids": [
-     "8d036c6f1287"
-    ]
-   },
-   {
-    "titulo": "Nova versão do Omoda 7",
-    "ids": [
-     "101e91029421"
-    ]
-   },
-   {
-    "titulo": "Desenvolvimento da nova geração do Chevrolet Onix",
-    "ids": [
-     "c0b3631e3edb"
-    ]
-   },
-   {
-    "titulo": "Crescimento do mercado de eletrificados em novembro e desempenho de modelos",
-    "ids": [
-     "ddf72b94107e"
-    ]
-   },
-   {
-    "titulo": "Protesto de trabalhadores na fábrica da BYD na Bahia",
+    "titulo": "Protesto de funcionários na fábrica da BYD na Bahia",
     "ids": [
      "c384f94302ca"
     ]
