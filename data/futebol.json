@@ -2239,7 +2239,7 @@
     {
      "id": 558482,
      "data": "2026-12-18T17:30:00Z",
-     "status": "IN_PLAY",
+     "status": "FINISHED",
      "rodada": 16,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -2254,14 +2254,14 @@
       "sigla": "LAZ",
       "escudo": "https://crests.football-data.org/110.png"
      },
-     "gols_casa": 0,
-     "gols_fora": 0,
+     "gols_casa": 2,
+     "gols_fora": 6,
      "liga": "SA"
     },
     {
      "id": 558486,
      "data": "2026-12-18T19:45:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 16,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -2276,8 +2276,8 @@
       "sigla": "INT",
       "escudo": "https://crests.football-data.org/108.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 1,
+     "gols_fora": 5,
      "liga": "SA"
     },
     {
@@ -2741,7 +2741,7 @@
     {
      "id": 565894,
      "data": "2026-12-18T19:30:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 14,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -2756,8 +2756,8 @@
       "sigla": "SVW",
       "escudo": "https://crests.football-data.org/12.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 2,
+     "gols_fora": 0,
      "liga": "BL1"
     },
     {
@@ -3335,5 +3335,5 @@
    }
   ]
  },
- "atualizado_em": "2026-12-18T17:54:49.265698+00:00"
+ "atualizado_em": "2026-12-18T21:51:46.225072+00:00"
 }
