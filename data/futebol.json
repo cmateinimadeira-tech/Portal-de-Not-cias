@@ -2327,7 +2327,7 @@
     {
      "id": 558482,
      "data": "2026-12-18T17:30:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "rodada": 16,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -2342,8 +2342,8 @@
       "sigla": "LAZ",
       "escudo": "https://crests.football-data.org/110.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 0,
+     "gols_fora": 0,
      "liga": "SA"
     },
     {
@@ -3423,5 +3423,5 @@
    }
   ]
  },
- "atualizado_em": "2026-12-17T18:05:14.649095+00:00"
+ "atualizado_em": "2026-12-18T17:51:18.735490+00:00"
 }
