@@ -1352,41 +1352,287 @@
   }
  },
  "ciencia": {
-  "chave": "cb41a82e98ef3943",
+  "chave": "ca687f9f485ee64a",
   "grupos": [
    {
-    "titulo": "Multa ao TikTok na União Europeia",
+    "titulo": "Acordo entre Apple e Micron para producao de chips de memoria nos EUA",
     "ids": [
-     "10808244b15b",
-     "31d6cf965263",
-     "9ac2a35768fa"
+     "7d4f3092a40b",
+     "edbdef6c7954"
     ]
    },
    {
-    "titulo": "Elizabeth Holmes pede anulação de condenação nos EUA",
+    "titulo": "Inteligencia artificial na matematica eleita descoberta cientifica do ano",
     "ids": [
-     "918a65c48c29",
-     "cff68cdefdf5",
-     "9cb305daa808"
+     "85c09c8a6c86",
+     "a46c76f68e14"
     ]
    },
    {
-    "titulo": "Denúncia contra a Meta por atalhos do agente Muse no Brasil",
+    "titulo": "Novo modelo Gemini Helium do Google",
     "ids": [
-     "35cda1c95234",
-     "37d2e14971b9"
+     "563352ca8909",
+     "a733323c217d"
+    ]
+   },
+   {
+    "titulo": "Agente de IA Muse da Meta ganha voz em portugues",
+    "ids": [
+     "3a7f72e309ca",
+     "79e489d18e6f"
+    ]
+   },
+   {
+    "titulo": "Programa da Anthropic para testes de biologia com Claude",
+    "ids": [
+     "4d8bcf20ed7b",
+     "2d01740fb775"
+    ]
+   },
+   {
+    "titulo": "Como os aplicativos manipulam suas escolhas sem que você perceba",
+    "ids": [
+     "0a3b26611b3c"
+    ]
+   },
+   {
+    "titulo": "ChatGPT chega ao Apple Watch para disputar com a Siri",
+    "ids": [
+     "be38bf47b90e"
+    ]
+   },
+   {
+    "titulo": "ChatGPT consegue ver o ambiente ao redor e responder em tempo real",
+    "ids": [
+     "580b64853e9f"
+    ]
+   },
+   {
+    "titulo": "Sony não tem pressa para lançar PS6 após PlayStation 5 superar 100 milhões de unidades",
+    "ids": [
+     "1780a4da5ec3"
+    ]
+   },
+   {
+    "titulo": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+    "ids": [
+     "964c096dc983"
+    ]
+   },
+   {
+    "titulo": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+    "ids": [
+     "e38a815c5bdd"
+    ]
+   },
+   {
+    "titulo": "Câmara adia votação do marco legal da IA após críticas e pressão de entidades",
+    "ids": [
+     "b20cd7eca1f7"
+    ]
+   },
+   {
+    "titulo": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+    "ids": [
+     "e54c613aa544"
+    ]
+   },
+   {
+    "titulo": "Apple declara mais dois iPhones oficialmente obsoletos",
+    "ids": [
+     "8a4d88ab3a92"
+    ]
+   },
+   {
+    "titulo": "Edible \"battery noodles\" used to power implants",
+    "ids": [
+     "894f0f650e81"
+    ]
+   },
+   {
+    "titulo": "Fortnite cancela colaboração com Palworld e Epic Games anuncia reembolsos",
+    "ids": [
+     "94d9f1cc4b88"
+    ]
+   },
+   {
+    "titulo": "GTA VI no Xbox e mais: confira uma seleção de jogos em oferta agora",
+    "ids": [
+     "686205558a7d"
+    ]
+   },
+   {
+    "titulo": "Cuba reforça defesas enquanto risco de invasão dos EUA aumenta",
+    "ids": [
+     "1844b76ce5c8"
+    ]
+   },
+   {
+    "titulo": "Andrei cita ataques à PF e diz que órgão atua “sem proteger ou perseguir\"",
+    "ids": [
+     "faef4cb1f971"
+    ]
+   },
+   {
+    "titulo": "Wolverine, Spider-Man e FC 27: grandes jogos de PS5 em oferta agora",
+    "ids": [
+     "a02fa66815a5"
+    ]
+   },
+   {
+    "titulo": "Sinal de rádio a 11,5 anos-luz pode indicar planeta oculto",
+    "ids": [
+     "159d9291f5cd"
+    ]
+   },
+   {
+    "titulo": "Terremoto de magnitude 7,1 atinge Japão e gera breve alerta de tsunami",
+    "ids": [
+     "5691b0bd4ee5"
+    ]
+   },
+   {
+    "titulo": "Burnham busca acordo com rei Charles para acabar com Câmara dos Lordes",
+    "ids": [
+     "f93a0cb52fee"
+    ]
+   },
+   {
+    "titulo": "Smartphones have been two-handed devices for years—wide foldables make it official",
+    "ids": [
+     "b2a5a9355f3c"
+    ]
+   },
+   {
+    "titulo": "Governador do Pará busca Alckmin por força-tarefa contra facções",
+    "ids": [
+     "e9c4a3d5a448"
+    ]
+   },
+   {
+    "titulo": "Amazon’s latest streaming sticks are over 50 percent off right now",
+    "ids": [
+     "230d34613649"
+    ]
+   },
+   {
+    "titulo": "007 First Light is getting a sequel",
+    "ids": [
+     "64d72d993200"
+    ]
+   },
+   {
+    "titulo": "Lula tenta isolar Tarcísio ao montar equipe ministerial, dizem fontes",
+    "ids": [
+     "590ce440e68f"
+    ]
+   },
+   {
+    "titulo": "Motorola Razr 60 cai para menos de R$ 2.900 em até 12x na Amazon",
+    "ids": [
+     "e3859b399065"
+    ]
+   },
+   {
+    "titulo": "Motorola Razr 70 tem promoção histórica com cupom no Magalu",
+    "ids": [
+     "0cb0dd88decd"
+    ]
+   },
+   {
+    "titulo": "The Snap Specs are a disaster",
+    "ids": [
+     "bd27f92cf11e"
+    ]
+   },
+   {
+    "titulo": "Brasil assina acordo com empresa sueca para comprar 16 novos caças Gripen",
+    "ids": [
+     "110a80886132"
+    ]
+   },
+   {
+    "titulo": "iPhone 16 Plus (256 GB) tem a maior queda de preço que já vimos",
+    "ids": [
+     "8f8739c7fb55"
+    ]
+   },
+   {
+    "titulo": "Milei faz suposta crítica indireta a Lula durante evento empresarial",
+    "ids": [
+     "f0bcaed1246d"
+    ]
+   },
+   {
+    "titulo": "The first live-action Zelda movie footage is coming next week",
+    "ids": [
+     "1ad46f1099ea"
+    ]
+   },
+   {
+    "titulo": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+    "ids": [
+     "f32d97a58e60"
+    ]
+   },
+   {
+    "titulo": "Gilmar critica \"liminares autofágicas\" e defende reforma no STF",
+    "ids": [
+     "d28fb0f6a1db"
+    ]
+   },
+   {
+    "titulo": "Ciência mundial cresce cinco vezes em 30 anos com Ásia no topo",
+    "ids": [
+     "a6502a819c3f"
+    ]
+   },
+   {
+    "titulo": "WhatsApp testa nova barra de mensagens no iPhone",
+    "ids": [
+     "a05d018a5c52"
+    ]
+   },
+   {
+    "titulo": "Silksong’s first expansion feels like a grand pirate adventure",
+    "ids": [
+     "33d54d62b180"
+    ]
+   },
+   {
+    "titulo": "Cármen apresenta Código de Ética e Fachin dá prazo de 90 dias para análise",
+    "ids": [
+     "34453da171a3"
+    ]
+   },
+   {
+    "titulo": "iPhone Air (1 TB) tem oferta agressiva com 49% OFF no Mercado Livre",
+    "ids": [
+     "8321f7e0d3e4"
+    ]
+   },
+   {
+    "titulo": "Fachin cita ano de \"asperezas\" e pede colegialidade a ministros",
+    "ids": [
+     "e05bb74d9644"
+    ]
+   },
+   {
+    "titulo": "Fundo do BTG vence leilão da Rota 2 de Julho, corredor rodoviário na Bahia",
+    "ids": [
+     "f661049ce3e9"
+    ]
+   },
+   {
+    "titulo": "The Download: Changing Hollywood’s longevity narrative",
+    "ids": [
+     "927f00e688e8"
     ]
    },
    {
     "titulo": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
     "ids": [
      "41ba6ab6a94e"
-    ]
-   },
-   {
-    "titulo": "Como desconectar o agente de IA Muse do WhatsApp? Confira passo a passo",
-    "ids": [
-     "7014ee7cd455"
     ]
    },
    {
@@ -1408,30 +1654,6 @@
     ]
    },
    {
-    "titulo": "Fachin pede que ministros evitem novas decisões individuais sobre Deltan",
-    "ids": [
-     "a64719cac64b"
-    ]
-   },
-   {
-    "titulo": "Estudo questiona se a Estrela de Belém existiu de verdade no céu",
-    "ids": [
-     "073c692697f6"
-    ]
-   },
-   {
-    "titulo": "Jogos de hoje (18/12/26): onde assistir futebol ao vivo e horários das partidas",
-    "ids": [
-     "36536b07d5ef"
-    ]
-   },
-   {
-    "titulo": "Gabriel Medina pode ser tetracampeão mundial de surfe nesta sexta (18)",
-    "ids": [
-     "10f10b46368c"
-    ]
-   },
-   {
     "titulo": "Why people aren’t always onboard with longevity research",
     "ids": [
      "3d5dbc7f49e8"
@@ -1444,81 +1666,9 @@
     ]
    },
    {
-    "titulo": "Desabamento deixa duas crianças e um adulto mortos na zona Leste de SP",
+    "titulo": "Elizabeth Holmes pede anulação da condenação por fraude nos EUA",
     "ids": [
-     "b93735432c10"
-    ]
-   },
-   {
-    "titulo": "Múcio deixa legado de harmonia entre militares e governo, diz especialista",
-    "ids": [
-     "d591eea0d85d"
-    ]
-   },
-   {
-    "titulo": "STF forma maioria para manter início da reforma tributária em 1° de janeiro",
-    "ids": [
-     "8445ad7e7090"
-    ]
-   },
-   {
-    "titulo": "Ferramenta online monitora encontros próximos entre satélites Starlink",
-    "ids": [
-     "c2216bf3b983"
-    ]
-   },
-   {
-    "titulo": "Resumo do OD: cerco contra as redes sociais; processo contra Musk; vendem-se conversas com IA",
-    "ids": [
-     "e8c2e9bf03bc"
-    ]
-   },
-   {
-    "titulo": "Relembre o caso de Luigi Mangione, que aguarda sentença nos EUA",
-    "ids": [
-     "d053ea1eded7"
-    ]
-   },
-   {
-    "titulo": "Planetas sem estrela podem transportar vida pelo espaço, sugere teoria",
-    "ids": [
-     "1871c42259a2"
-    ]
-   },
-   {
-    "titulo": "Preço do tomate registra alta de 651,5% em doze meses",
-    "ids": [
-     "32b64950c31f"
-    ]
-   },
-   {
-    "titulo": "Especialista vê Corinthians no caminho da SAF para manter competitividade",
-    "ids": [
-     "219b992fcb57"
-    ]
-   },
-   {
-    "titulo": "Japão anuncia maior expansão militar desde a Segunda Guerra Mundial",
-    "ids": [
-     "4b1e9274a81a"
-    ]
-   },
-   {
-    "titulo": "Alberto Rollo: Caso Deltan mostra interferência política inaceitável do STF",
-    "ids": [
-     "f7289debcc6c"
-    ]
-   },
-   {
-    "titulo": "Como empresas transformaram ataques hackers com IA em negócio",
-    "ids": [
-     "6a4df88adc91"
-    ]
-   },
-   {
-    "titulo": "Lua hoje: confira a fase da Lua desta sexta-feira 18/12/2026",
-    "ids": [
-     "b48dc3cd307a"
+     "9cb305daa808"
     ]
    },
    {
@@ -1534,57 +1684,9 @@
     ]
    },
    {
-    "titulo": "Google ignorou alertas internos ao levar Gemini a crianças, aponta denúncia",
-    "ids": [
-     "2d9b5beca1bf"
-    ]
-   },
-   {
-    "titulo": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-    "ids": [
-     "51ece29d8d93"
-    ]
-   },
-   {
-    "titulo": "Confira o Olhar Digital News na íntegra (17/12/2026)",
-    "ids": [
-     "6e3ce7e73dc7"
-    ]
-   },
-   {
-    "titulo": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-    "ids": [
-     "378c5fc4fee3"
-    ]
-   },
-   {
-    "titulo": "Dreame drops out of CES 2027 amid signs of financial trouble",
-    "ids": [
-     "e2f418501409"
-    ]
-   },
-   {
-    "titulo": "Netflix will stream the World Cup in 2030 and 2034",
-    "ids": [
-     "6e037fee46f1"
-    ]
-   },
-   {
     "titulo": "Mark Zuckerberg e Priscilla Chan têm quarto filho; bebê se chama Leo",
     "ids": [
      "ec3327ac4983"
-    ]
-   },
-   {
-    "titulo": "Googlebooks are getting a new Apps Lab for running Linux apps",
-    "ids": [
-     "61634b92e5c4"
-    ]
-   },
-   {
-    "titulo": "Congress found a guy they’re madder at than Jensen Huang",
-    "ids": [
-     "cdc41b42f54c"
     ]
    },
    {
@@ -1612,12 +1714,6 @@
     ]
    },
    {
-    "titulo": "I’ve tested many Switch 2 controllers, and these are the best",
-    "ids": [
-     "fcc1744d1a84"
-    ]
-   },
-   {
     "titulo": "Musk e SpaceX são processados após Grok supostamente orientar homem endividado a cometer suicídio",
     "ids": [
      "3cc4b376f52b"
@@ -1630,93 +1726,15 @@
     ]
    },
    {
-    "titulo": "Melhor monitor Samsung: 11 modelos para comprar em 2026",
-    "ids": [
-     "45b4cfe4ddf6"
-    ]
-   },
-   {
-    "titulo": "Presente de Natal: Galaxy Tab S10 Lite cai de preço na Amazon",
-    "ids": [
-     "ad6a47e43048"
-    ]
-   },
-   {
-    "titulo": "Melhor monitor para PS5 em 2026: 10 opções para elevar suas jogatinas",
-    "ids": [
-     "efdc17ce4e22"
-    ]
-   },
-   {
-    "titulo": "Apple and Micron announce $8.5 billion deal for American-made memory",
-    "ids": [
-     "edbdef6c7954"
-    ]
-   },
-   {
-    "titulo": "Qual é o melhor notebook para criadores de conteúdo e designers?",
-    "ids": [
-     "8ac0769f20d1"
-    ]
-   },
-   {
-    "titulo": "Galaxy Watch 8 sai por menos de R$ 950 em oferta de Natal no Mercado Livre",
-    "ids": [
-     "e28f3caef336"
-    ]
-   },
-   {
     "titulo": "LG announces \"AI sidekick\" software for its 2027 monitors",
     "ids": [
      "d2aa08076f3d"
     ]
    },
    {
-    "titulo": "Inteligência artificial na matemática é eleita o maior avanço científico de 2026 pela revista Science",
-    "ids": [
-     "a46c76f68e14"
-    ]
-   },
-   {
-    "titulo": "Google passa a exigir login para mostrar mais resultados na busca",
-    "ids": [
-     "22eb9832394b"
-    ]
-   },
-   {
     "titulo": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
     "ids": [
      "43560fdc0124"
-    ]
-   },
-   {
-    "titulo": "China vai adotar identidade digital individual para robôs",
-    "ids": [
-     "fd8ffb4a781c"
-    ]
-   },
-   {
-    "titulo": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
-    "ids": [
-     "1c140b425970"
-    ]
-   },
-   {
-    "titulo": "Caution: That typeface could be hazardous to your driving",
-    "ids": [
-     "fb095e7777a6"
-    ]
-   },
-   {
-    "titulo": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-    "ids": [
-     "679925a0c295"
-    ]
-   },
-   {
-    "titulo": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-    "ids": [
-     "5d5df38fbeec"
     ]
    },
    {
@@ -1732,18 +1750,6 @@
     ]
    },
    {
-    "titulo": "Science Corp. is making a \"living\" brain implant",
-    "ids": [
-     "c599312145e4"
-    ]
-   },
-   {
-    "titulo": "ESA member states approve 1% of funding required for human spaceflight program",
-    "ids": [
-     "6d3cf16aec81"
-    ]
-   },
-   {
     "titulo": "Google lança Gemini Titanium, IA de cibersegurança que identificou mais de 100 falhas em 48 horas",
     "ids": [
      "97f6bc5fbfcc"
@@ -1753,6 +1759,12 @@
     "titulo": "José Manuel Santos: “O Brasil é um gigante não ‘pela própria natureza’, mas por dois tratados entre Portugal e Espanha”",
     "ids": [
      "e79dcda03819"
+    ]
+   },
+   {
+    "titulo": "TikTok é multado em € 1,91 bilhão na União Europeia por recursos 'viciantes'",
+    "ids": [
+     "9ac2a35768fa"
     ]
    },
    {
@@ -1780,12 +1792,6 @@
     ]
    },
    {
-    "titulo": "Muse, agente de IA da Meta, ganha voz em português no Brasil",
-    "ids": [
-     "79e489d18e6f"
-    ]
-   },
-   {
     "titulo": "A mineração do futuro e o futuro da mineração",
     "ids": [
      "df878f04d58f"
@@ -1807,12 +1813,6 @@
     "titulo": "Modernizing enterprise infrastructure for AI",
     "ids": [
      "e5d3209b7348"
-    ]
-   },
-   {
-    "titulo": "Making data security an advantage in the AI era",
-    "ids": [
-     "466db88afb32"
     ]
    }
   ],
@@ -2009,61 +2009,222 @@
     ],
     "enquadramentos": {},
     "usado_em": 1797568834.7579935
+   },
+   "79d3ffe25268785d": {
+    "resumo": "O Google anunciou o Gemini Helium, um novo modelo de inteligência artificial que substitui o Hydrogen e promete reduzir custos em até 30% em tarefas de programação. O sistema utiliza menos tokens e executa atividades complexas com maior rapidez, mantendo os mesmos preços anteriores. Ele já está disponível globalmente no aplicativo Gemini e para desenvolvedores na API e no AI Studio.",
+    "pontos": [
+     "Google lança o Gemini Helium para substituir o modelo Hydrogen.",
+     "Promete redução de até 30% nos custos de programação e uso de menos tokens.",
+     "Disponível globalmente para usuários e desenvolvedores com a mesma tabela de preços."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1797619474.3846056
+   },
+   "3be039dd9619c0e9": {
+    "resumo": "A Meta liberou no Brasil o modo de conversação por voz em português para o seu agente de IA Muse. O recurso permite interações em tempo real semelhantes a uma ligação telefônica, com opções de personalização de voz e avatares reativos. Além disso, o agente poderá se conectar a serviços externos para realizar tarefas como pagar contas e fazer compras mediante autorização do usuário.",
+    "pontos": [
+     "Agente de IA Muse da Meta ganha suporte a conversas por voz em português no Brasil.",
+     "Oferece dezenas de opções de voz e avatares visuais personalizáveis.",
+     "Pode se conectar a aplicativos e serviços para executar tarefas como compras e pagamentos."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1797619474.3846085
+   },
+   "ef948f703b82e202": {
+    "resumo": "A Anthropic lançou um catálogo aberto com milhares de potenciais descobertas em biologia geradas por agentes do Claude e oferece até US$ 100 milhões em subsídios para cientistas testarem essas hipóteses no mundo real. O programa busca colaboração externa para validar conjectures sobre animais, plantas, vírus e genética. Cientistas alertam para a necessidade de cautela e testes práticos nas descobertas geradas por IA.",
+    "pontos": [
+     "Anthropic publica catálogo de potenciais descobertas biológicas geradas por IA.",
+     "Empresa oferece até US$ 100 milhões para cientistas testarem as hipóteses na prática.",
+     "Iniciativa busca validação experimental para conjectures que abrangem diversos organismos."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1797619474.3846095
+   },
+   "0c5f3863b185c420": {
+    "resumo": "A Apple fechou um acordo de US$ 8,5 bilhões com a Micron para a produção local de chips de memória LPDDR5X nos Estados Unidos a partir de 2028. A Micron investirá mais de US$ 1 bilhão para expandir sua fábrica na Virgínia e atender à demanda por modems 5G da Apple. A parceria visa mitigar os impactos da escassez de componentes impulsionada pelo boom de datacenters de IA.",
+    "pontos": [
+     "Apple e Micron fecham acordo de US$ 8,5 bilhões para chips de memória nos EUA.",
+     "Produção começará em 2028 em fábrica na Virgínia para uso em modems 5G.",
+     "Parceria busca mitigar gargalos de abastecimento na indústria de semicondutores."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1797619474.38461
+   },
+   "71d2c7c509564025": {
+    "resumo": "A revista Science elegeu a inteligência artificial na matemática como a descoberta científica de 2026, destacando seu papel na solução de problemas históricos e complexos. Grandes modelos de IA ajudaram a propor demonstrações em áreas como a hipótese de Riemann e equações de Navier-Stokes. Apesar dos avanços, pesquisadores pedem cautela e transparência devido ao risco de erros e à alta velocidade de geração de dados.",
+    "pontos": [
+     "Revista Science elege IA na matemática como a descoberta científica de 2026.",
+     "Ferramentas de IA auxiliaram em estudos sobre problemas complexos e históricos.",
+     "Pesquisadores pedem cautela diante dos riscos de confiabilidade e volume de dados gerados."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1797619474.3846107
    }
   }
  },
  "ia": {
-  "chave": "938a860cb1b37e7a",
+  "chave": "c01c3b284d8d9a60",
   "grupos": [
    {
-    "titulo": "Plano espacial da Europa",
+    "titulo": "ChatGPT chega ao Apple Watch",
     "ids": [
-     "41ba6ab6a94e",
-     "6d3cf16aec81"
+     "be38bf47b90e"
     ]
    },
    {
-    "titulo": "Agente de IA Muse da Meta no WhatsApp",
+    "titulo": "Uso de drones e tecnologia militar",
     "ids": [
-     "7014ee7cd455",
-     "37d2e14971b9",
-     "79e489d18e6f"
+     "964c096dc983"
     ]
    },
    {
-    "titulo": "Privacidade e uso de dados em Smart TVs",
+    "titulo": "Doações e campanhas beneficentes",
     "ids": [
-     "110e45f446f7"
+     "e38a815c5bdd"
     ]
    },
    {
-    "titulo": "Rivian e tecnologia de autonomia",
+    "titulo": "Golpes de skimming em cartões de pagamento",
     "ids": [
-     "6691b520a264"
+     "e54c613aa544"
     ]
    },
    {
-    "titulo": "Mudança de nome da TP-Link nos EUA",
+    "titulo": "Apple declara iPhones obsoletos",
     "ids": [
-     "c6b4a138bbca"
+     "8a4d88ab3a92"
     ]
    },
    {
-    "titulo": "Pesquisa sobre longevidade e envelhecimento",
+    "titulo": "Anthropic busca ajuda de cientistas para biologia",
     "ids": [
+     "4d8bcf20ed7b",
+     "2d01740fb775"
+    ]
+   },
+   {
+    "titulo": "Bateria comestível para dispositivos",
+    "ids": [
+     "894f0f650e81"
+    ]
+   },
+   {
+    "titulo": "Lançamento do Gemini Helium",
+    "ids": [
+     "a733323c217d"
+    ]
+   },
+   {
+    "titulo": "Acordo entre Apple e Micron para chips nos EUA",
+    "ids": [
+     "7d4f3092a40b",
+     "edbdef6c7954"
+    ]
+   },
+   {
+    "titulo": "Uso de smartphones e dobráveis",
+    "ids": [
+     "b2a5a9355f3c"
+    ]
+   },
+   {
+    "titulo": "Promoções de streaming sticks da Amazon",
+    "ids": [
+     "230d34613649"
+    ]
+   },
+   {
+    "titulo": "Sequência para o jogo 007 First Light",
+    "ids": [
+     "64d72d993200"
+    ]
+   },
+   {
+    "titulo": "IA na matemática eleita descoberta do ano",
+    "ids": [
+     "85c09c8a6c86",
+     "a46c76f68e14"
+    ]
+   },
+   {
+    "titulo": "Promoções de smartphones Motorola e Apple",
+    "ids": [
+     "e3859b399065",
+     "0cb0dd88decd",
+     "8f8739c7fb55",
+     "8321f7e0d3e4"
+    ]
+   },
+   {
+    "titulo": "Avaliação dos óculos Snap Specs",
+    "ids": [
+     "bd27f92cf11e"
+    ]
+   },
+   {
+    "titulo": "Filme live-action de Zelda e Nintendo Direct",
+    "ids": [
+     "1ad46f1099ea"
+    ]
+   },
+   {
+    "titulo": "Vazamento de especificações do Google Pixel 11a",
+    "ids": [
+     "f32d97a58e60"
+    ]
+   },
+   {
+    "titulo": "WhatsApp testa nova barra de mensagens no iPhone",
+    "ids": [
+     "a05d018a5c52"
+    ]
+   },
+   {
+    "titulo": "Expansão de Hollow Knight: Silksong",
+    "ids": [
+     "33d54d62b180"
+    ]
+   },
+   {
+    "titulo": "Discussões sobre longevidade e envelhecimento",
+    "ids": [
+     "927f00e688e8",
      "3d5dbc7f49e8",
      "43560fdc0124"
     ]
    },
    {
-    "titulo": "Impacto ambiental e emissões de data centers de IA",
+    "titulo": "Relatório de foguetes e lançamentos espaciais",
     "ids": [
-     "687bc979a324",
-     "51ece29d8d93"
+     "41ba6ab6a94e"
     ]
    },
    {
-    "titulo": "Pedido de anulação da condenação de Elizabeth Holmes",
+    "titulo": "Privacidade de dados em Smart TVs",
+    "ids": [
+     "110e45f446f7"
+    ]
+   },
+   {
+    "titulo": "Rivian e tecnologia de direção autônoma",
+    "ids": [
+     "6691b520a264"
+    ]
+   },
+   {
+    "titulo": "TP-Link muda nome nos EUA",
+    "ids": [
+     "c6b4a138bbca"
+    ]
+   },
+   {
+    "titulo": "Impacto ambiental e emissões de data centers",
+    "ids": [
+     "687bc979a324"
+    ]
+   },
+   {
+    "titulo": "Elizabeth Holmes pede anulação de condenação",
     "ids": [
      "9cb305daa808"
     ]
@@ -2075,49 +2236,19 @@
     ]
    },
    {
-    "titulo": "Avaliação do novo iPhone dobrável da Apple",
+    "titulo": "Análise do iPhone Duo",
     "ids": [
      "14f8dc28f273"
     ]
    },
    {
-    "titulo": "Lei de regulação de entregas em Nova York",
-    "ids": [
-     "378c5fc4fee3"
-    ]
-   },
-   {
-    "titulo": "Empresa Dreame desiste da CES 2027",
-    "ids": [
-     "e2f418501409"
-    ]
-   },
-   {
-    "titulo": "Netflix transmitirá as Copas do Mundo de 2030 e 2034",
-    "ids": [
-     "6e037fee46f1"
-    ]
-   },
-   {
-    "titulo": "Nascimento do quarto filho de Mark Zuckerberg e Priscilla Chan",
+    "titulo": "Mark Zuckerberg e Priscilla Chan têm quarto filho",
     "ids": [
      "ec3327ac4983"
     ]
    },
    {
-    "titulo": "Suporte a aplicativos Linux em Chromebooks",
-    "ids": [
-     "61634b92e5c4"
-    ]
-   },
-   {
-    "titulo": "Audiência do secretário de comércio Howard Lutnick no Congresso dos EUA",
-    "ids": [
-     "cdc41b42f54c"
-    ]
-   },
-   {
-    "titulo": "OpenAI adia lançamento de alto-falante inteligente",
+    "titulo": "OpenAI adia lançamento de smart speaker",
     "ids": [
      "b5db69034a8d"
     ]
@@ -2129,25 +2260,19 @@
     ]
    },
    {
-    "titulo": "Oferta em Smart TV TCL QLED",
+    "titulo": "Promoção de Smart TV TCL",
     "ids": [
      "7141ef712b08"
     ]
    },
    {
-    "titulo": "Guia de compra de teclados compactos sem fio",
+    "titulo": "Guia de teclados compactos sem fio",
     "ids": [
      "b9e149fb8025"
     ]
    },
    {
-    "titulo": "Avaliação de controles para Nintendo Switch 2",
-    "ids": [
-     "fcc1744d1a84"
-    ]
-   },
-   {
-    "titulo": "Processo contra Musk e SpaceX por suposta orientação do Grok",
+    "titulo": "Processo contra Musk e SpaceX por caso envolvendo o Grok",
     "ids": [
      "3cc4b376f52b"
     ]
@@ -2159,125 +2284,44 @@
     ]
    },
    {
-    "titulo": "Guia de compra de monitores Samsung",
-    "ids": [
-     "45b4cfe4ddf6"
-    ]
-   },
-   {
-    "titulo": "Oferta do tablet Galaxy Tab S10 Lite na Amazon",
-    "ids": [
-     "ad6a47e43048"
-    ]
-   },
-   {
-    "titulo": "Melhores monitores para jogar no PS5",
-    "ids": [
-     "efdc17ce4e22"
-    ]
-   },
-   {
-    "titulo": "Acordo entre Apple e Micron para memória fabricada nos EUA",
-    "ids": [
-     "edbdef6c7954"
-    ]
-   },
-   {
-    "titulo": "Escolha do melhor notebook para criadores de conteúdo",
-    "ids": [
-     "8ac0769f20d1"
-    ]
-   },
-   {
-    "titulo": "Multa recorde aplicada ao TikTok na União Europeia",
-    "ids": [
-     "10808244b15b",
-     "31d6cf965263",
-     "9ac2a35768fa"
-    ]
-   },
-   {
-    "titulo": "Oferta de Natal do Galaxy Watch 8",
-    "ids": [
-     "e28f3caef336"
-    ]
-   },
-   {
-    "titulo": "Novos monitores da LG com software de inteligência artificial",
+    "titulo": "LG anuncia software de IA para monitores",
     "ids": [
      "d2aa08076f3d"
     ]
    },
    {
-    "titulo": "Avanço da inteligência artificial na matemática eleito pela Science",
-    "ids": [
-     "a46c76f68e14"
-    ]
-   },
-   {
-    "titulo": "Google exige login para exibir mais resultados de busca",
-    "ids": [
-     "22eb9832394b"
-    ]
-   },
-   {
-    "titulo": "Identidade digital individual para robôs na China",
-    "ids": [
-     "fd8ffb4a781c"
-    ]
-   },
-   {
-    "titulo": "Avaliação da bicicleta elétrica Gazelle Ultimate C380+",
-    "ids": [
-     "1c140b425970"
-    ]
-   },
-   {
-    "titulo": "Impacto de fontes tipográficas na direção veicular",
-    "ids": [
-     "fb095e7777a6"
-    ]
-   },
-   {
-    "titulo": "Prisão de suspeitos por roubo de chips da Nvidia",
-    "ids": [
-     "679925a0c295"
-    ]
-   },
-   {
-    "titulo": "Atualização do aplicativo Xbox para PC baseado em Rust",
-    "ids": [
-     "5d5df38fbeec"
-    ]
-   },
-   {
-    "titulo": "Itália aprova lei que proíbe redes sociais para menores de 13 anos",
+    "titulo": "Itália proíbe acesso de menores às redes sociais",
     "ids": [
      "3fd2eb7e68e1"
     ]
    },
    {
-    "titulo": "Retrospectiva tecnológica e controle chinês de terras raras",
+    "titulo": "Retrospectiva de IA e terras raras da China",
     "ids": [
      "70c82f599921",
-     "024c88b8d64d",
      "ae85e8ca46ca"
     ]
    },
    {
-    "titulo": "Implante cerebral desenvolvido pela Science Corp",
-    "ids": [
-     "c599312145e4"
-    ]
-   },
-   {
-    "titulo": "Google lança inteligência artificial Gemini Titanium",
+    "titulo": "Google lança Gemini Titanium para cibersegurança",
     "ids": [
      "97f6bc5fbfcc"
     ]
    },
    {
-    "titulo": "Facebook e Instagram lançam recursos de limite de tempo para adolescentes",
+    "titulo": "TikTok é multado na União Europeia",
+    "ids": [
+     "9ac2a35768fa"
+    ]
+   },
+   {
+    "titulo": "Preocupações globais com controle de terras raras na China",
+    "ids": [
+     "024c88b8d64d"
+    ]
+   },
+   {
+    "titulo": "Facebook e Instagram limitam tempo de uso para adolescentes",
     "ids": [
      "c418fdc22f95"
     ]
@@ -2289,22 +2333,22 @@
     ]
    },
    {
-    "titulo": "Crescimento de bots na internet",
+    "titulo": "Meta lança Muse Voz em português no Brasil",
+    "ids": [
+     "79e489d18e6f"
+    ]
+   },
+   {
+    "titulo": "Aumento de bots na internet",
     "ids": [
      "a37920c92225",
      "c2431685fe9b"
     ]
    },
    {
-    "titulo": "Modernização da infraestrutura corporativa para inteligência artificial",
+    "titulo": "Modernização de infraestrutura empresarial para IA",
     "ids": [
      "e5d3209b7348"
-    ]
-   },
-   {
-    "titulo": "Segurança de dados na era da inteligência artificial",
-    "ids": [
-     "466db88afb32"
     ]
    }
   ],
@@ -2478,235 +2522,241 @@
     ],
     "enquadramentos": {},
     "usado_em": 1797596284.7766244
+   },
+   "ef948f703b82e202": {
+    "resumo": "A Anthropic lançou um catálogo aberto com centenas de potenciais descobertas em biologia geradas por agentes do modelo Claude e biólogos internos. A empresa está oferecendo até US$ 100 milhões em subsídios para cientistas externos testarem essas conjecturas no mundo real. Os trabalhos envolvem a análise de dados genômicos públicos e abrangem áreas como animais, plantas e vírus. A iniciativa busca uma abordagem colaborativa, embora alguns cientistas expressem desconforto com a definição de prioridades de pesquisa por laboratórios de IA.",
+    "pontos": [
+     "Anthropic oferece até US$ 100 milhões para cientistas testarem descobertas biológicas geradas por IA.",
+     "O catálogo de conjecturas inclui dados sobre genética, animais, plantas, vírus e bactérias.",
+     "Cientistas externos vão realizar trabalhos de laboratório para confirmar as hipóteses geradas pelo Claude."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1797619521.4324281
+   },
+   "0c5f3863b185c420": {
+    "resumo": "A Apple fechou um acordo de US$ 8,5 bilhões com a Micron para a produção de chips de memória LPDDR5X nos Estados Unidos. Os componentes serão utilizados nos modems 5G da Apple a partir de 2028, com fabricação em uma planta na Virgínia. A Micron investirá mais de US$ 1 bilhão para expandir a capacidade produtiva dessa fábrica, somando mais de US$ 3,5 bilhões investidos no estado. O acordo ocorre em um cenário de restrição na oferta de chips impulsionada pela alta demanda de data centers de IA.",
+    "pontos": [
+     "Apple e Micron fecham acordo de US$ 8,5 bilhões para chips nos EUA.",
+     "Produção de memórias LPDDR5X começará em 2028 na Virgínia.",
+     "Micron investirá mais de US$ 1 bilhão adicional para expandir sua fábrica."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1797619521.4324303
+   },
+   "71d2c7c509564025": {
+    "resumo": "A revista Science elegeu a inteligência artificial na matemática como o maior avanço científico de 2026. A tecnologia tem auxiliado pesquisadores a produzir demonstrações complexas e a buscar soluções para problemas históricos, como a hipótese de Riemann. Contudo, a velocidade e o volume de resultados gerados por IA geram preocupações na comunidade acadêmica quanto à confiabilidade e à capacidade humana de assimilação, motivando pedidos de cautela e transparência.",
+    "pontos": [
+     "Revista Science elege IA na matemática como a descoberta científica de 2026.",
+     "Sistemas de IA ajudaram em estudos sobre problemas históricos como a hipótese de Riemann.",
+     "Pesquisadores expressam preocupação e pedem cautela devido à velocidade e aos possíveis erros na geração de resultados."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1797619521.4324307
    }
   }
  },
  "carros": {
-  "chave": "eab2dd447a97de8d",
+  "chave": "5b41bee63a49cdf4",
   "grupos": [
    {
-    "titulo": "Renault Boreal Evolution recebe desconto de R$ 33.000 em promoção",
+    "titulo": "BAIC Xingtan 5X na China",
     "ids": [
-     "7acdcd757b0a"
+     "2a309acaa5e3"
     ]
    },
    {
-    "titulo": "Regras do CTB sobre distância do veículo da frente",
+    "titulo": "Congresso dos EUA aprova bloqueio a carros chineses",
     "ids": [
-     "42bf8da3a098"
-    ]
-   },
-   {
-    "titulo": "Proibição de importação de carros chineses nos Estados Unidos",
-    "ids": [
+     "82313dedb957",
      "7b455e66d75b",
      "f7d5df9228ea"
     ]
    },
    {
-    "titulo": "Aprovação de reforma do CTB na Câmara dos Deputados",
+    "titulo": "GM compra fábrica no Ceará e investe no Brasil",
     "ids": [
-     "b43d8bb536ba",
-     "ad79a9c6f232"
+     "8d07ce42190a",
+     "9bb6c58a40f4",
+     "10d738e19ff1"
     ]
    },
    {
-    "titulo": "BYD King supera Toyota Corolla em dados parciais de vendas",
+    "titulo": "Prorrogação da desoneração da gasolina e etanol",
+    "ids": [
+     "931d9cf8ac56"
+    ]
+   },
+   {
+    "titulo": "IPVA 2027 em São Paulo",
+    "ids": [
+     "56a82b8e0db9"
+    ]
+   },
+   {
+    "titulo": "Peugeot 2008 em promoção",
+    "ids": [
+     "7bf6282edb23"
+    ]
+   },
+   {
+    "titulo": "Kawasaki KLE500 S 2027 no Brasil",
+    "ids": [
+     "ee994ee65de0"
+    ]
+   },
+   {
+    "titulo": "Denza Z Racing em Nürburgring",
+    "ids": [
+     "abbfdd48dc7c"
+    ]
+   },
+   {
+    "titulo": "IPVA 2027 em Minas Gerais",
+    "ids": [
+     "32a73fc532a1"
+    ]
+   },
+   {
+    "titulo": "Renault Boreal Evolution em promoção",
+    "ids": [
+     "7acdcd757b0a"
+    ]
+   },
+   {
+    "titulo": "BYD vence disputa contra Denso",
+    "ids": [
+     "90d50193a1f2"
+    ]
+   },
+   {
+    "titulo": "Distância segura entre carros segundo o CTB",
+    "ids": [
+     "42bf8da3a098"
+    ]
+   },
+   {
+    "titulo": "Fábrica da Toyota na Argentina",
+    "ids": [
+     "89873bae2b34"
+    ]
+   },
+   {
+    "titulo": "Premiação Best of the Best 2026",
+    "ids": [
+     "ff7081ce341b",
+     "66702f367735",
+     "04fc6410db3d",
+     "dfe7933c869b",
+     "68599f1e38e6"
+    ]
+   },
+   {
+    "titulo": "Câmara aprova reforma do CTB sobre radares",
+    "ids": [
+     "b43d8bb536ba"
+    ]
+   },
+   {
+    "titulo": "BYD King supera Toyota Corolla nas vendas",
     "ids": [
      "80b7d8c759bc"
     ]
    },
    {
-    "titulo": "Regras de trânsito e legislação para motos elétricas",
+    "titulo": "Regras para motos elétricas",
     "ids": [
      "02401ef97c3a"
     ]
    },
    {
-    "titulo": "Novidades e carros do Salão de Guangzhou",
-    "ids": [
-     "c4daf87c2e6b"
-    ]
-   },
-   {
-    "titulo": "BYD vence licitação para fornecer peças para a Toyota",
-    "ids": [
-     "1f8cb2070b68"
-    ]
-   },
-   {
-    "titulo": "Roteiro de viagem automobilística na Flórida",
-    "ids": [
-     "8efbb80245dd"
-    ]
-   },
-   {
-    "titulo": "BYD Dolphin GS tem aumento de preço",
-    "ids": [
-     "d6dcd7cfd2a2"
-    ]
-   },
-   {
-    "titulo": "Recall do Ford Territory por risco de incêndio",
+    "titulo": "Recall do Ford Territory",
     "ids": [
      "ce3c2d7cd331"
     ]
    },
    {
-    "titulo": "Nova etiqueta de origem de peças e carros feitos no Brasil",
+    "titulo": "Etiqueta de origem das peças de carros no Brasil",
     "ids": [
      "2c1b1fdada2d",
      "d1b446a7f5f2"
     ]
    },
    {
-    "titulo": "Checagem de fatos sobre vídeo de briga em fábrica",
+    "titulo": "Fake news sobre briga em fábrica da BYD",
     "ids": [
      "3c8c107a3b75"
     ]
    },
    {
-    "titulo": "Best of the Best: Fiat Toro MHEV leva como melhor lançamento na categoria picape",
+    "titulo": "SBM 400 2026 S - Tabela FIPE e Preço Atual",
     "ids": [
-     "ff7081ce341b"
+     "ed09e6cbf966"
     ]
    },
    {
-    "titulo": "Best of the Best: Geely EX5 EM-i leva prêmio principal de 2026",
+    "titulo": "KYMCO DOWNTOWN 2027 350i - Tabela FIPE e Preço Atual",
     "ids": [
-     "66702f367735"
+     "57939dc7376e"
     ]
    },
    {
-    "titulo": "Best of the Best: BMW M4 Competition é eleito o melhor esportivo acima de 500 cv de 2026",
+    "titulo": "Tabela FIPE",
     "ids": [
-     "04fc6410db3d"
+     "63a42de6bb8c"
     ]
    },
    {
-    "titulo": "Best of the Best: VW Golf GTI é eleito o melhor esportivo de até 500 cv de 2026",
+    "titulo": "YAMAHA FLUO 2025 125 ABS - Tabela FIPE e Preço Atual",
     "ids": [
-     "dfe7933c869b"
+     "754765282a93"
     ]
    },
    {
-    "titulo": "Best of the Best: BMW iX3 é eleito o melhor carro de luxo de 2026",
+    "titulo": "TRAXX JH 2000 125 G/ BEST - Tabela FIPE e Preço Atual",
     "ids": [
-     "68599f1e38e6"
+     "0b6657cf072e"
     ]
    },
    {
-    "titulo": "Best of the Best: Denza B5 é eleito o melhor SUV grande premium de 2026",
+    "titulo": "TRAXX JS 2010 250 ATV-5 MONTEZ 250 - Tabela FIPE e Preço Atual",
     "ids": [
-     "094a3be5d3bf"
+     "13a2aa427940"
     ]
    },
    {
-    "titulo": "Best of the Best: GWM Haval H7 é eleito o melhor SUV grande de até R$ 350 mil",
+    "titulo": "HUSQVARNA TE 0km 300 - Tabela FIPE e Preço Atual",
     "ids": [
-     "d113f1429da0"
+     "025f95522407"
     ]
    },
    {
-    "titulo": "Best of the Best: Jetour T2 4x4 é eleito o melhor SUV médio premium de 2026",
+    "titulo": "BRP Outlander MAX 2026 XT 850 4X4 Quadr. - Tabela FIPE e Preço Atual",
     "ids": [
-     "0422491ddd21"
+     "9210849f7751"
     ]
    },
    {
-    "titulo": "Best of the Best: Geely EX5 EM-i é eleito o melhor SUV médio de até R$ 250 mil",
+    "titulo": "TRIUMPH TIGER 0km 1200 RALLY BLACK Edition - Tabela FIPE e Preço Atual",
     "ids": [
-     "b3d0043d3d28"
+     "a73b9836e263"
     ]
    },
    {
-    "titulo": "Best of the Best: BYD Atto 2 PHEV é eleito o melhor SUV compacto de 2026",
+    "titulo": "BMW Série R 0km R 1300 GS Adventure Plus - Tabela FIPE e Preço Atual",
     "ids": [
-     "986206e8ada4"
+     "1cfe72cf204b"
     ]
    },
    {
-    "titulo": "Best of the Best: BYD Dolphin SE é eleito o melhor hatch de 2026",
+    "titulo": "Wake Cross 2026 TSI 1.0 TB 12V Flex Mec. - Tabela FIPE e Preço Atual",
     "ids": [
-     "6e989a6835b7"
+     "141de17a0872"
     ]
    },
    {
-    "titulo": "Best of the Best: Hyundai i20 é eleito o melhor carro de entrada de 2026",
+    "titulo": "HONDA XL 2026 750 TRANSALP - Tabela FIPE e Preço Atual",
     "ids": [
-     "8777dd4a3673"
-    ]
-   },
-   {
-    "titulo": "Porsche Cayenne 2026 Turbo GT 4.0 V8 - Tabela FIPE e Preço Atual",
-    "ids": [
-     "3ee491693d59"
-    ]
-   },
-   {
-    "titulo": "VW - VolksWagen Delivery 2024 Express Turbo Diesel (E6) - Tabela FIPE e Preço Atual",
-    "ids": [
-     "85e08620b2cc"
-    ]
-   },
-   {
-    "titulo": "Suzuki Jimny Sierra 2025 4STYLE ALLGRIP 1.5 16V Aut. - Tabela FIPE e Preço Atual",
-    "ids": [
-     "be3a1687c5ec"
-    ]
-   },
-   {
-    "titulo": "Peugeot Partner 2013 VAN 1.6 Flex 16V 5p - Tabela FIPE e Preço Atual",
-    "ids": [
-     "2e4225a6e128"
-    ]
-   },
-   {
-    "titulo": "Nissan D-21 1996 Pick-Up CD 4x2/4x4 2.7 Diesel - Tabela FIPE e Preço Atual",
-    "ids": [
-     "41efc4d7bba1"
-    ]
-   },
-   {
-    "titulo": "Nissan Frontier 2013 SV AT.CD 4x4 2.5 TB Diesel Mec. - Tabela FIPE e Preço Atual",
-    "ids": [
-     "cf42de5d3c48"
-    ]
-   },
-   {
-    "titulo": "Porsche Taycan 2026 4S (Elétrico) - Tabela FIPE e Preço Atual",
-    "ids": [
-     "ae26d8475abe"
-    ]
-   },
-   {
-    "titulo": "Toyota Corolla 0km ALTIS/A.Premiu. 2.0 Flex 16V Aut - Tabela FIPE e Preço Atual",
-    "ids": [
-     "a30ce7819e00"
-    ]
-   },
-   {
-    "titulo": "Nissan Frontier 2013 SE ATTACK CD 4x4 2.5 TB Diesel - Tabela FIPE e Preço Atual",
-    "ids": [
-     "947dad201a55"
-    ]
-   },
-   {
-    "titulo": "SSANGYONG Korando 2002 GLX 2.9 TB Diesel Int. 120cv Mec - Tabela FIPE e Preço Atual",
-    "ids": [
-     "24535e12ca5a"
-    ]
-   },
-   {
-    "titulo": "Volvo S80 2005 T6 2.8 BI-Turbo - Tabela FIPE e Preço Atual",
-    "ids": [
-     "3b3cf728c734"
-    ]
-   },
-   {
-    "titulo": "Peugeot 208 2013 Griffe 1.6 Flex 16V 5p Aut. - Tabela FIPE e Preço Atual",
-    "ids": [
-     "8534b6a8103c"
+     "8d9ab11285c8"
     ]
    }
   ],
@@ -2790,465 +2840,517 @@
     ],
     "enquadramentos": {},
     "usado_em": 1797533711.4858634
+   },
+   "275c5105242419e9": {
+    "resumo": "A General Motors anunciou a aquisição do controle integral da PACE (Planta Automotiva do Ceará), localizada em Horizonte, com conclusão prevista para o primeiro semestre de 2027 e dependência da aprovação do Cade. Com a compra, a montadora investirá mais R$ 1,4 bilhão na modernização e ampliação da capacidade produtiva, elevando o aporte total no Brasil para R$ 11,9 bilhões entre 2024 e 2028. A unidade monta atualmente modelos como Chevrolet Spark EUV, Captiva EV e Captiva PHEV, além de manter a fabricação de modelos da marca chinesa MG, conforme apontado pelo g1. A estrutura operacional e a gestão atual serão mantidas após a transação.",
+    "pontos": [
+     "GM compra controle integral da fábrica da PACE no Ceará por R$ 1,4 bilhão adicional.",
+     "Aporte eleva investimento total da montadora no Brasil para R$ 11,9 bilhões até 2028.",
+     "Conclusão do negócio é esperada para o primeiro semestre de 2027, sujeita ao Cade.",
+     "Fábrica continuará produzindo modelos eletrificados e manterá a atual equipe de gestão."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1797619583.666456
+   },
+   "d64ee4d778aece23": {
+    "resumo": "O Congresso dos Estados Unidos aprovou um projeto de lei para barrar por pelo menos 15 anos a importação, fabricação e venda de veículos e tecnologias automotivas ligados à China, seguindo para a sanção do presidente Donald Trump. A medida, apresentada como questão de segurança nacional e proteção à indústria americana, restringe softwares de conectividade e componentes a partir de 2027 e 2030, afetando também marcas tradicionais e fabricantes com participação chinesa. O governo chinês protestou contra a decisão, enquanto a mudança nas regras de isenção para empresas com até 20% de capital chinês beneficiou marcas como a Mercedes-Benz.",
+    "pontos": [
+     "Congresso dos EUA aprova projeto para barrar carros e tecnologias da China por 15 anos.",
+     "Texto segue para sanção de Donald Trump após ampla aprovação no Senado e na Câmara.",
+     "Restrições de softwares e componentes começam a valer a partir de 2027 e 2030.",
+     "Governo da China protestou contra a medida, classificada como politização do comércio."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1797619583.6664581
    }
   }
  },
  "politica": {
-  "chave": "988cb640a49a0234",
+  "chave": "a3a130d060dcdb6c",
   "grupos": [
    {
-    "titulo": "Fachin pede fim de decisões individuais e apela por cautela em conflito no STF",
+    "titulo": "Nikolas Ferreira se coloca à disposição para disputar presidência da Câmara",
     "ids": [
-     "d4c3d07bb155",
-     "e1820c5ec36d",
-     "9a532a622064",
-     "2b309d193d55",
-     "cab5b72af731",
-     "30717bc18cc7"
+     "20f042dff002"
     ]
    },
    {
-    "titulo": "Prisão de Leonardo Valverde, apontado como intermediário entre Ibaneis e Vorcaro",
+    "titulo": "Moraes reduz pena de Débora Rodrigues com base na Lei da Dosimetria",
     "ids": [
-     "156a2386dade",
-     "7813bee8e1c5",
-     "a4bc74795edd",
-     "dc79cecb7699"
+     "c566c90ca89d",
+     "64bde4d1df09",
+     "7c396bf4b5bd",
+     "16d6450842a8",
+     "56f2fb130171",
+     "6b3efaed4cc1"
     ]
    },
    {
-    "titulo": "Crise política e judicial em torno da vaga e diplomação de Deltan Dallagnol",
+    "titulo": "Dicas culturais e de lazer para as férias",
     "ids": [
-     "2f12e54685e8",
-     "5058f436bfdc",
-     "9a5349081eee",
-     "9af8114de8a3",
-     "45e49a9a7555",
-     "2a048cd8f097",
-     "f2f3e5864fed",
-     "d2dac6e251c0",
-     "c7b54708112c"
+     "b63cfc40ba6a"
     ]
    },
    {
-    "titulo": "Desabamento de casa deixa três mortos na zona leste de São Paulo",
+    "titulo": "Esquerda e centrão pedem cassação de Nikolas Ferreira",
     "ids": [
-     "2c53dcb70b22",
-     "c2904ce6ce15",
-     "4e14a3b84629",
-     "558c6e90b13e",
-     "cabe108f5580"
+     "8e95fc2afbe6"
     ]
    },
    {
-    "titulo": "Congresso aprova Orçamento de 2027 com recorde de emendas",
+    "titulo": "Opinião sobre julgamentos no Judiciário",
     "ids": [
-     "076bde787564",
-     "756964f025e4",
-     "f8602b58f0a4",
-     "97d752eebd0a",
-     "1d242bd2d27a",
-     "266536509afc"
+     "4e47bca55173"
     ]
    },
    {
-    "titulo": "Erika Hilton anuncia filiação ao PT após reunião com Lula",
+    "titulo": "Crise energética no Irã",
     "ids": [
-     "928b74fd3033",
-     "350230785e3b",
-     "a426e02d8bd6"
+     "bfad91c31ba2"
     ]
    },
    {
-    "titulo": "Naufrágio de embarcação com migrantes deixa 14 mortos na costa da Itália",
+    "titulo": "Senado dos EUA aprova lei agrícola",
     "ids": [
-     "80e05be55190",
-     "6290b0deab32"
+     "847451089ce3"
     ]
    },
    {
-    "titulo": "Criação de bancada cristã na Câmara dos Deputados",
+    "titulo": "Motorista é parado em blitz por película escura em carro",
     "ids": [
-     "e106ff16287d",
-     "f770085069a9"
+     "5bce38aad433"
     ]
    },
    {
-    "titulo": "Dólar abre em alta e é cotado a R$ 5,6738 nesta sexta-feira",
+    "titulo": "Pedido de cassação da senadora eleita Samanda Alves",
     "ids": [
-     "455ae213f828"
+     "91febaaec4f1"
     ]
    },
    {
-    "titulo": "Potenciais impactos do bem-estar animal nas exportações da pecuária brasileira",
+    "titulo": "Previsão para o salário mínimo em 2027",
     "ids": [
-     "52318379bd65"
+     "472b6cbd60f4",
+     "78efc529a6df"
     ]
    },
    {
-    "titulo": "Paradoxo da escolha: o impacto psicológico de ter opções demais",
+    "titulo": "Pesquisa eleitoral na Argentina aponta equilíbrio",
     "ids": [
-     "a11da8443c49"
+     "5320a35cc6c5"
     ]
    },
    {
-    "titulo": "Expectativas e vazamentos sobre o novo filme de Vingadores da Marvel",
+    "titulo": "Estado de saúde do ex-presidente José Sarney",
     "ids": [
-     "43a2f4b2aa0e"
+     "cea62a4670d4"
     ]
    },
    {
-    "titulo": "Flávio Bolsonaro cobra voto aberto na eleição para presidente do Senado",
+    "titulo": "Discussão sobre o sucessor de António Guterres na ONU",
     "ids": [
-     "f51802b7e3fb"
+     "776f983720e2"
     ]
    },
    {
-    "titulo": "Celina Leão afirma que BRB seguirá sob controle público",
+    "titulo": "Alexandre de Moraes arquiva inquérito sobre suposta interferência de Bolsonaro na PF",
     "ids": [
-     "0068f3b70586"
+     "ae214d24aaf7",
+     "2f7d520c7f2c",
+     "7a781afb9f21",
+     "022c165869d3",
+     "18efb3ce9f6c",
+     "b09b38c3f327",
+     "8bea04a229dc",
+     "d5786db655a1",
+     "f6aeca9845c3",
+     "1ab51d0b3c80"
     ]
    },
    {
-    "titulo": "História e características da vila de Paranapiacaba em São Paulo",
+    "titulo": "História de fabricante paulista de amortecedores",
     "ids": [
-     "55da250f7172"
+     "d971973d397f"
     ]
    },
    {
-    "titulo": "Avanços e pesquisas na medicina para reprodução de próteses de joelho",
+    "titulo": "Edson Fachin comenta ano no STF e propõe código de ética",
     "ids": [
-     "8ffd1127264b"
+     "e27d78e7e2cc",
+     "b209caf5fa5d",
+     "2b0edb5a2ee4",
+     "6ade999363f1"
     ]
    },
    {
-    "titulo": "Legislação trabalhista sobre a integração de gorjetas e taxa de serviço no salário",
+    "titulo": "Briga em UPA de Planaltina no DF",
     "ids": [
-     "ff3c5ec24c0b"
+     "1e99a32cd637"
     ]
    },
    {
-    "titulo": "Análise da atuação do STF e do ministro Flávio Dino nas eleições de 2026",
+    "titulo": "Preparativos e custos para a festa de posse presidencial",
     "ids": [
-     "95c043e9a678"
+     "548753a620aa",
+     "de5156a13dd5"
     ]
    },
    {
-    "titulo": "Prazo limite para empresas pagarem a segunda parcela do 13º salário",
+    "titulo": "Lula fala sobre ajuste fiscal ao lado de executivo",
     "ids": [
-     "c17d8fc91519",
-     "1e32a4bfd437"
+     "69c05cbfd0a2",
+     "a4222f8028f4"
     ]
    },
    {
-    "titulo": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro",
+    "titulo": "Reflexões sobre o impacto das mídias sociais",
     "ids": [
-     "d97221be825d"
+     "f2ecf82d2867"
     ]
    },
    {
-    "titulo": "Previsão do tempo aponta chuvas no Sudeste e calor no restante do país",
+    "titulo": "Cerimônia de diplomação de eleitos no Distrito Federal",
     "ids": [
-     "78a157ea26ed",
-     "950735092c67",
-     "0bee37b66501",
-     "eab9b006c178"
+     "efedbcdb7cf6"
     ]
    },
    {
-    "titulo": "Riscos de incêndio causados por sobrecarga em tomadas elétricas",
+    "titulo": "Incidente com pedestre na Rodoviária de Brasília",
     "ids": [
-     "f5dfd49cb8a0"
+     "f0ff8f01edbe"
     ]
    },
    {
-    "titulo": "Ministro Mendonça revoga medidas de Moraes e retira tornozeleira de auditor",
+    "titulo": "Comportamento da ave quero-quero",
     "ids": [
-     "c4103a84c208"
+     "c034477cbbd7"
     ]
    },
    {
-    "titulo": "Críticas de advogado de Trump a declarações sobre exílio de líderes de Cuba",
+    "titulo": "Edson Fachin comandará o plantão do recesso no STF",
     "ids": [
-     "5240b5b8342d"
+     "372d0305de9a",
+     "cc77ed7f1c42",
+     "f9c183dc0e54"
     ]
    },
    {
-    "titulo": "Tarcísio pretende realizar nova rodada de conversas com aliados em janeiro",
+    "titulo": "Declarações e defesas envolvendo ministros do STF e TSE",
     "ids": [
-     "e8d35344b0c0"
+     "aac464b53757"
     ]
    },
    {
-    "titulo": "Últimas notícias da região de São Paulo",
+    "titulo": "Incêndio em apartamento no Guará e resgate de gatos",
     "ids": [
-     "b8b7a2272640",
-     "09fef15a6344",
-     "f7246dfe7186",
-     "1684040d6d23",
-     "58970eb60b67",
-     "689c92466167",
-     "a0a2911f2c61"
+     "5cefca525f3d"
     ]
    },
    {
-    "titulo": "Análise da popularidade e mercado da motocicleta Yamaha Factor 125",
+    "titulo": "História de colonização em Bento Gonçalves",
     "ids": [
-     "7c3d1b4ed351"
+     "c2876324a9d2"
     ]
    },
    {
-    "titulo": "Congresso aprova regra para blindar recursos do Fundo Partidário contra cortes",
+    "titulo": "Carro preso em enxurrada em Ceilândia",
     "ids": [
-     "212c98561cdf"
+     "26a325e5905b"
     ]
    },
    {
-    "titulo": "Balanço do encerramento do ano judiciário no STF",
+    "titulo": "Regras sobre pensão por morte para estudantes",
     "ids": [
-     "83ccd12dd408"
+     "5ba75677878f"
     ]
    },
    {
-    "titulo": "Javier Milei faz críticas veladas a Lula em fórum internacional em Miami",
+    "titulo": "Menina viraliza com pergunta inusitada a repórter",
     "ids": [
-     "b217321f8c16"
+     "4826881178b3"
     ]
    },
    {
-    "titulo": "Regras de prescrição judicial para dívidas antigas de cartão de crédito",
+    "titulo": "Câmara e Senado marcam votações para véspera do recesso",
     "ids": [
-     "ccd4ea5bfa65"
+     "19e47497647f"
     ]
    },
    {
-    "titulo": "Importância da diplomacia e do diálogo internacional",
+    "titulo": "Previsão do tempo com calor e chuva forte em São Paulo",
     "ids": [
-     "ea02f0568dd5"
+     "a529128ce647"
     ]
    },
    {
-    "titulo": "Folha critica Lula e Janones por postura em relação à imprensa",
+    "titulo": "Moraes cobra conclusão de inquérito sobre redes sociais atribuídas a Mauro Cid",
     "ids": [
-     "bb246ebcdb56"
+     "82862baf045e"
     ]
    },
    {
-    "titulo": "Previsões astrológicas e horóscopo semanal",
+    "titulo": "Santander reduz previsão de crescimento do Brasil em 2027",
     "ids": [
-     "41b0f7789f85",
-     "4971b7a5a460",
-     "6e933925f396"
+     "b01d6ad62c73"
     ]
    },
    {
-    "titulo": "Previsões de cibersegurança e novos golpes com inteligência artificial para 2027",
+    "titulo": "Incêndio em casa em Santa Maria no Distrito Federal",
     "ids": [
-     "0679e1053878"
+     "88d83e8ade57"
     ]
    },
    {
-    "titulo": "Expectativas sobre o futuro político do ministro Dario Durigan",
+    "titulo": "Prazo para pagamento da segunda parcela do 13º salário",
     "ids": [
-     "9df90de82065"
+     "02029cb2f73d"
     ]
    },
    {
-    "titulo": "Transmissão do noticiário matinal da Revista Oeste",
+    "titulo": "Secretário dos EUA prevê denúncia contra ex-executiva da Nvidia",
     "ids": [
-     "8d9107bfb2f6"
+     "cec5e28eac58"
     ]
    },
    {
-    "titulo": "Hugo Motta propõe isolar o PL em troca de apoio à reeleição na Câmara",
+    "titulo": "Partidas de futebol e transmissões",
     "ids": [
-     "fd9c1b3a71b7"
+     "a3f01b5d7604",
+     "c85463991759"
     ]
    },
    {
-    "titulo": "Definição dos grupos do Red Bull Bragantino na Copa São Paulo de Futebol Júnior 2027",
+    "titulo": "Projeção da dívida pública pela IFI",
     "ids": [
-     "e3b4dc88b317"
+     "acf38b7d81d0",
+     "ffaa322cf22f"
     ]
    },
    {
-    "titulo": "Análise da campanha do Palmeiras em campeonatos mundiais de clubes",
+    "titulo": "Declarações de Lula sobre Flávio Bolsonaro",
     "ids": [
-     "255be29c7677"
+     "5fef5d1c69ff"
     ]
    },
    {
-    "titulo": "Especialista avalia legado de harmonia deixado por Múcio entre militares e governo",
+    "titulo": "Articulações políticas para vagas na Agência Nacional de Mineração",
     "ids": [
-     "d591eea0d85d"
+     "cf7f33505502"
     ]
    },
    {
-    "titulo": "Proposta do Conselho da Paz de Trump para treinamento de força policial em Gaza",
+    "titulo": "Últimas notícias de São Paulo",
     "ids": [
-     "2ee408baa469"
+     "eeef4b2a559e",
+     "1ea6dfc108fc",
+     "a1037057cac5"
     ]
    },
    {
-    "titulo": "Aumento no número de vítimas em explosão de mina de carvão na Índia",
+    "titulo": "Críticas à redução de verbas do Sistema S",
     "ids": [
-     "e1092d1526c8"
+     "ce289b2f50d4"
     ]
    },
    {
-    "titulo": "Jornal Estadão critica comportamento de Lula durante cúpula do G20",
+    "titulo": "Possibilidade de nova eleição para o Senado no Paraná",
     "ids": [
-     "d0e532c3575e"
+     "5630ebadc73d"
     ]
    },
    {
-    "titulo": "Deslizamento de terra nos Andes peruanos deixa dezenas de mortos",
+    "titulo": "Declarações de Mantega sobre Guido Trabuco na Fazenda",
     "ids": [
-     "ce598f4903cf"
+     "5b822bca9c9e"
     ]
    },
    {
-    "titulo": "Notícias gerais sobre política do governo, Congresso e STF",
+    "titulo": "Diretor-geral da PF defende atuação da instituição",
     "ids": [
-     "a451eb57fd9e"
+     "faef4cb1f971"
     ]
    },
    {
-    "titulo": "Análise de consultoria aponta riscos para popularidade de Lula em 2027",
+    "titulo": "Diplomação de Tarcísio de Freitas em São Paulo",
     "ids": [
-     "33cd7bfcaadb"
+     "58d547f5b143",
+     "60f68f466a0d"
     ]
    },
    {
-    "titulo": "Cobrança por representatividade e indicação de mulheres negras ao STF",
+    "titulo": "Negociações do Palmeiras por reforços no mercado",
     "ids": [
-     "d87fd903fbae"
+     "6ab25d47996b"
     ]
    },
    {
-    "titulo": "Governo tentou adiar auditorias da CGU sobre programas sociais",
+    "titulo": "Balanço de ocorrências dos bombeiros durante temporal no DF",
     "ids": [
-     "34e621d68df8"
+     "ffaf19f85158"
     ]
    },
    {
-    "titulo": "Perspectivas para a regulamentação da inteligência artificial no Congresso",
+    "titulo": "Parlamento alemão debate avaliação sobre proibição da AfD",
     "ids": [
-     "ab1365cc756e"
+     "5180a532a043"
     ]
    },
    {
-    "titulo": "Negociações partidárias para ocupação de ministérios no governo Lula",
+    "titulo": "Acidente de trânsito na rodovia DF-128",
     "ids": [
-     "ffa1d0bcf36c"
+     "333572b29004"
     ]
    },
    {
-    "titulo": "Agenda de eventos culturais e shows no Distrito Federal para o fim de semana",
+    "titulo": "Articulações partidárias para pastas no governo federal",
     "ids": [
-     "12d03c8226cd"
+     "de430e7beadd",
+     "590ce440e68f"
     ]
    },
    {
-    "titulo": "Propostas legislativas pendentes de votação para o próximo ano",
+    "titulo": "Clubes europeus demonstram interesse em jogador do Atlético-MG",
     "ids": [
-     "819d8d5ff5c5"
+     "a0f87d239192"
     ]
    },
    {
-    "titulo": "Articulações políticas no Senado para reeleição de Davi Alcolumbre",
+    "titulo": "Desafios das empresas com a reforma tributária",
     "ids": [
-     "3e50125ac330"
+     "37767889ef5b"
     ]
    },
    {
-    "titulo": "Debate histórico sobre a volta do financiamento empresarial de campanhas eleitorais",
+    "titulo": "Situação contratual de atacante do Fluminense",
     "ids": [
-     "2abfb5af15b4"
+     "50c84c46c11c"
     ]
    },
    {
-    "titulo": "Davi Alcolumbre descarta votação de fim da reeleição e agências reguladoras em 2026",
+    "titulo": "Impasse e conflitos jurídicos sobre o caso de Deltan Dallagnol",
     "ids": [
-     "72cb43fbf432"
+     "bd95dd3cbfd0",
+     "f5796ced8511",
+     "b9cbe2659e14",
+     "5060c02f270c",
+     "288bde406f3b"
     ]
    },
    {
-    "titulo": "STM condena militares e civis por roubo de armas de guerra do Exército",
+    "titulo": "Operação da Polícia Federal atinge Ibaneis Rocha e Banco Master",
     "ids": [
-     "7071496fb2d9"
+     "4ad06f73c608",
+     "bdf8f04a7413",
+     "9498ca97feba",
+     "22baf6be4406"
     ]
    },
    {
-    "titulo": "Márcio Canella pede ao TRE-RJ para ser diplomado por procuração",
+    "titulo": "STF rejeita pedido para adiar início da Reforma Tributária",
     "ids": [
-     "6cc39eb9df45"
+     "0321434485fe"
     ]
    },
    {
-    "titulo": "TSE oficializa união entre PSB e PDT em federação partidária",
+    "titulo": "Debates sobre política econômica e gastos públicos no início do governo",
     "ids": [
-     "24d1999bc019"
+     "6b392fadc7ca"
     ]
    },
    {
-    "titulo": "Sugestão de André Janones sobre ações contra críticos gera alerta de assédio judicial",
+    "titulo": "Receitas culinárias para as festas de fim de ano",
     "ids": [
-     "60b69bfe5205"
+     "7ea0b1a3abdb"
     ]
    },
    {
-    "titulo": "Congresso derruba veto de Lula e libera emendas a pequenos municípios inadimplentes",
+    "titulo": "Opiniões de Nikolas Ferreira sobre familiares de Bolsonaro",
     "ids": [
-     "7d814c8840ac"
+     "85514bccb4b2"
     ]
    },
    {
-    "titulo": "Alckmin defende atuação mais firme do governo federal no combate ao crime",
+    "titulo": "Justiça libera posse de dirigente no Corinthians",
     "ids": [
-     "d98f9e6e1dcd"
+     "52443f6a4c20"
     ]
    },
    {
-    "titulo": "Congresso derruba vetos presidenciais a reajustes de servidores públicos",
+    "titulo": "Lula sanciona lei de incentivos fiscais para catadores de recicláveis",
     "ids": [
-     "ed6d827f26af"
+     "68359610b260"
     ]
    },
    {
-    "titulo": "Futuro ministro da Fazenda reúne-se com presidente do STJ para debater pautas econômicas",
+    "titulo": "Compra de caças Gripen pelo Brasil",
     "ids": [
-     "997d36860071"
+     "e8be76605267"
     ]
    },
    {
-    "titulo": "Histórico e impacto da construção da Usina Hidrelétrica de Três Gargantas na China",
+    "titulo": "Representação contra deputado eleito Pedro Rousseff no Conselho de Ética",
     "ids": [
-     "fca8ebd55c51"
+     "eb3609e9c2d0"
     ]
    },
    {
-    "titulo": "Aproximação entre o governo Lula e o partido Podemos",
+    "titulo": "Douglas Ruas é diplomado governador do Rio de Janeiro",
     "ids": [
-     "518a36007aa8"
+     "62098caebc6d"
     ]
    },
    {
-    "titulo": "Aumento expressivo nas queimadas em florestas públicas na Amazônia",
+    "titulo": "Avaliação das relações entre Brasil e Estados Unidos",
     "ids": [
-     "fd96a659f9c8"
+     "e49a805f4a51"
     ]
    },
    {
-    "titulo": "Articulação de Gilmar Mendes por sessão plenária para debater liminares no STF",
+    "titulo": "Justiça determina desligamento de enfeites de Natal em São Paulo",
     "ids": [
-     "47a7a0c4ded9"
+     "1d83a104586d"
     ]
    },
    {
-    "titulo": "Análise sobre interferência política do STF no caso Deltan Dallagnol",
+    "titulo": "Declarações e visões de mandatos parlamentares",
     "ids": [
-     "f7289debcc6c"
+     "deee3384905d"
+    ]
+   },
+   {
+    "titulo": "Artigo de opinião sobre o formato de cadeira vazia",
+    "ids": [
+     "3249074203b9"
+    ]
+   },
+   {
+    "titulo": "Condenação de ex-vereador Camilo Cristófaro",
+    "ids": [
+     "51dfdd7bfd0c"
+    ]
+   },
+   {
+    "titulo": "Alcolumbre adia votações sobre fim da reeleição e agências reguladoras",
+    "ids": [
+     "fc03b17d3fda"
+    ]
+   },
+   {
+    "titulo": "STF derruba proteção a juízes contra acusações de prevaricação",
+    "ids": [
+     "fd97599c83ec"
+    ]
+   },
+   {
+    "titulo": "Criação de verba para reforma em anexo da Câmara no Orçamento",
+    "ids": [
+     "fa65935b533c"
+    ]
+   },
+   {
+    "titulo": "Arrecadação federal atinge recorde em novembro",
+    "ids": [
+     "649fc3e80e6f"
     ]
    }
   ],
@@ -4221,6 +4323,148 @@
      "6290b0deab32": "Apresenta de forma direta e concisa em título o naufrágio na costa da Itália."
     },
     "usado_em": 1797596327.6753893
+   },
+   "41744177ac078187": {
+    "resumo": "O ministro Alexandre de Moraes, do STF, determinou o arquivamento do inquérito que investigava uma suposta interferência de Jair Bolsonaro na Polícia Federal. A decisão, tomada nesta sexta-feira (18), atendeu a um pedido da Procuradoria-Geral da República. A apuração havia sido aberta em 2020 após acusações do então ministro Sergio Moro. Com a decisão, o processo é encerrado por falta de provas.",
+    "pontos": [
+     "Moraes arquiva inquérito sobre interferência de Bolsonaro na PF.",
+     "Decisão atende a pedido da Procuradoria-Geral da República.",
+     "Investigação foi aberta em 2020 após acusações de Sergio Moro."
+    ],
+    "enquadramentos": {
+     "ae214d24aaf7": "Detalha o histórico do inquérito de mão dupla e as mensagens analisadas, destacando o papel da PGR e o depoimento de Moro.",
+     "7a781afb9f21": "Enfatiza que Moraes acolheu a recomendação da PGR e detalha os antecedentes das acusações feitas por Sergio Moro em 2020.",
+     "18efb3ce9f6c": "Enquadra o fato como 'mais um inquérito contra Bolsonaro' arquivado pelo STF.",
+     "f6aeca9845c3": "Destaca expressamente a falta de provas como o motivo principal para o arquivamento determinado por Alexandre de Moraes."
+    },
+    "usado_em": 1797619647.8900194
+   },
+   "b93fa4398bf2dbcf": {
+    "resumo": "O ministro Alexandre de Moraes reduziu de 14 para 9 anos e 6 meses a pena da cabeleireira Débora Rodrigues dos Santos, condenada pelos atos de 8 de janeiro. A decisão desta sexta-feira (18) baseou-se na nova Lei da Dosimetria. O magistrado reconheceu que ela não liderou nem financiou os atos, mas manteve a prisão domiciliar e a multa.",
+    "pontos": [
+     "Pena de Débora Rodrigues é reduzida de 14 para 9 anos e 6 meses.",
+     "Decisão aplica a nova Lei da Dosimetria em caso dos atos de 8 de janeiro.",
+     "Moraes pontuou que a ré não teve papel de liderança ou financiamento."
+    ],
+    "enquadramentos": {
+     "c566c90ca89d": "Usa o apelido popular da ré no título e destaca a aplicação da Lei da Dosimetria.",
+     "64bde4d1df09": "Detalha os fundamentos legais da decisão e contextualiza a gravidade dos crimes e a manutenção da prisão domiciliar.",
+     "16d6450842a8": "Apresenta o detalhamento completo da distribuição original das penas e a proporção da redução aplicada pela nova legislação."
+    },
+    "usado_em": 1797619647.8900216
+   },
+   "03b6b3ad98545a82": {
+    "resumo": "O presidente do STF, Edson Fachin, cobrou uma solução definitiva do TSE sobre a diplomação do senador eleito Deltan Dallagnol e criticou a sucessão de decisões individuais contraditórias. Fachin alertou que poderá intervir caso o colegiado não resolva o impasse gerado por liminares cruzadas entre ministros.",
+    "pontos": [
+     "Fachin cobra solução do TSE sobre a diplomação de Deltan Dallagnol.",
+     "Críticas à sucessão de liminares conflitantes entre ministros do STF e do TSE.",
+     "Presidente do STF não descarta intervenção caso o impasse persista."
+    ],
+    "enquadramentos": {
+     "f5796ced8511": "Detalha o ultimato de Fachin como um alerta contra a 'anomia decisória' decorrente da guerra de liminares sobre Deltan.",
+     "b9cbe2659e14": "Associa o impasse de Deltan aos discursos do encerramento do ano judiciário, destacando as críticas de Gilmar Mendes às 'liminares autofágicas'."
+    },
+    "usado_em": 1797619647.890022
+   },
+   "f3ed911aaee3b125": {
+    "resumo": "O presidente do STF, Edson Fachin, classificou 2026 como um 'ano de asperezas' durante o encerramento do ano judiciário nesta sexta-feira (18). Ele defendeu decisões colegiadas e anunciou que recebeu de Cármen Lúcia uma proposta de código de ética para os ministros, que será analisada em 90 dias.",
+    "pontos": [
+     "Fachin define 2026 como 'ano de asperezas' no STF.",
+     "Recebida proposta de código de ética elaborada por Cármen Lúcia.",
+     "Prazo de 90 dias estipulado para análise do documento pelos ministros."
+    ],
+    "enquadramentos": {
+     "2b0edb5a2ee4": "Conecta o anúncio do código de ética à proposta encaminhada pela OAB-SP e menciona a crise gerada pelo caso Banco Master.",
+     "6ade999363f1": "Enfatiza as declarações de Fachin sobre transparência e o apelo à colegialidade, citando também os discursos de Gilmar Mendes."
+    },
+    "usado_em": 1797619647.8900228
+   },
+   "8d5f5b5d811f1479": {
+    "resumo": "O ministro Edson Fachin decidiu permanecer no comando do STF durante todo o recesso de janeiro de 2027, sem repassar a presidência temporária ao vice Alexandre de Moraes. A decisão ocorre em meio a disputas internas na Corte, enquanto diversos ministros optaram por continuar atuando em regime de plantão parcial.",
+    "pontos": [
+     "Fachin comandará o STF durante todo o período de recesso.",
+     "Vice-presidente Alexandre de Moraes não assumirá a presidência temporária.",
+     "Vários ministros optaram por continuar trabalhando durante janeiro."
+    ],
+    "enquadramentos": {
+     "cc77ed7f1c42": "Associa a decisão de Fachin de não dividir o plantão com Moraes ao clima de disputa interna e aos relatórios da PF envolvendo ministros.",
+     "f9c183dc0e54": "Detalha a atuação dos demais ministros durante o recesso e a divisão de jurisdições na Corte."
+    },
+    "usado_em": 1797619647.890023
+   },
+   "f53273148922295c": {
+    "resumo": "Em evento em São Paulo ao lado do futuro ministro da Fazenda, Luiz Carlos Trabuco, o presidente Lula defendeu a necessidade de ajuste fiscal e responsabilidade orçamentária. Lula afirmou que o governo precisa cuidar das contas para evitar que o povo pague por eventuais erros de cálculo.",
+    "pontos": [
+     "Lula defende responsabilidade fiscal ao lado de Luiz Carlos Trabuco.",
+     "Presidente destacou que o governo precisa ajustar contas para proteger os mais pobres.",
+     "Declaração ocorreu em evento sobre reciclagem e catadores."
+    ],
+    "enquadramentos": {
+     "a4222f8028f4": "Destaca trechos do discurso de Lula sobre priorizar os trabalhadores e evitar gastos superiores aos ganhos econômicos."
+    },
+    "usado_em": 1797619647.8900235
+   },
+   "789357b38541d63b": {
+    "resumo": "O governador reeleito de São Paulo, Tarcísio de Freitas, foi diplomado nesta sexta-feira (18) pelo TRE-SP para seu segundo mandato. A cerimônia na capital paulista também diplomou o vice Felício Ramuth e parlamentares eleitos, sendo marcada por manifestações políticas da plateia.",
+    "pontos": [
+     "Tarcísio de Freitas é diplomado para segundo mandato em São Paulo.",
+     "Cerimônia ocorreu na Sala São Paulo e diplomou vice e parlamentares.",
+     "Evento teve momentos de protestos e manifestações políticas."
+    ],
+    "enquadramentos": {
+     "60f68f466a0d": "Detalha os números da eleição de Tarcísio e relata os protestos e manifestações ocorridos durante a cerimônia de diplomação."
+    },
+    "usado_em": 1797619647.8900237
+   },
+   "470367ed6e3b6bf4": {
+    "resumo": "O PC do B busca espaço na Esplanada dos Ministérios e reivindica a pasta do Meio Ambiente, gerando resistência interna e cobranças de ambientalistas pela escolha de um nome técnico. O presidente Lula avalia a montagem da equipe ministerial e o rearranjamento de partidos aliados.",
+    "pontos": [
+     "PC do B cobra espaço no Meio Ambiente e enfrenta resistência de ambientalistas.",
+     "Lula articula a composição de sua equipe ministerial com partidos aliados.",
+     "Nomes como Marina Silva e João Paulo Capobianco são cotados para a pasta."
+    ],
+    "enquadramentos": {
+     "de430e7beadd": "Enquadra a articulação como um quebra-cabeça de Lula para acomodar o PC do B diante da resistência de servidores e entidades ambientalistas."
+    },
+    "usado_em": 1797619647.8900242
+   },
+   "56ffef11cbe7552d": {
+    "resumo": "O ministro André Mendonça determinou o bloqueio de bens do ex-governador do DF Ibaneis Rocha e de Antônio Rueda no âmbito das investigações do Banco Master. A Polícia Federal também prendeu preventivamente o empresário Leonardo Valverde, apontado como intermediario de propinas e transporte de dinheiro vivo.",
+    "pontos": [
+     "STF determina bloqueio de bens de Ibaneis Rocha e Antônio Rueda.",
+     "Polícia Federal prende empresário suspeito de intermediar propinas.",
+     "Investigação apura irregularidades ligadas ao Banco Master e ao BRB."
+    ],
+    "enquadramentos": {
+     "4ad06f73c608": "Foca no bloqueio de bens determinado por André Mendonça e nas declarações da defesa de Ibaneis classificando a medida como desproporcional.",
+     "bdf8f04a7413": "Enfatiza os detalhes da prisão de Leonardo Valverde e o suposto esquema de transporte de dinheiro vivo para agentes públicos."
+    },
+    "usado_em": 1797619647.8900247
+   },
+   "a7557ddbe1809d96": {
+    "resumo": "Relatório da Instituição Fiscal Independente (IFI) aponta que a dívida bruta do governo geral pode subir para quase 110% do PIB até 2037. O órgão do Senado indicou que seria necessário um superávit primário maior para estabilizar o endividamento e revisou para baixo as projeções de crescimento do PIB.",
+    "pontos": [
+     "IFI projeta dívida pública alcançando 109,7% do PIB em 2037.",
+     "Estimativa de crescimento do PIB brasileiro foi reduzida para 2026 e 2027.",
+     "Superávit necessário para estabilizar a dívida subiu para 2,7% do PIB."
+    ],
+    "enquadramentos": {
+     "acf38b7d81d0": "Destaca os dados de longo prazo da dívida pública e as reduções nas projeções de crescimento econômico feitas pela IFI.",
+     "ffaa322cf22f": "Enfatiza que o ajuste fiscal planejado pelo governo seria insuficiente para conter a alta do endividamento diante das taxas de juros."
+    },
+    "usado_em": 1797619647.890025
+   },
+   "0b46c003f0180c13": {
+    "resumo": "Projeções baseadas nas regras atuais de reajuste apontam que o salário mínimo em 2027 deverá chegar a R$ 1.743. O cálculo considera a inflação pelo INPC e o crescimento do PIB, aguardando a publicação de decreto oficial pelo governo federal.",
+    "pontos": [
+     "Projeção indica salário mínimo de R$ 1.743 para o ano de 2027.",
+     "Cálculo baseia-se no INPC acumulado e na variação real do PIB.",
+     "Valor oficial depende de decreto presidencial a ser publicado."
+    ],
+    "enquadramentos": {
+     "472b6cbd60f4": "Detalha os índices econômicos utilizados para chegar à estimativa do novo piso nacional e ressalta a necessidade de formalização por decreto."
+    },
+    "usado_em": 1797619647.8900251
    }
   }
  }
