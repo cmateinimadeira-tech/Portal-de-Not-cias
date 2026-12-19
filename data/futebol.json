@@ -1263,7 +1263,7 @@
     {
      "id": 560700,
      "data": "2026-12-19T17:30:00Z",
-     "status": "IN_PLAY",
+     "status": "FINISHED",
      "rodada": 16,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1278,8 +1278,8 @@
       "sigla": "TOT",
       "escudo": "https://crests.football-data.org/73.png"
      },
-     "gols_casa": 0,
-     "gols_fora": 0,
+     "gols_casa": 2,
+     "gols_fora": 1,
      "liga": "PL"
     },
     {
@@ -1751,7 +1751,7 @@
     {
      "id": 564792,
      "data": "2026-12-19T17:30:00Z",
-     "status": "IN_PLAY",
+     "status": "FINISHED",
      "rodada": 17,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1767,13 +1767,13 @@
       "escudo": "https://crests.football-data.org/94.png"
      },
      "gols_casa": 1,
-     "gols_fora": 1,
+     "gols_fora": 3,
      "liga": "PD"
     },
     {
      "id": 564793,
      "data": "2026-12-19T20:00:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "rodada": 17,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1788,8 +1788,8 @@
       "sigla": "RSO",
       "escudo": "https://crests.football-data.org/92.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 2,
+     "gols_fora": 0,
      "liga": "PD"
     },
     {
@@ -2305,7 +2305,7 @@
     {
      "id": 558479,
      "data": "2026-12-19T17:00:00Z",
-     "status": "IN_PLAY",
+     "status": "FINISHED",
      "rodada": 16,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -2321,13 +2321,13 @@
       "escudo": "https://crests.football-data.org/7397.png"
      },
      "gols_casa": 1,
-     "gols_fora": 0,
+     "gols_fora": 1,
      "liga": "SA"
     },
     {
      "id": 558481,
      "data": "2026-12-19T19:45:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "rodada": 16,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -2342,8 +2342,8 @@
       "sigla": "JUV",
       "escudo": "https://crests.football-data.org/109.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 0,
+     "gols_fora": 2,
      "liga": "SA"
     },
     {
@@ -2851,7 +2851,7 @@
     {
      "id": 565898,
      "data": "2026-12-19T17:30:00Z",
-     "status": "IN_PLAY",
+     "status": "FINISHED",
      "rodada": 14,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -2866,7 +2866,7 @@
       "sigla": "BVB",
       "escudo": "https://crests.football-data.org/4.png"
      },
-     "gols_casa": 1,
+     "gols_casa": 2,
      "gols_fora": 0,
      "liga": "BL1"
     },
@@ -3335,5 +3335,5 @@
    }
   ]
  },
- "atualizado_em": "2026-12-19T17:50:45.479701+00:00"
+ "atualizado_em": "2026-12-19T21:09:56.065448+00:00"
 }
