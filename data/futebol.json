@@ -1175,7 +1175,7 @@
     {
      "id": 560695,
      "data": "2026-12-19T12:30:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "rodada": 16,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1190,8 +1190,8 @@
       "sigla": "NEW",
       "escudo": "https://crests.football-data.org/67.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 1,
+     "gols_fora": 0,
      "liga": "PL"
     },
     {
@@ -1707,7 +1707,7 @@
     {
      "id": 564797,
      "data": "2026-12-19T13:00:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "rodada": 17,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1722,8 +1722,8 @@
       "sigla": "SAN",
       "escudo": "https://crests.football-data.org/5335.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 0,
+     "gols_fora": 0,
      "liga": "PD"
     },
     {
@@ -3335,5 +3335,5 @@
    }
   ]
  },
- "atualizado_em": "2026-12-18T21:51:46.225072+00:00"
+ "atualizado_em": "2026-12-19T13:06:44.682711+00:00"
 }
