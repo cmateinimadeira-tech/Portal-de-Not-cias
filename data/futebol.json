@@ -1883,7 +1883,7 @@
     {
      "id": 564796,
      "data": "2026-12-20T20:00:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 17,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1898,8 +1898,8 @@
       "sigla": "RMA",
       "escudo": "https://crests.football-data.org/86.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 0,
+     "gols_fora": 3,
      "liga": "PD"
     },
     {
@@ -2437,7 +2437,7 @@
     {
      "id": 558483,
      "data": "2026-12-20T19:45:00Z",
-     "status": "IN_PLAY",
+     "status": "FINISHED",
      "rodada": 16,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -2452,8 +2452,8 @@
       "sigla": "NAP",
       "escudo": "https://crests.football-data.org/113.png"
      },
-     "gols_casa": 0,
-     "gols_fora": 0,
+     "gols_casa": 2,
+     "gols_fora": 2,
      "liga": "SA"
     }
    ]
@@ -2917,7 +2917,7 @@
     {
      "id": 565893,
      "data": "2026-12-20T18:30:00Z",
-     "status": "IN_PLAY",
+     "status": "FINISHED",
      "rodada": 14,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -2932,7 +2932,7 @@
       "sigla": "BMG",
       "escudo": "https://crests.football-data.org/18.png"
      },
-     "gols_casa": 1,
+     "gols_casa": 2,
      "gols_fora": 1,
      "liga": "BL1"
     }
@@ -3425,5 +3425,5 @@
    }
   ]
  },
- "atualizado_em": "2026-12-20T19:58:22.680141+00:00"
+ "atualizado_em": "2026-12-21T19:46:28.938232+00:00"
 }
