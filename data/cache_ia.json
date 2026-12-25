@@ -1,208 +1,381 @@
 {
  "macro": {
-  "chave": "d45b9edc339ff52f",
+  "chave": "84f26fc168d577c5",
   "grupos": [
    {
-    "titulo": "Pronunciamento de Natal do presidente Lula",
+    "titulo": "Alerta de tempestade e chuvas intensas",
     "ids": [
-     "86bda0ea71b5"
+     "9fdcf8405951"
     ]
    },
    {
-    "titulo": "Feiras do Programa do Artesanato Brasileiro",
+    "titulo": "Passatempo e caça-palavras",
+    "ids": [
+     "909fac33a45f"
+    ]
+   },
+   {
+    "titulo": "Vantagens de investir em previdência privada",
+    "ids": [
+     "82a7005fd010"
+    ]
+   },
+   {
+    "titulo": "Carreira de Engin Akyürek como escritor",
+    "ids": [
+     "1291eef1ed17"
+    ]
+   },
+   {
+    "titulo": "Aumento no preço da cesta básica",
+    "ids": [
+     "0ccdfb206d61"
+    ]
+   },
+   {
+    "titulo": "Bastidores de produções audiovisuais",
+    "ids": [
+     "1514bddbd1dd",
+     "982e5ed9a160",
+     "5e7f002868fe",
+     "3463c3fefd8e"
+    ]
+   },
+   {
+    "titulo": "Dicas culinárias e aproveitamento de sobras de Natal",
+    "ids": [
+     "1aeb1fcd0ec7",
+     "2b615fc12f4a"
+    ]
+   },
+   {
+    "titulo": "Projeções e mercado de exportação de carne bovina",
+    "ids": [
+     "02a0440d03ec"
+    ]
+   },
+   {
+    "titulo": "Novo calendário e regras de pagamento do Bolsa Família",
+    "ids": [
+     "6bd34aec0869",
+     "dad0dfc0b0f0",
+     "be5e22abb623"
+    ]
+   },
+   {
+    "titulo": "Conflitos internacionais e cessar-fogo",
+    "ids": [
+     "544de18a1542",
+     "1b8136758522",
+     "deed4dc4ed66"
+    ]
+   },
+   {
+    "titulo": "Proteção aos cristãos e minorias",
+    "ids": [
+     "046e65dbdd29"
+    ]
+   },
+   {
+    "titulo": "Situação financeira e balanços do BRB",
+    "ids": [
+     "e85bd0140399",
+     "b895f5e394da",
+     "e9c24f4bccda",
+     "a4adbeef6211"
+    ]
+   },
+   {
+    "titulo": "Resultados de loterias e concursos",
+    "ids": [
+     "9630c80eac39",
+     "bfdc61760659",
+     "bedd3723afad",
+     "387aa3941e6d",
+     "47d375b4c35e",
+     "dd829469e948"
+    ]
+   },
+   {
+    "titulo": "Jornal da Record na íntegra",
+    "ids": [
+     "52ea49316f10"
+    ]
+   },
+   {
+    "titulo": "Intensificação da fiscalização rodoviária",
+    "ids": [
+     "e724ed5679de"
+    ]
+   },
+   {
+    "titulo": "Investigações e política",
+    "ids": [
+     "d666908fbf72"
+    ]
+   },
+   {
+    "titulo": "Políticas e investimentos para o setor de mineração",
+    "ids": [
+     "499d2ecac083"
+    ]
+   },
+   {
+    "titulo": "Relações diplomáticas e amizade entre Brasil e outros países",
+    "ids": [
+     "ae42bd77fd8c"
+    ]
+   },
+   {
+    "titulo": "Apelo da ONU sobre refugiados somalis",
+    "ids": [
+     "ba847e19f984"
+    ]
+   },
+   {
+    "titulo": "Captações externas e mercado de capitais",
+    "ids": [
+     "cdd807a302a8"
+    ]
+   },
+   {
+    "titulo": "Integração de inteligência artificial em serviços financeiros",
+    "ids": [
+     "f4b2e2d719b4"
+    ]
+   },
+   {
+    "titulo": "Negociações e mercado de transferências no futebol",
+    "ids": [
+     "d90ee3fea1cd"
+    ]
+   },
+   {
+    "titulo": "Desastres naturais e deslizamentos de terra",
+    "ids": [
+     "09d6ff3dfec1",
+     "98a2c5c66971",
+     "dd7d7173384c"
+    ]
+   },
+   {
+    "titulo": "Planejamento financeiro pessoal e controle de gastos",
+    "ids": [
+     "a82222ad16c3"
+    ]
+   },
+   {
+    "titulo": "Festividades e tradições culturais internacionais",
+    "ids": [
+     "53f344411de0"
+    ]
+   },
+   {
+    "titulo": "Mensagens de Natal e boas festas",
+    "ids": [
+     "c565088ed004"
+    ]
+   },
+   {
+    "titulo": "Balanço de governo e pronunciamento de Natal de Lula",
+    "ids": [
+     "940da96c2440",
+     "86bda0ea71b5",
+     "1ee63012c8e7",
+     "b9e08ea6a6e7",
+     "1e1385f2abaf"
+    ]
+   },
+   {
+    "titulo": "Ondas de calor e problemas na rede elétrica",
+    "ids": [
+     "1bdfedd9c4cb"
+    ]
+   },
+   {
+    "titulo": "Previsões econômicas e cenários para 2027",
+    "ids": [
+     "bee4ec77f47e"
+    ]
+   },
+   {
+    "titulo": "Casos de violência e incêndio criminoso",
+    "ids": [
+     "e5783db1632e"
+    ]
+   },
+   {
+    "titulo": "Empreendedorismo e artesanato",
     "ids": [
      "add04ebdc89e"
     ]
    },
    {
-    "titulo": "Trump sancionará lei de restrição de chips de IA à China",
+    "titulo": "Sanções dos EUA e restrições à China sobre chips de IA",
     "ids": [
      "ff907e500b03",
-     "6f6ea1bf923f"
+     "6f6ea1bf923f",
+     "f65a6d0e8c20",
+     "f4a7d36cfe04"
     ]
    },
    {
-    "titulo": "Trump assina memorando sobre empregos qualificados",
+    "titulo": "Cadeiras e posições na Câmara dos Deputados",
+    "ids": [
+     "a1f906c2b5c0"
+    ]
+   },
+   {
+    "titulo": "Rescisão de contratos e protestos de trabalhadores",
+    "ids": [
+     "60c31df7b078"
+    ]
+   },
+   {
+    "titulo": "Cenário político e econômico no Peru",
+    "ids": [
+     "4f7de35a58de"
+    ]
+   },
+   {
+    "titulo": "Medidas governamentais sobre empregos qualificados",
     "ids": [
      "fee7a1f5c1fc"
     ]
    },
    {
-    "titulo": "Itaú adquire participação na Equatorial Distribuição",
+    "titulo": "Acordos e investimentos no setor de distribuição de energia",
     "ids": [
      "6d08d674ca50"
     ]
    },
    {
-    "titulo": "Temperaturas extremas no Brasil e no mundo",
+    "titulo": "Contrastes climáticos extremos e seca",
     "ids": [
-     "d8bf50b7d305"
-    ]
-   },
-   {
-    "titulo": "Seca na Amazônia e impactos do El Niño",
-    "ids": [
+     "d8bf50b7d305",
      "93974f3dbdd4"
     ]
    },
    {
-    "titulo": "Tumulto e problemas em voos no aeroporto de Guarulhos",
+    "titulo": "Tumulto e problemas em aeroportos nas festas de fim de ano",
     "ids": [
      "108a8cd456de",
      "8d2033015467"
     ]
    },
    {
-    "titulo": "Resultado do concurso 1381 do Dia de Sorte",
+    "titulo": "Atualizações de notícias da Reuters",
     "ids": [
-     "bedd3723afad"
+     "4493c1b0df2d"
     ]
    },
    {
-    "titulo": "Resultado do concurso 2485 da Timemania",
-    "ids": [
-     "387aa3941e6d"
-    ]
-   },
-   {
-    "titulo": "Resultado do concurso 7195 da Quina",
-    "ids": [
-     "47d375b4c35e"
-    ]
-   },
-   {
-    "titulo": "Resultado do concurso 3863 da Lotofácil",
-    "ids": [
-     "dd829469e948"
-    ]
-   },
-   {
-    "titulo": "Aumento de mortes em deslizamento no Peru",
-    "ids": [
-     "dd7d7173384c"
-    ]
-   },
-   {
-    "titulo": "Expectativas para os yields das Treasuries do Fed",
+    "titulo": "Expectativas para o mercado financeiro e títulos públicos",
     "ids": [
      "45a5928e360f"
     ]
    },
    {
-    "titulo": "Nova regra de ativos fiscais diferidos (DTAs) para bancos",
+    "titulo": "Novas regras para ativos fiscais diferidos dos bancos",
     "ids": [
      "3ca552563c32"
     ]
    },
    {
-    "titulo": "Alexandre de Moraes reduz penas de condenados pelos atos de 8 de janeiro",
+    "titulo": "Redução de penas para condenados pelos atos de 8 de Janeiro",
     "ids": [
      "c23d7b5e88df",
-     "90e6b12a179c",
      "2697301efded"
     ]
    },
    {
-    "titulo": "Balanço dos dois anos da Lei do Carbono",
+    "titulo": "Regulamentação e andamento da lei do mercado de carbono",
     "ids": [
      "43afbea94ae0"
     ]
    },
    {
-    "titulo": "Mercado de petróleo e reflexos de conflitos no Oriente Médio",
+    "titulo": "Mercado de petróleo e impactos de conflitos geopolíticos",
     "ids": [
      "5607823f1c33"
     ]
    },
    {
-    "titulo": "Comportamento da ceia de Natal em São Paulo",
-    "ids": [
-     "2b615fc12f4a"
-    ]
-   },
-   {
-    "titulo": "Plataforma P-79 da Petrobras atinge marca de produção",
+    "titulo": "Aumento de produção em plataformas petrolíferas",
     "ids": [
      "ab5cf98b5aa2"
     ]
    },
    {
-    "titulo": "Fim de divórcio bilionário na Coreia do Sul",
+    "titulo": "Acordo de divórcio bilionário na Coreia do Sul",
     "ids": [
      "bc3542ee907b"
     ]
    },
    {
-    "titulo": "Registro do primeiro herbicida biológico no Brasil",
+    "titulo": "Registro de primeiro herbicida biológico no Brasil",
     "ids": [
      "3c1ba77bb8ed"
     ]
    },
    {
-    "titulo": "Declarações de Donald Trump sobre Cuba",
+    "titulo": "Tensões geopolíticas e possíveis ações militares em Cuba",
     "ids": [
      "b234a592ecf4"
     ]
    },
    {
-    "titulo": "Itaú planeja assumir 100% da Avenue",
+    "titulo": "Aquisições e planos de expansão no setor financeiro",
     "ids": [
      "adf45fb28048"
     ]
    },
    {
-    "titulo": "Ideias de brincadeiras de Natal para a família",
+    "titulo": "Brincadeiras e atividades de Natal para a família",
     "ids": [
      "ab3116308dcc"
     ]
    },
    {
-    "titulo": "Funcionamento dos bancos e do Pix no feriado de Natal",
+    "titulo": "Funcionamento de bancos e transferências via Pix no feriado",
     "ids": [
      "915194625907"
     ]
    },
    {
-    "titulo": "Contestação de pacientes com câncer a acordo da Bayer sobre glifosato",
+    "titulo": "Processos judiciais sobre agrotóxicos e glifosato",
     "ids": [
      "21cd4833108c"
     ]
    },
    {
-    "titulo": "Efeitos da variação do dólar nos piores meses da Bolsa",
+    "titulo": "Impacto da proibição de carros em ruas comerciais no varejo",
+    "ids": [
+     "c689678e555f"
+    ]
+   },
+   {
+    "titulo": "Relação entre desempenho da Bolsa e variação do dólar",
     "ids": [
      "71e1796f0d89"
     ]
    },
    {
-    "titulo": "Estreia da nova série de Harry Potter na HBO Max",
-    "ids": [
-     "3463c3fefd8e"
-    ]
-   },
-   {
-    "titulo": "Carreira e desafios de executivos no setor bancário",
+    "titulo": "Programas de desenvolvimento e liderança executiva",
     "ids": [
      "f2f8f617b724"
     ]
    },
    {
-    "titulo": "Estudo sobre associação entre vírus Epstein-Barr e câncer nasal",
+    "titulo": "Estudos sobre fatores de risco para o câncer",
     "ids": [
      "b2ccaa7d4986"
     ]
    },
    {
-    "titulo": "Situação econômica da Argentina sob o governo de Milei",
+    "titulo": "Análise da economia e cenário político da Argentina",
     "ids": [
      "341a0292dcaa"
-    ]
-   },
-   {
-    "titulo": "Novo calendário de pagamentos do Bolsa Família",
-    "ids": [
-     "dad0dfc0b0f0",
-     "be5e22abb623"
     ]
    },
    {
@@ -212,42 +385,29 @@
     ]
    },
    {
-    "titulo": "Astronautas realizam reparo fora da Estação Espacial no Natal",
+    "titulo": "Reparos de emergência na Estação Espacial Internacional",
     "ids": [
      "2e0b3e60e858"
     ]
    },
    {
-    "titulo": "Cenário da inflação de serviços nos EUA e juros no Chile",
-    "ids": [
-     "f735afba3cea"
-    ]
-   },
-   {
-    "titulo": "Estratégias de bets ilegais para burlar bloqueios no Brasil",
+    "titulo": "Estratégias de apostas ilegais e dribles em bloqueios",
     "ids": [
      "75c75e706688"
     ]
    },
    {
-    "titulo": "Divulgação de balanço e situação financeira do BRB",
+    "titulo": "Proibição de óculos inteligentes por violação de privacidade",
     "ids": [
-     "e9c24f4bccda",
-     "a4adbeef6211"
+     "493a0a3d91e0"
     ]
    },
    {
-    "titulo": "Uso e desafios da inteligência artificial no setor financeiro",
+    "titulo": "Desafios de segurança e regulação no uso de inteligência artificial",
     "ids": [
      "a6dac17aa848",
      "bff612597142",
      "cec68c08f0a8"
-    ]
-   },
-   {
-    "titulo": "Desafios socioambientais para a preservação da Amazônia",
-    "ids": [
-     "592221d14f97"
     ]
    },
    {
@@ -257,57 +417,63 @@
     ]
    },
    {
-    "titulo": "Perspectivas econômicas para o Brasil retomar grau de bom pagador",
+    "titulo": "Mudanças em modelos de remuneração de executivos",
     "ids": [
-     "4ad6266933b7"
+     "cd5df13079fb"
     ]
    },
    {
-    "titulo": "Reajuste do salário mínimo para 2027",
+    "titulo": "Evolução e tendências no mercado de criptomoedas e ETFs",
     "ids": [
-     "bcab9d92c2c7"
+     "5786aa7f5773"
     ]
    },
    {
-    "titulo": "Cartilha gratuita orienta sobre o cultivo de cenouras",
+    "titulo": "Cartilhas e orientações gratuitas para plantio",
     "ids": [
      "0009f496b734"
     ]
    },
    {
-    "titulo": "Impacto da inteligência artificial na carreira e gestão de profissionais 50+",
+    "titulo": "Medidas de segurança em inteligência artificial",
     "ids": [
-     "6bbe56ca79bd"
+     "9d863a5d5f5d"
     ]
    },
    {
-    "titulo": "Preocupações com o impacto da inteligência artificial no emprego de jovens",
+    "titulo": "Debates sobre a sucessão presidencial e montagem de governo",
+    "ids": [
+     "572a6e4d4ba6"
+    ]
+   },
+   {
+    "titulo": "Recuperação de Wall Street e ações de tecnologia",
+    "ids": [
+     "ad450bdede28"
+    ]
+   },
+   {
+    "titulo": "Pressão política sobre negócios ligados ao setor de defesa",
+    "ids": [
+     "4b1c11f5cd01"
+    ]
+   },
+   {
+    "titulo": "Impacto da inteligência artificial no mercado de trabalho jovem",
     "ids": [
      "bbbfae4a5b06"
     ]
    },
    {
-    "titulo": "Empresas chinesas contratam jovens africanos para jogar videogames",
+    "titulo": "Contratação de jovens para jogar videogames profissionalmente",
     "ids": [
      "60a684129dec"
     ]
    },
    {
-    "titulo": "Sanção de pacote de gastos por Donald Trump",
-    "ids": [
-     "f4a7d36cfe04"
-    ]
-   },
-   {
-    "titulo": "Valores disponíveis para saque do abono PIS/Pasep",
+    "titulo": "Valores disponíveis para saque do abono salarial PIS/Pasep",
     "ids": [
      "9aaa3dd2db48"
-    ]
-   },
-   {
-    "titulo": "Novas tecnologias de proteção contra fraude em bombas de combustíveis",
-    "ids": [
-     "3eb288678b83"
     ]
    }
   ],
@@ -1202,37 +1368,196 @@
     ],
     "enquadramentos": {},
     "usado_em": 1798156951.4541802
+   },
+   "29d844e4dc26ace2": {
+    "resumo": "A governadora do Distrito Federal, Celina Leão, sancionou uma lei que autoriza a criação de uma empresa pública para assumir parte das obrigações do Banco de Brasília (BRB) e ativos do Banco Master. A medida busca evitar um prejuízo estimado em R$ 30 bilhões com uma eventual liquidação do banco e proteger depósitos de Tribunais de Justiça. Na mesma ocasião, o presidente do BRB, Nelson de Souza, afirmou que o balanço financeiro de 2025, que está atrasado, será divulgado até o final de janeiro de 2027.",
+    "pontos": [
+     "Governo do DF cria estatal para absorver ativos podres e dívidas do BRB.",
+     "Balanço de 2025 do BRB será divulgado até janeiro de 2027.",
+     "Operação envolve empréstimo com a Caixa Econômica Federal e busca blindar depósitos judiciais."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798177524.284384
+   },
+   "1a77cf98c02be41c": {
+    "resumo": "O presidente dos Estados Unidos, Donald Trump, anunciou nesta quinta-feira (24) que sancionará uma legislação que endurece as restrições à exportação de chips avançados de inteligência artificial e equipamentos semicondutores para a China. A medida, aprovada por unanimidade no Congresso americano, visa preservar a liderança tecnológica dos EUA. Pequim reagiu com veemência, alertando para contramedidas resolutas que podem incluir restrições à exportação de terras raras.",
+    "pontos": [
+     "Trump confirmou sanção a projeto que restringe acesso da China a chips de IA.",
+     "Legislação busca manter a liderança dos EUA no setor tecnológico.",
+     "China ameaça adotar contramedidas no comércio global."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798177524.2843874
+   },
+   "5cdb952c74b48dcd": {
+    "resumo": "Em pronunciamento de Natal em rede nacional na quinta-feira (24), o presidente Luiz Inácio Lula da Silva fez um balanço de seu governo e prometeu a implementação de tarifa zero no transporte público nos fins de semana a partir de 2027. Lula também garantiu que os preços dos alimentos cairão no próximo ano com o fim do imposto sobre a cesta básica. O discurso foi marcado por projeções para os próximos quatro anos e pela criação do Ministério da Segurança Pública.",
+    "pontos": [
+     "Lula promete tarifa zero no transporte público aos fins de semana a partir de 2027.",
+     "Governo aposta na queda do preço dos alimentos com o fim do imposto na cesta básica.",
+     "Pronunciamento destacou desafios e ações para o próximo mandato."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798177524.284388
+   },
+   "b4f0e462d4030415": {
+    "resumo": "Um forte deslizamento de terra no sul do Peru matou pelo menos 64 pessoas, segundo autoridades regionais divulgaram nesta quinta-feira (24). O desastre foi provocado por chuvas intensas associadas ao fenômeno El Niño. O deslizamento atingiu um trecho da Rodovia Interoceânica, bloqueando o tráfego entre Puno e a região amazônica de Madre de Dios.",
+    "pontos": [
+     "Número de mortos em deslizamento no Peru sobe para 64.",
+     "Tragédia foi causada por fortes chuvas ligadas ao fenômeno El Niño.",
+     "Rodovia Interoceânica foi bloqueada pelo impacto da lama."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798177524.2843885
+   },
+   "f0c208391159500c": {
+    "resumo": "Com a alta nos preços dos alimentos e a pressão inflacionária registrada em 2026, famílias em São Paulo passaram a adotar a prática de dividir os custos e a compra dos itens para a ceia de Natal. Dados econômicos apontam que a cesta básica paulistana e itens tradicionais de fim de ano acumularam altas expressivas nos últimos meses, exigindo maior planejamento financeiro dos consumidores.",
+    "pontos": [
+     "Famílias em São Paulo dividem custos para realizar a ceia de Natal devido à alta de preços.",
+     "Cesta básica e produtos natalinos registraram forte inflação em 2026.",
+     "Pesquisas mostram grande variação de preços entre estabelecimentos comerciais."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798177524.284389
+   },
+   "9949c39463f58029": {
+    "resumo": "A nova série baseada no universo de Harry Potter estreia na HBO Max nesta sexta-feira (25 de dezembro), com a disponibilização simultânea dos dois primeiros episódios da primeira temporada. Intitulada 'Harry Potter e a Pedra Filosofal', a produção traz uma nova adaptação dos livros de J.K. Rowling, com episódios semanais programados a partir de janeiro de 2027.",
+    "pontos": [
+     "Nova série de Harry Potter estreia na HBO Max no dia 25 de dezembro.",
+     "Primeira temporada é composta por oito episódios com lançamento semanal a seguir.",
+     "Produção adapta diretamente a obra literária de J.K. Rowling."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798177524.2843897
+   },
+   "d96852d8b8160b69": {
+    "resumo": "O Ministério do Desenvolvimento e Assistência Social (MDS) divulgou o novo calendário de pagamentos do Bolsa Família para 2027, que reduz de dez para quatro dias úteis o período de repasses mensais. A mudança, oficializada por portaria, busca agilizar o acesso ao benefício e será implementada de forma gradual entre janeiro e fevereiro, entrando em vigor definitivamente em março.",
+    "pontos": [
+     "Pagamentos do Bolsa Família passam a ser concentrados em quatro dias úteis a partir de março de 2027.",
+     "Janeiro e fevereiro servirão como meses de transição para o novo modelo.",
+     "Medida visa diminuir o tempo de espera dos beneficiários."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798177524.28439
+   },
+   "2fa3193b21606bbc": {
+    "resumo": "A Caixa Econômica Federal realizou o sorteio do concurso 1381 do Dia de Sorte nesta quinta-feira (24), em São Paulo. As dezenas sorteadas foram 04, 08, 15, 20, 22, 26 e 30, com o mês de outubro como o Mês da Sorte, para um prêmio estimado em R$ 1,5 milhão.",
+    "pontos": [
+     "Concurso 1381 do Dia de Sorte foi divulgado nesta quinta-feira.",
+     "Prêmio estimado da loteria era de R$ 1,5 milhão.",
+     "Sorteio definiu dezenas e o mês premiado."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798177524.2843904
+   },
+   "348fea448ce41ea0": {
+    "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu as penas de mais 57 condenados pelos atos golpistas de 8 de janeiro de 2023, aplicando a Lei da Dosimetria. Com essa atualização, o total de pessoas beneficiadas pela norma chega a mais de 330 revisões. A lei altera critérios de cálculo para crimes de golpe e abolição violenta do Estado Democrático de Direito cometidos sob influência de multidão.",
+    "pontos": [
+     "Moraes reduz pena de mais 57 condenados pelos atos de 8 de Janeiro.",
+     "Total de beneficiados pela Lei da Dosimetria ultrapassa 330 pessoas no STF.",
+     "Norma recalcula condenações para crimes praticados sem liderança direta em contextos de multidão."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798177524.2843907
    }
   }
  },
  "ciencia": {
-  "chave": "b3d331a211f084ef",
+  "chave": "e6d22e277e848bc7",
   "grupos": [
    {
-    "titulo": "Manutenção da ISS enfrenta problemas",
+    "titulo": "Exportações de carne bovina em 2027",
+    "ids": [
+     "02a0440d03ec"
+    ]
+   },
+   {
+    "titulo": "Investigação do caso Master",
+    "ids": [
+     "d666908fbf72"
+    ]
+   },
+   {
+    "titulo": "Deslizamento em SP deixa feridos",
+    "ids": [
+     "09d6ff3dfec1"
+    ]
+   },
+   {
+    "titulo": "Turismo no Japão comemora mais de 300 anos do Chichibu Yomatsuri",
+    "ids": [
+     "53f344411de0"
+    ]
+   },
+   {
+    "titulo": "Alerta de calor e ligações clandestinas no Rio de Janeiro",
+    "ids": [
+     "1bdfedd9c4cb"
+    ]
+   },
+   {
+    "titulo": "Pronunciamento de Lula sobre custo de vida, segurança, saúde e emprego",
+    "ids": [
+     "1ee63012c8e7",
+     "1e1385f2abaf"
+    ]
+   },
+   {
+    "titulo": "Promessa de tarifa zero no transporte público aos fins de semana em 2027",
+    "ids": [
+     "b9e08ea6a6e7"
+    ]
+   },
+   {
+    "titulo": "Previsões do JPMorgan para a economia brasileira em 2027",
+    "ids": [
+     "bee4ec77f47e"
+    ]
+   },
+   {
+    "titulo": "Vizinhos na Câmara em 2027",
+    "ids": [
+     "a1f906c2b5c0"
+    ]
+   },
+   {
+    "titulo": "Trabalhadores da BYD retornam à China após protestos",
+    "ids": [
+     "60c31df7b078"
+    ]
+   },
+   {
+    "titulo": "Super El Niño no Peru e o governo de Keiko Fujimori",
+    "ids": [
+     "4f7de35a58de"
+    ]
+   },
+   {
+    "titulo": "Astronautas enfrentam problemas no reparo da ISS",
     "ids": [
      "1f9c030872ff"
     ]
    },
    {
-    "titulo": "Resultados de loterias",
+    "titulo": "Resultados das loterias",
     "ids": [
      "c6bdfbc9aa2c",
      "d16c53fc3adc"
     ]
    },
    {
-    "titulo": "Restrições à exportação de chips de IA para a China",
+    "titulo": "Restrições dos EUA à exportação de chips de IA para a China",
     "ids": [
      "db1d0707e4c6",
      "42bf83e9c869",
      "2a779c0ed342",
      "e03f1e44cbb3",
-     "1667c43c1e3a"
+     "1667c43c1e3a",
+     "1ba380494426",
+     "515a6e3f661c"
     ]
    },
    {
-    "titulo": "Proibição dos óculos da Meta na Holanda",
+    "titulo": "Proibição de óculos inteligentes da Meta na Holanda por privacidade",
     "ids": [
      "82cf8eec3726",
      "ab27879a17e3",
@@ -1240,7 +1565,7 @@
     ]
    },
    {
-    "titulo": "Série documental Animal Oddballs no NatGeo",
+    "titulo": "Documentário Animal Oddballs narrado por Ryan Reynolds",
     "ids": [
      "7ddd194c3039"
     ]
@@ -1258,81 +1583,108 @@
     ]
    },
    {
-    "titulo": "Identificação de teste nuclear em foto da Apollo 8",
+    "titulo": "Uso de IA para identificar teste nuclear em foto de 1968",
     "ids": [
      "68397080b8c8"
     ]
    },
    {
-    "titulo": "Estudo de exoplanetas a partir de imagens da Terra",
+    "titulo": "Promoções de ar-condicionado e smart home",
+    "ids": [
+     "b91d5b33f4ac",
+     "b543c165d022",
+     "a00923b6b446"
+    ]
+   },
+   {
+    "titulo": "Promoções de smartwatches e eletrônicos",
+    "ids": [
+     "3041cbceb02d",
+     "ba17f4f11353",
+     "8fcf38ada752",
+     "739af9ca7e95"
+    ]
+   },
+   {
+    "titulo": "Promoções de jogos e notebooks",
+    "ids": [
+     "b5c6cc2cb3ca",
+     "394091eea65f"
+    ]
+   },
+   {
+    "titulo": "Câmera espacial observa a Terra para estudar exoplanetas",
     "ids": [
      "f278851f40e0"
     ]
    },
    {
-    "titulo": "Busca por ares-condicionados com inteligência artificial",
+    "titulo": "Guia de monitores e telas",
     "ids": [
-     "a00923b6b446"
+     "79f8f862e645",
+     "313a65c04983",
+     "d9daa923d374"
     ]
    },
    {
-    "titulo": "Adoção de criptografia pós-quântica pelo WhatsApp",
+    "titulo": "WhatsApp adota criptografia pós-quântica",
     "ids": [
      "70e2fb5496da"
     ]
    },
    {
-    "titulo": "Discussões sobre direitos autorais e IA na Meta",
+    "titulo": "Processo de editoras contra a Meta sobre respostas de IA",
     "ids": [
      "ef080b5efb91"
     ]
    },
    {
-    "titulo": "Retrospectivas e tendências tecnológicas de 2026",
+    "titulo": "Melhores tecnologias de 2026 segundo avaliações",
     "ids": [
-     "141812b25c43",
-     "8d51db9254f9",
-     "7897f9fcce77",
-     "02c4ee198c41"
+     "141812b25c43"
     ]
    },
    {
-    "titulo": "Sugestões de presentes digitais de Natal",
+    "titulo": "Ideias de presentes digitais de última hora",
     "ids": [
      "cb7abed354f4"
     ]
    },
    {
-    "titulo": "Impacto ambiental e consumo de energia de data centers",
+    "titulo": "Previsões e retrospectivas sobre voos espaciais em 2026",
+    "ids": [
+     "8d51db9254f9"
+    ]
+   },
+   {
+    "titulo": "Impacto ambiental e energético de data centers",
     "ids": [
      "ec3aab4dd015"
     ]
    },
    {
-    "titulo": "Sanções da FCC a produtos DJI",
+    "titulo": "FCC bane produtos com marca branca da DJI",
     "ids": [
      "cf46db0ee3d6"
     ]
    },
    {
-    "titulo": "OpenAI retoma testes com o modelo EIM-1",
+    "titulo": "OpenAI retoma testes do modelo experimental EIM-1",
     "ids": [
      "59aa7564c363",
      "7129f0666447"
     ]
    },
    {
-    "titulo": "Impacto da inteligência artificial na sociedade e no trabalho",
+    "titulo": "Impacto psicológico e econômico da inteligência artificial",
     "ids": [
      "28332c26199e",
      "bbbfae4a5b06",
-     "a22e85875d45",
-     "eb57984e46fa",
-     "04267a1b341b"
+     "f5c164a47b2c"
     ]
    },
    {
-    "titulo": "Homenagem ao ator e diretor Clint Eastwood",
+    "titulo": "In memoriam do ator e diretor Clint Eastwood",
     "ids": [
      "639b48943174"
     ]
@@ -1345,37 +1697,44 @@
     ]
    },
    {
-    "titulo": "Entrega do primeiro Cybercab da Tesla",
+    "titulo": "Promoções de soundbars com IA",
+    "ids": [
+     "5244fa506e4c",
+     "7b6fea72f8b5"
+    ]
+   },
+   {
+    "titulo": "Tesla entrega primeiro Cybercab sem volante",
     "ids": [
      "01bbcf162a1a"
     ]
    },
    {
-    "titulo": "Missão BepiColombo e complexidade espacial",
+    "titulo": "Desafios complexos da missão espacial BepiColombo",
     "ids": [
      "c1acc2c1cde9"
     ]
    },
    {
-    "titulo": "Dados gerados aleatoriamente em pesquisas científicas",
+    "titulo": "Juiz do Reino Unido sugere melhorias em prompts de IA",
+    "ids": [
+     "a22e85875d45"
+    ]
+   },
+   {
+    "titulo": "Estudos científicos publicados com dados gerados aleatoriamente",
     "ids": [
      "c24083719180"
     ]
    },
    {
-    "titulo": "Impactos na produção global de chips",
-    "ids": [
-     "1ba380494426"
-    ]
-   },
-   {
-    "titulo": "Recomendações de aplicativos em telas iniciais de TVs",
+    "titulo": "Recomendações da tela inicial do Roku após aquisição",
     "ids": [
      "39c8366d1e51"
     ]
    },
    {
-    "titulo": "Desafios do biocombustível à base de culturas agrícolas",
+    "titulo": "Problemas e desafios do combustível de aviação à base de culturas",
     "ids": [
      "77f2236660bf"
     ]
@@ -1388,33 +1747,35 @@
     ]
    },
    {
-    "titulo": "Processo contra a Tesla após acidente com piloto automático",
+    "titulo": "Regulamentação de IA nos Estados Unidos",
+    "ids": [
+     "eb57984e46fa"
+    ]
+   },
+   {
+    "titulo": "Boletins informativos e resumos diários de tecnologia",
+    "ids": [
+     "04267a1b341b",
+     "7897f9fcce77",
+     "02c4ee198c41"
+    ]
+   },
+   {
+    "titulo": "Processo contra a Tesla após morte em acidente com piloto automático",
     "ids": [
      "37f0b1946f53"
     ]
    },
    {
-    "titulo": "Debates sobre remoção de carbono na COP31",
-    "ids": [
-     "b4b13cb4f8aa"
-    ]
-   },
-   {
-    "titulo": "Técnicas de astrofísica para detecção de estrelas",
+    "titulo": "Astrofísico estuda técnicas para revelar primeiras estrelas",
     "ids": [
      "8870f878293a"
     ]
    },
    {
-    "titulo": "Apelo do Canadá para uso de dinheiro em espécie",
+    "titulo": "Canadá recomenda reserva de dinheiro em espécie para emergências digitais",
     "ids": [
      "5ddf55c9e6af"
-    ]
-   },
-   {
-    "titulo": "Riscos de ataques cibernéticos com inteligência artificial",
-    "ids": [
-     "f5c164a47b2c"
     ]
    },
    {
@@ -1424,105 +1785,15 @@
     ]
    },
    {
-    "titulo": "Itália amplia tributação sobre empresas de tecnologia",
+    "titulo": "Itália amplia cobrança de impostos sobre big techs",
     "ids": [
      "906d55039641"
     ]
    },
    {
-    "titulo": "Benefícios e riscos da prática de beach tennis e pickleball",
-    "ids": [
-     "fda8f04b6231"
-    ]
-   },
-   {
-    "titulo": "Inclusão do Brasil na mira dos EUA por importação de chips",
-    "ids": [
-     "515a6e3f661c"
-    ]
-   },
-   {
-    "titulo": "Perguntas existenciais sobre inteligência artificial na ciência",
+    "titulo": "Questões existenciais e uso de IA na ciência",
     "ids": [
      "454545459dca"
-    ]
-   },
-   {
-    "titulo": "Ar-condicionado Midea de 9.000 BTUs entra em oferta para o verão",
-    "ids": [
-     "b91d5b33f4ac"
-    ]
-   },
-   {
-    "titulo": "Smartwatches em promoção: veja uma seleção com ótimas opções na Amazon",
-    "ids": [
-     "3041cbceb02d"
-    ]
-   },
-   {
-    "titulo": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-    "ids": [
-     "b543c165d022"
-    ]
-   },
-   {
-    "titulo": "GTA VI no Xbox e mais: selecionamos os melhores jogos em promoção agora",
-    "ids": [
-     "b5c6cc2cb3ca"
-    ]
-   },
-   {
-    "titulo": "Para gamers: Acer Nitro V15 com GPU dedicada cai de preço na Amazon",
-    "ids": [
-     "394091eea65f"
-    ]
-   },
-   {
-    "titulo": "Melhor monitor 240 Hz: 10 opções para seu setup em 2027",
-    "ids": [
-     "79f8f862e645"
-    ]
-   },
-   {
-    "titulo": "Aproveite: Galaxy Watch Ultra 2 pela metade do preço em até 10x sem juros",
-    "ids": [
-     "ba17f4f11353"
-    ]
-   },
-   {
-    "titulo": "Monitor para designer: 10 modelos para edição gráfica em 2027",
-    "ids": [
-     "313a65c04983"
-    ]
-   },
-   {
-    "titulo": "Melhor monitor AOC em 2027: 10 opções para comprar",
-    "ids": [
-     "d9daa923d374"
-    ]
-   },
-   {
-    "titulo": "Samsung Galaxy Buds Core já eram baratos, mas estão ainda mais com cupom",
-    "ids": [
-     "739af9ca7e95"
-    ]
-   },
-   {
-    "titulo": "Galaxy Watch 9 (44 mm) chega a 57% OFF e traz novo Snapdragon Wear Elite",
-    "ids": [
-     "8fcf38ada752"
-    ]
-   },
-   {
-    "titulo": "Custo-benefício: Soundbar LG de 300 W com IA tem melhor preço no Meli",
-    "ids": [
-     "5244fa506e4c"
-    ]
-   },
-   {
-    "titulo": "Soundbar Samsung 300 W sai por menos de R$ 1.000 em promoção",
-    "ids": [
-     "7b6fea72f8b5"
     ]
    }
   ],
@@ -1846,7 +2117,7 @@
      "O caso motivou investigações e questionamentos no Congresso dos EUA."
     ],
     "enquadramentos": {},
-    "usado_em": 1798156964.2648642
+    "usado_em": 1798177561.9275982
    },
    "cb03a90223d1af75": {
     "resumo": "O Congresso dos Estados Unidos aprovou um projeto de lei para endurecer os controles de exportação de chips avançados de inteligência artificial para a China. O presidente Donald Trump alertou que a legislação pode desencadear uma guerra comercial em grande escala e prejudicar a indústria de semicondutores. Além disso, há o risco de a China retaliar restringindo o fornecimento de terras raras, o que poderia agravar a escassez global de chips.",
@@ -1956,7 +2227,7 @@
      "Empresa culpou modificações não autorizadas realizadas por um funcionário no ambiente interno."
     ],
     "enquadramentos": {},
-    "usado_em": 1798156964.264862
+    "usado_em": 1798177561.927596
    },
    "16a2befc774acfaf": {
     "resumo": "A Justiça da Holanda determinou a suspensão imediata das vendas dos óculos inteligentes da Meta no país, considerando que os dispositivos oferecem riscos à privacidade por permitirem gravações ocultas. A decisão liminar proíbe a empresa de processar gravações de moradores locais ou usá-las para treinar inteligência artificial, sob pena de multas diárias em caso de descumprimento. A Meta afirmou que discorda da decisão e que vai recorrer. A medida atende a uma ação movida por associações de consumidores e direitos digitais.",
@@ -1966,7 +2237,7 @@
      "Meta criticou a medida e informou que vai recorrer."
     ],
     "enquadramentos": {},
-    "usado_em": 1798156964.2648566
+    "usado_em": 1798177561.9275916
    },
    "6751f7ecba4347eb": {
     "resumo": "Análises de tecnologia sobre o ano de destacam o ceticismo em relação a produtos caros cujas melhorias incrementais não justificam o alto custo para o consumidor comum. Especialistas apontam que o mercado atingiu um patamar onde tecnologias existentes continuam suficientes para a maioria das necessidades. Paralelamente, grandes centros de dados e o avanço da inteligência artificial continuam gerando debates públicos e resistência local.",
@@ -2037,6 +2308,56 @@
     ],
     "enquadramentos": {},
     "usado_em": 1798156964.2648609
+   },
+   "1d4537ce8f584cdc": {
+    "resumo": "O presidente dos Estados Unidos, Donald Trump, declarou que vai sancionar uma nova legislação aprovada pelo Congresso que restringe a exportação de chips de inteligência artificial para a China. A medida ocorre apesar de o republicano admitir preocupações econômicas e da forte oposição de Pequim, que ameaçou adotar contramedidas firmes. Analistas também alertam que o embargo e possíveis respostas chinesas sobre terras raras podem piorar a escassez global de semicondutores.",
+    "pontos": [
+     "Trump confirmou que assinará a lei de controle de exportação de chips para a China.",
+     "Governo chinês prometeu contramedidas e afirmou que a regra prejudica relações bilaterais.",
+     "Especialistas preveem impactos na cadeia global de suprimentos e risco de guerra comercial."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798177561.9275892
+   },
+   "a9ffb59a0818075c": {
+    "resumo": "O ar-condicionado Split Midea AI Ecomaster de 9.000 BTUs entrou em oferta no Magazine Luiza por R$ 1.999 no Pix, oferecendo 17% de desconto. O modelo conta com tecnologia Inverter, funções de inteligência artificial e conectividade Wi-Fi para controle por voz. Paralelamente, o termostato inteligente Aqara W200 recebeu desconto de 25% na Amazon, saindo por US$ 119,99 em uma promoção válida por tempo limitado.",
+    "pontos": [
+     "Ar-condicionado Midea de 9.000 BTUs em promoção por R$ 1.999 no Pix.",
+     "Modelo da Midea destaca economia de energia de até 30% e uso de inteligência artificial.",
+     "Termostato inteligente Aqara W200 em oferta por US$ 119,99 na Amazon."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798177561.9275937
+   },
+   "894f41b87c837fd9": {
+    "resumo": "Diversos smartwatches registraram queda de preço em plataformas de e-commerce. O Samsung Galaxy Fit3 aparece em oferta na Amazon nas cores grafite e rosé, enquanto o smartwatch feminino FV12-D é destaque com tela AMOLED de 1,43 polegadas. Já o avançado Galaxy Watch Ultra 2 LTE de 47 mm foi anunciado no Mercado Livre por R$ 2.474 com desconto de 51%.",
+    "pontos": [
+     "Samsung Galaxy Fit3 e smartwatch feminino FV12-D em promoção na Amazon.",
+     "Galaxy Watch Ultra 2 de 47 mm em oferta por R$ 2.474 no Mercado Livre.",
+     "Relógios trazem diferenciais como corpo de titânio, chip Snapdragon e telas AMOLED."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798177561.9275942
+   },
+   "39e8e1e9f9d658d6": {
+    "resumo": "A Amazon disponibilizou títulos de jogos em promoção para consoles Xbox, incluindo edições de Grand Theft Auto VI em código digital e coleções da franquia Lego Harry Potter. No segmento de hardware, o notebook gamer Acer Nitro V15, equipado com processador Intel Core i5 e placa de vídeo RTX 4060, teve seu preço reduzido para R$ 5.984 no Pix.",
+    "pontos": [
+     "Jogos como GTA VI para Xbox aparecem em oferta na plataforma da Amazon.",
+     "Notebook gamer Acer Nitro V15 com RTX 4060 em promoção por R$ 5.984 no Pix.",
+     "Ofertas incluem opções para jogadores de console e estudantes ou gamers de PC."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798177561.9275947
+   },
+   "ba817de2813ffa6f": {
+    "resumo": "O avanço da inteligência artificial tem gerado debates sobre impactos psicológicos e no mercado de trabalho, com relatos de demissões e redução expressiva na contratação de profissionais iniciantes. Na Índia, universidades apontam quedas de até 50% nas vagas de tecnologia para recém-formados devido à substituição por ferramentas de IA. Estudos em outros países também mostram tendência de queda em oportunidades administrativas para jovens.",
+    "pontos": [
+     "Pesquisadores e líderes discutem os riscos e a velocidade das mudanças trazidas pela IA.",
+     "Universidades na Índia relatam forte queda nas contratações de recém-formados em TI.",
+     "Estudos indicam redução de vagas para jovens em funções administrativas em vários países."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798177561.9275973
    }
   }
  },
@@ -2463,7 +2784,7 @@
      "Autoridades ucranianas afirmam que nao receberam aviso previo sobre a restricao."
     ],
     "enquadramentos": {},
-    "usado_em": 1798156964.2738924
+    "usado_em": 1798177561.939174
    },
    "c7b9d4de073e3102": {
     "resumo": "A Anthropic lancou os novos modelos de inteligencia artificial Claude Opus 5.6 e Claude Sonnet 5.6, acompanhados de regras de seguranca mais rigidas. As salvaguardas incluem restricoes em areas como criptoanalize e matematica para evitar riscos associados a quebra de criptografia. A medida gerou reclamacoes de matematicos, que relataram que o modelo Opus 5.6 esta recusando resolver problemas e prejudicando pesquisas.",
@@ -2525,7 +2846,7 @@
      "Nenhum usuário externo foi afetado pelo comportamento inesperado."
     ],
     "enquadramentos": {},
-    "usado_em": 1798156964.273891
+    "usado_em": 1798177561.939173
    },
    "c75081bd00828ed8": {
     "resumo": "O presidente dos EUA, Donald Trump, declarou que assinará um projeto de lei que endurece as restrições ao acesso da China a chips de IA americanos, apesar de temer potenciais problemas e retaliações. Enquanto a China prometeu responder com firmeza e ameaçou restringir o fornecimento de terras raras essenciais para a fabricação de chips, veículos relataram que o Congresso americano apoia unanimemente a medida. Analistas alertam que a disputa comercial pode piorar a escassez global de chips até 2027.",
@@ -2536,7 +2857,7 @@
      "Especialistas preveem agravamento na escassez global de chips em 2027 devido à guerra comercial."
     ],
     "enquadramentos": {},
-    "usado_em": 1798156964.2738876
+    "usado_em": 1798177561.9391706
    },
    "b467aea1a68877ec": {
     "resumo": "A Justiça da Holanda ordenou que a Meta suspenda imediatamente as vendas de seus óculos inteligentes no país, classificando os dispositivos como uma ameaça inaceitável à privacidade por permitirem gravações sem consentimento. Além de proibir a comercialização a partir de 18 de janeiro sob pena de multas diárias, a decisão impede a empresa de processar gravações de residentes locais para treinar modelos de inteligência artificial. A Meta discordou da decisão e afirmou que vai recorrer da medida.",
@@ -2547,7 +2868,7 @@
      "Empresa discorda da decisão judicial e planeja recorrer."
     ],
     "enquadramentos": {},
-    "usado_em": 1798156964.27389
+    "usado_em": 1798177561.939172
    },
    "2f943cba5e77ef5c": {
     "resumo": "O avanço da inteligência artificial tem gerado debates profundos sobre seu impacto no mercado de trabalho e na sociedade, dividindo opiniões entre ganhos de produtividade e riscos existenciais. Na Índia e em outros países como França, Coreia do Sul e Estados Unidos, estudos apontam uma queda expressiva nas contratações de jovens profissionais e recém-formados em tecnologia e funções administrativas. Empresas estão priorizando candidatos com conhecimentos especializados em IA, alterando a era das contratações em massa.",
@@ -2558,7 +2879,7 @@
      "Especialistas e líderes dividem-se sobre os riscos e benefícios do avanço acelerado da IA."
     ],
     "enquadramentos": {},
-    "usado_em": 1798156964.2738917
+    "usado_em": 1798177561.9391735
    },
    "36d2c324740922fb": {
     "resumo": "O debate sobre a regulamentação da inteligência artificial nos Estados Unidos envolve um confronto entre a abordagem contrária a novas regras do governo federal e a pressão de parlamentares e estados por maior responsabilização. Enquanto o governo Biden tentou estabelecer marcos e diretrizes de direitos, a administração de Donald Trump adota uma postura distinta, gerando lacunas regulatórias preenchidas parcialmente por leis estaduais. Além disso, o impacto da IA em áreas como a ciência e o acesso a registros públicos levanta novas discussões sobre transparência e controle.",
@@ -2569,18 +2890,17 @@
      "Especialistas discutem os impactos éticos e existenciais da IA em setores como a pesquisa científica."
     ],
     "enquadramentos": {},
-    "usado_em": 1798156964.273893
+    "usado_em": 1798177561.9391742
    }
   }
  },
  "carros": {
-  "chave": "8036fe44b8b535e3",
+  "chave": "8cfe779ca57058cb",
   "grupos": [
    {
-    "titulo": "Carregamento de carros elétricos",
+    "titulo": "Velocidade de recarga de carros elétricos",
     "ids": [
-     "6ec4643f6263",
-     "28b9b9a63e8d"
+     "6ec4643f6263"
     ]
    },
    {
@@ -2590,10 +2910,9 @@
     ]
    },
    {
-    "titulo": "Restrições e proibições a carros chineses",
+    "titulo": "Projeto de lei nos EUA sobre carros chineses",
     "ids": [
-     "4c7f5e59be91",
-     "a8ddbd15eadb"
+     "4c7f5e59be91"
     ]
    },
    {
@@ -2603,7 +2922,7 @@
     ]
    },
    {
-    "titulo": "Mercado automotivo na Espanha",
+    "titulo": "Emplacamentos de veículos na Espanha",
     "ids": [
      "c02b49b08840"
     ]
@@ -2615,45 +2934,50 @@
     ]
    },
    {
-    "titulo": "Premiação e melhores carros do ano",
+    "titulo": "Premiação Best Of The Best do Motor1",
     "ids": [
      "446644f2f562"
     ]
    },
    {
-    "titulo": "Carros 1.0 seminovos mais econômicos",
+    "titulo": "Carros 1.0 mais econômicos",
     "ids": [
      "39aba01e6806"
     ]
    },
    {
-    "titulo": "Novidades sobre a picape VW Tukan",
+    "titulo": "Detalhes da nova picape VW Tukan",
     "ids": [
      "f02ef41cd3f6"
     ]
    },
    {
-    "titulo": "Teste do VW Tera",
+    "titulo": "Teste do VW Tera 200TSI",
     "ids": [
      "7f506866c4f3"
     ]
    },
    {
-    "titulo": "Novas bombas de combustível contra fraudes",
+    "titulo": "Planejamento de viagens longas de carro elétrico",
+    "ids": [
+     "28b9b9a63e8d"
+    ]
+   },
+   {
+    "titulo": "Novas bombas de combustível com proteção antifraude",
     "ids": [
      "3eb288678b83",
      "512a688210c2"
     ]
    },
    {
-    "titulo": "Regras e renovação da CNH",
+    "titulo": "Regras de renovação da CNH para idosos",
     "ids": [
-     "2b82e4eb1864",
-     "048cb22846f0"
+     "2b82e4eb1864"
     ]
    },
    {
-    "titulo": "Resultados do teste de segurança do Latin NCAP",
+    "titulo": "Resultados dos testes de segurança do Latin NCAP para Renault Boreal e Hyundai i20",
     "ids": [
      "8a88ad9a16a2",
      "52600ac975db",
@@ -2663,69 +2987,153 @@
     ]
    },
    {
-    "titulo": "Previsões de mercado de CEO de montadora chinesa",
+    "titulo": "Previsões de executivo automotivo sobre marcas tradicionais",
     "ids": [
      "e53637968cda"
     ]
    },
    {
-    "titulo": "Desconto no BYD Dolphin Mini",
+    "titulo": "Desconto e novidades no BYD Dolphin Mini",
     "ids": [
      "2e8eadda1d37"
     ]
    },
    {
-    "titulo": "Segurança em motocicletas na Índia",
+    "titulo": "Projeto de lei na Argentina sobre carros chineses",
+    "ids": [
+     "a8ddbd15eadb"
+    ]
+   },
+   {
+    "titulo": "Proposta na Índia sobre obrigatoriedade de ABS em motos",
     "ids": [
      "b1148b7d864c"
     ]
    },
    {
-    "titulo": "Estratégia de mercado da BYD",
+    "titulo": "Posicionamento de mercado da BYD e marcas de luxo",
     "ids": [
      "a214725726cb"
     ]
    },
    {
-    "titulo": "Disputa judicial sobre design de veículos",
+    "titulo": "Disputa judicial sobre design de veículos da BYD",
     "ids": [
      "1a0680d2a50e"
     ]
    },
    {
-    "titulo": "Atualizações na perua elétrica Zeekr 001",
+    "titulo": "Atualizações e novidades da perua elétrica Zeekr 001",
     "ids": [
      "daab2102bcbb"
     ]
    },
    {
-    "titulo": "Dicas de financiamento de veículos",
+    "titulo": "Financiamento de veículos",
     "ids": [
      "83b0c7d3c260"
     ]
    },
    {
-    "titulo": "Protesto de trabalhadores chineses no Brasil",
+    "titulo": "Retorno de trabalhadores chineses após protestos na fábrica da BYD",
     "ids": [
      "870e7ba90e97"
     ]
    },
    {
-    "titulo": "Processo contra a Tesla após acidente",
+    "titulo": "Processo contra a Tesla após acidente com piloto automático",
     "ids": [
      "37f0b1946f53"
     ]
    },
    {
-    "titulo": "Crise e demissões em montadoras alemãs",
+    "titulo": "Crise e planos de demissão em montadoras alemãs",
     "ids": [
      "b6230b79f662"
     ]
    },
    {
-    "titulo": "Emplacamentos de veículos no Brasil",
+    "titulo": "Emplacamentos de veículos no Brasil superam marca histórica",
     "ids": [
      "5710e7f59de5"
+    ]
+   },
+   {
+    "titulo": "Balanço econômico das novas regras da CNH no Brasil",
+    "ids": [
+     "048cb22846f0"
+    ]
+   },
+   {
+    "titulo": "Preço VOLVO FH-460 2026 GLOBETROTTER XL 8X2 (diesel) (E6)",
+    "ids": [
+     "92a143ba58ad"
+    ]
+   },
+   {
+    "titulo": "VOLVO FH-460 2027 GLOBETROTTER 4X2 2p (diesel) (E6) - Tabela FIPE e Preço Atual",
+    "ids": [
+     "f516d7ed3660"
+    ]
+   },
+   {
+    "titulo": "VOLVO FH-420 2027 4X2 2p (diesel) (E6) - Tabela FIPE e Preço Atual",
+    "ids": [
+     "4641fc5c5e31"
+    ]
+   },
+   {
+    "titulo": "VOLVO FH-540 2026 GLOBETROTTER 6X4 2p (diesel) (E6) - Tabela FIPE e Preço Atual",
+    "ids": [
+     "5b4175520f8c"
+    ]
+   },
+   {
+    "titulo": "Preço VOLVO FM 380 2026 6X2 2p (diesel) (E6)",
+    "ids": [
+     "53d098dd4e56"
+    ]
+   },
+   {
+    "titulo": "VOLVO VM 290 2027 4x2 2p City (diesel) (E6) - Tabela FIPE e Preço Atual",
+    "ids": [
+     "47f6bb9efce0"
+    ]
+   },
+   {
+    "titulo": "Preço VOLVO FH-540 0km GLOBETROTTER XL 8X4 (diesel) (E6)",
+    "ids": [
+     "a4eb9fe40625"
+    ]
+   },
+   {
+    "titulo": "Preço VOLVO FH-420 2026 GLOBETROTTER 6X2 2p (diesel) (E6)",
+    "ids": [
+     "71e55e12773c"
+    ]
+   },
+   {
+    "titulo": "VOLVO FH-540 0km GLOBETROTTER 6X2 2p (diesel) (E6) - Tabela FIPE e Preço Atual",
+    "ids": [
+     "dd41b248d48c"
+    ]
+   },
+   {
+    "titulo": "VOLVO FH-540 2026 8X4 2p (diesel) (E6) - Tabela FIPE e Preço Atual",
+    "ids": [
+     "c1d8ad92da67"
+    ]
+   },
+   {
+    "titulo": "Preço VOLVO FH-540 2027 GLOBETROTTER 8X4 2p (diesel) (E6)",
+    "ids": [
+     "123b0078580c"
+    ]
+   },
+   {
+    "titulo": "VOLVO FH-540 2026 6X4 2p (diesel) (E6) - Tabela FIPE e Preço Atual",
+    "ids": [
+     "4e5ca408063a"
     ]
    }
   ],
@@ -2758,7 +3166,7 @@
      "Hyundai i20 é avaliado na mesma rodada e conquista quatro estrelas."
     ],
     "enquadramentos": {},
-    "usado_em": 1798157008.3982723
+    "usado_em": 1798177567.9694543
    },
    "2aa8be7bfd33b6f1": {
     "resumo": "O Senado norte-americano aprovou um projeto de lei para proibir a importação e comercialização de veículos chineses até 2042, buscando proteger a indústria local e pressionando mercados globais. Simultaneamente, na Argentina, um projeto de lei apresentado no Congresso propõe proibir por dez anos a importação de carros elétricos e híbridos da China para proteger o mercado nacional. A medida argentina, contudo, exclui veículos fabricados no país e no Mercosul, como os que a BYD planeja exportar da Bahia. As propostas refletem a crescente barreira internacional contra o avanço das montadoras chinesas.",
@@ -2783,106 +3191,262 @@
   }
  },
  "politica": {
-  "chave": "1f28a470a669348c",
+  "chave": "25e15b685978c27c",
   "grupos": [
    {
-    "titulo": "Primeiro herbicida biológico do Brasil",
+    "titulo": "Cavalos gaúchos em Roraima",
     "ids": [
-     "de88681979fe"
+     "90feade7c639"
+    ]
+   },
+   {
+    "titulo": "Alerta de tempestade do Inmet",
+    "ids": [
+     "9fdcf8405951"
+    ]
+   },
+   {
+    "titulo": "Características da onça-pintada",
+    "ids": [
+     "032e6240ddbe"
+    ]
+   },
+   {
+    "titulo": "História da Gerdau",
+    "ids": [
+     "237c60aa6ed4"
+    ]
+   },
+   {
+    "titulo": "Criação de bancada cristã na Câmara",
+    "ids": [
+     "c5476732a68c"
+    ]
+   },
+   {
+    "titulo": "Aumento do preço da cesta básica",
+    "ids": [
+     "899a14e2a4c6"
+    ]
+   },
+   {
+    "titulo": "Boas festas",
+    "ids": [
+     "af89df9dde89"
+    ]
+   },
+   {
+    "titulo": "Retrospectiva do STJ em 2026",
+    "ids": [
+     "a274acc8e2e5"
+    ]
+   },
+   {
+    "titulo": "Como limpar persianas e cortinas",
+    "ids": [
+     "37bab9725d36"
+    ]
+   },
+   {
+    "titulo": "Trégua de Natal na Primeira Guerra Mundial",
+    "ids": [
+     "4f845244cede"
+    ]
+   },
+   {
+    "titulo": "Ensinamentos de Confúcio sobre o caráter",
+    "ids": [
+     "5804f753a1e5"
+    ]
+   },
+   {
+    "titulo": "Mapeamento de floresta de algas no Brasil",
+    "ids": [
+     "4baabb133462"
+    ]
+   },
+   {
+    "titulo": "Horóscopo do dia",
+    "ids": [
+     "9a09f1d95a49"
+    ]
+   },
+   {
+    "titulo": "História da Muralha da China",
+    "ids": [
+     "b5dddc4d3df2"
+    ]
+   },
+   {
+    "titulo": "Como limpar forro de PVC da cozinha",
+    "ids": [
+     "46cfde1026bf"
+    ]
+   },
+   {
+    "titulo": "Dicas para secar roupas dentro de casa",
+    "ids": [
+     "6ded7293dd42"
+    ]
+   },
+   {
+    "titulo": "Violações de cessar-fogo na Ucrânia",
+    "ids": [
+     "544de18a1542"
+    ]
+   },
+   {
+    "titulo": "Reajuste de plano de saúde por faixa etária",
+    "ids": [
+     "eb998281d744"
+    ]
+   },
+   {
+    "titulo": "Hezbollah suspende manifestações no Líbano",
+    "ids": [
+     "1b8136758522"
+    ]
+   },
+   {
+    "titulo": "Temperaturas abaixo de -50°C na Rússia",
+    "ids": [
+     "deed4dc4ed66"
+    ]
+   },
+   {
+    "titulo": "Notícias de São Paulo",
+    "ids": [
+     "2f877d3f8bde",
+     "e22b0edea34e",
+     "5b57af908e20",
+     "71e2ecb4a39b",
+     "b6eaaf2a612b",
+     "b30f4ca48c96",
+     "c192eb181021",
+     "6af930988e85"
+    ]
+   },
+   {
+    "titulo": "Proteção a cristãos em Israel",
+    "ids": [
+     "046e65dbdd29"
+    ]
+   },
+   {
+    "titulo": "Investimentos em obras e PPPs em São Paulo",
+    "ids": [
+     "780dee0f7a49"
+    ]
+   },
+   {
+    "titulo": "Presentes recebidos pelo presidente Lula",
+    "ids": [
+     "023063d38d9f"
+    ]
+   },
+   {
+    "titulo": "Pedido de condenação de Alexandre de Moraes",
+    "ids": [
+     "be95d87090c4"
+    ]
+   },
+   {
+    "titulo": "Balanço do BRB",
+    "ids": [
+     "e85bd0140399"
+    ]
+   },
+   {
+    "titulo": "Resultado da Quina",
+    "ids": [
+     "9630c80eac39"
+    ]
+   },
+   {
+    "titulo": "Fiscalização da PRF nas rodovias do Rio de Janeiro",
+    "ids": [
+     "e724ed5679de"
+    ]
+   },
+   {
+    "titulo": "Apelo da ONU sobre refugiados somalis",
+    "ids": [
+     "ba847e19f984"
+    ]
+   },
+   {
+    "titulo": "Tradições e história do Natal",
+    "ids": [
+     "5c3cc77d0cac"
+    ]
+   },
+   {
+    "titulo": "Negociações do Arsenal por Vini Jr.",
+    "ids": [
+     "d90ee3fea1cd"
+    ]
+   },
+   {
+    "titulo": "Mortos por deslizamento de terra no Peru",
+    "ids": [
+     "98a2c5c66971"
+    ]
+   },
+   {
+    "titulo": "Resultado da Lotofácil",
+    "ids": [
+     "bfdc61760659"
+    ]
+   },
+   {
+    "titulo": "Estado de saúde do ex-presidente José Sarney",
+    "ids": [
+     "38d25eb61523"
     ]
    },
    {
     "titulo": "Pronunciamento de Natal do presidente Lula",
     "ids": [
+     "bb252a857b53",
      "cf5e5af00893",
-     "53d57475705d",
+     "d52afae73d8a",
+     "3306f4624bed",
+     "1ee63012c8e7",
+     "b9e08ea6a6e7",
      "5551a6a72678",
      "bfd7bbb9c1f1",
+     "1e1385f2abaf",
      "9efd94d8dbdb"
     ]
    },
    {
-    "titulo": "Turismo e atrações em Bueno Brandão (MG)",
+    "titulo": "Pedido de afastamento de diretores na Fecomércio",
     "ids": [
-     "1da9def6a437"
+     "bf4172a28aa6"
     ]
    },
    {
-    "titulo": "Impacto das canetas emagrecedoras nos EUA",
+    "titulo": "Registro de herbicida biológico no Brasil",
+    "ids": [
+     "de88681979fe"
+    ]
+   },
+   {
+    "titulo": "Impacto de canetas emagrecedoras nos EUA",
     "ids": [
      "e37863a1849c"
     ]
    },
    {
-    "titulo": "Regras para convocação de assembleia de condomínio",
-    "ids": [
-     "012b5e84d902"
-    ]
-   },
-   {
-    "titulo": "Mensagem de Natal do senador Flávio Bolsonaro",
+    "titulo": "Mensagem de Natal de Flávio Bolsonaro",
     "ids": [
      "b366acbe56e6"
     ]
    },
    {
-    "titulo": "História da empresa Tigre",
-    "ids": [
-     "8a96d3cd5591"
-    ]
-   },
-   {
-    "titulo": "Representação contra irregularidades na Anvisa",
-    "ids": [
-     "d081ff04dbd1"
-    ]
-   },
-   {
-    "titulo": "Praia de Peruíbe em São Paulo",
-    "ids": [
-     "c90c335f228e"
-    ]
-   },
-   {
-    "titulo": "Doação de sobras de alimentos por restaurantes",
-    "ids": [
-     "9f90a7021164"
-    ]
-   },
-   {
-    "titulo": "Orações e celebração de Natal",
-    "ids": [
-     "70266b14122b"
-    ]
-   },
-   {
-    "titulo": "Regras da CLT sobre uniforme de trabalho",
-    "ids": [
-     "4da03c3ebff6"
-    ]
-   },
-   {
-    "titulo": "Críticas de Dallagnol a possível nomeação ministerial",
+    "titulo": "Críticas de Deltan Dallagnol a possível nomeação",
     "ids": [
      "446125179b1e"
-    ]
-   },
-   {
-    "titulo": "Declarações do filho de Nicolás Maduro sobre a captura do pai",
-    "ids": [
-     "7d8483ff64c3"
-    ]
-   },
-   {
-    "titulo": "Elevador de navios de Três Gargantas na China",
-    "ids": [
-     "9e66f4a9f65f"
-    ]
-   },
-   {
-    "titulo": "Projeto de lei do Novo contra invasão de estabelecimentos",
-    "ids": [
-     "87836397c9ef"
     ]
    },
    {
@@ -2892,19 +3456,19 @@
     ]
    },
    {
-    "titulo": "Prisão de homem vestido de Papai Noel nos EUA",
+    "titulo": "Prisão de falso Papai Noel nos EUA",
     "ids": [
      "bc4730b58cfe"
     ]
    },
    {
-    "titulo": "Lei em Pernambuco proíbe uso de bebês reborn para furar fila",
+    "titulo": "Lei contra uso de bebê reborn para furar fila",
     "ids": [
      "3456dd02f80b"
     ]
    },
    {
-    "titulo": "Pedido de Bolsonaro a Moraes para receber visitas",
+    "titulo": "Pedido de autorização de Bolsonaro a Moraes",
     "ids": [
      "dce5bba70485"
     ]
@@ -2914,108 +3478,111 @@
     "ids": [
      "45b461a593d4",
      "2325455962e1",
-     "523e6d314108"
+     "523e6d314108",
+     "338d3140c39f"
     ]
    },
    {
-    "titulo": "Astrologia e o signo de Capricórnio",
+    "titulo": "Astrologia e signos do zodíaco",
     "ids": [
      "3e37e6fc5497"
     ]
    },
    {
-    "titulo": "STJ decide que divulgação de imagens íntimas sem consentimento é crime",
-    "ids": [
-     "74e8b323aec0"
-    ]
-   },
-   {
-    "titulo": "Manutenção da Estação Espacial Internacional",
-    "ids": [
-     "5cac6c73a50f"
-    ]
-   },
-   {
-    "titulo": "Alexandre de Moraes reduz pena de condenados pelo 8 de janeiro",
+    "titulo": "Redução de pena de condenados pelos atos de 8 de janeiro",
     "ids": [
      "b7f9b921dec8",
      "2d98a9708ff7",
-     "bd6507122651"
-    ]
-   },
-   {
-    "titulo": "Projeto de lei sobre exportação de chips nos EUA",
-    "ids": [
-     "92462b870d85"
-    ]
-   },
-   {
-    "titulo": "Declarações do presidente do STF Edson Fachin",
-    "ids": [
-     "e46eecc85a0b"
+     "bd6507122651",
+     "238b2d4666af"
     ]
    },
    {
     "titulo": "Pedido da PGR para afastar Mendonça do caso Master",
     "ids": [
+     "71579ffb7f56",
      "842d443d80b2",
      "57d59d8c7772",
+     "4d222811134f",
      "e4142214c1aa",
      "bf5409ced88a",
-     "51098750ec2a",
-     "4d222811134f"
+     "0b2df04ca924",
+     "51098750ec2a"
     ]
    },
    {
-    "titulo": "Contratações do clube São Paulo",
+    "titulo": "Projetos de lei sobre exportação de chips nos EUA",
+    "ids": [
+     "92462b870d85"
+    ]
+   },
+   {
+    "titulo": "Crise no STF",
+    "ids": [
+     "e46eecc85a0b",
+     "563c62475432"
+    ]
+   },
+   {
+    "titulo": "Negociações de contratação do São Paulo",
     "ids": [
      "8b3756792aeb"
     ]
    },
    {
-    "titulo": "Preparativos para a posse presidencial",
+    "titulo": "Críticas à posse presidencial",
     "ids": [
-     "43cb43c86eae",
-     "cafe7cbe7621",
-     "0d958c7366fa"
+     "43cb43c86eae"
     ]
    },
    {
-    "titulo": "Ministério da Saúde alerta sobre vacinação contra a Covid-19",
+    "titulo": "Baixa cobertura vacinal contra a Covid-19",
     "ids": [
      "cb7544200f36"
     ]
    },
    {
-    "titulo": "Negociações e mercado da bola no Santos",
+    "titulo": "Movimentações de mercado no Santos",
     "ids": [
      "d356cf0973d2"
     ]
    },
    {
-    "titulo": "Disputa em torno do BRB",
+    "titulo": "Investigação da PF sobre Paulo Guedes",
+    "ids": [
+     "a41a5f986637",
+     "877fcffe3d29"
+    ]
+   },
+   {
+    "titulo": "Disputa judicial e financeira envolvendo o BRB",
     "ids": [
      "7e68e86f6e16",
      "a2e27f3cc177"
     ]
    },
    {
-    "titulo": "Corinthians recebe adiantamento financeiro da XP",
+    "titulo": "Aporte financeiro e acordo no Corinthians",
     "ids": [
      "a47f9312272b"
     ]
    },
    {
-    "titulo": "Soltura de suspeito de venda de decisões no TRF-1",
+    "titulo": "Soltura de ex-assessor do STJ",
     "ids": [
      "ebd6d2913e7f"
     ]
    },
    {
-    "titulo": "Receitas culinárias para a ceia de Natal",
+    "titulo": "Disputa pela sucessão de Lula no PT",
     "ids": [
-     "338d3140c39f",
-     "48f9594e648c"
+     "cb3c214a53e8"
+    ]
+   },
+   {
+    "titulo": "Proposta para endurecer penas após crime no Paraná",
+    "ids": [
+     "9b07052063b3"
     ]
    },
    {
@@ -3025,102 +3592,67 @@
     ]
    },
    {
-    "titulo": "Atuação do Conselho Nacional de Justiça (CNJ)",
-    "ids": [
-     "795cb8f143e2"
-    ]
-   },
-   {
-    "titulo": "Inteligência artificial no contexto do Brasil",
+    "titulo": "Avaliação de inteligência artificial no Brasil",
     "ids": [
      "4d2406d8e638"
     ]
    },
    {
-    "titulo": "Investigação da Polícia Federal sobre Paulo Guedes",
-    "ids": [
-     "877fcffe3d29"
-    ]
-   },
-   {
-    "titulo": "Debate sobre o Ministério do Desenvolvimento Agrário e MST",
+    "titulo": "Defesa da permanência da ministra do Desenvolvimento Agrário",
     "ids": [
      "32bff76c726e"
     ]
    },
    {
-    "titulo": "Justiça nega suspensão de contratos do Réveillon na Paulista",
+    "titulo": "Incêndios em quiosques no Distrito Federal",
+    "ids": [
+     "0023395ea8c1"
+    ]
+   },
+   {
+    "titulo": "Reconhecimento de situação de emergência pelo governo federal",
+    "ids": [
+     "342073ffb6c0"
+    ]
+   },
+   {
+    "titulo": "Decisão judicial sobre contratos do Réveillon na Paulista",
     "ids": [
      "002756efc63f"
     ]
    },
    {
-    "titulo": "Críticas à atuação do STF em 2026",
+    "titulo": "Esquema de segurança para a posse de Lula",
     "ids": [
-     "563c62475432"
+     "cafe7cbe7621",
+     "0d958c7366fa"
     ]
    },
    {
-    "titulo": "Justiça suspende instalação de antena em São Paulo",
+    "titulo": "Decisão judicial sobre antena em São Paulo",
     "ids": [
      "36ff7b431d92"
     ]
    },
    {
-    "titulo": "Anúncios do primeiro escalão do governo Lula",
+    "titulo": "Anúncios de ministros para o novo governo",
     "ids": [
      "80d59ad105a9",
-     "de69e50b9bb9",
-     "cf0e298d9ad3",
-     "a54314b8db79",
-     "cdf70882a329",
-     "e37fa330c997"
+     "df11cddc5cd3",
+     "4a89584b73a3",
+     "de69e50b9bb9"
     ]
    },
    {
-    "titulo": "Repercussão política sobre candidatura em São Paulo",
-    "ids": [
-     "a7007fff83cc"
-    ]
-   },
-   {
-    "titulo": "Pedido de indulto de Daniel Silveira a Moraes",
+    "titulo": "Pedido de indulto de Daniel Silveira",
     "ids": [
      "dcb803a184bc"
     ]
    },
    {
-    "titulo": "Pesquisa Datafolha sobre o início do quarto mandato de Lula",
+    "titulo": "Pesquisa Datafolha sobre o início do novo mandato de Lula",
     "ids": [
-     "51977fb20a4b",
-     "6a8214b2444b"
-    ]
-   },
-   {
-    "titulo": "Perfil de Jack Rocha, futura ministra da Igualdade Racial",
-    "ids": [
-     "df11cddc5cd3",
-     "d212696efdc7",
-     "6a34ff111cc1"
-    ]
-   },
-   {
-    "titulo": "Deputada assume comando estadual do PP Mulher",
-    "ids": [
-     "657de601cefb"
-    ]
-   },
-   {
-    "titulo": "Aumento salarial de governadores em estados brasileiros",
-    "ids": [
-     "68ccbf0b166d"
-    ]
-   },
-   {
-    "titulo": "Reação do Brasil a exercícios militares dos EUA perto de Cuba",
-    "ids": [
-     "341882259310",
-     "4e38facc7dba"
+     "51977fb20a4b"
     ]
    },
    {
@@ -3130,21 +3662,15 @@
     ]
    },
    {
-    "titulo": "Indicação de Benedita da Silva para ministério",
+    "titulo": "Governo Lula critica exercícios militares dos EUA próximo a Cuba e alerta para conflito",
     "ids": [
-     "737bfd4f100b"
+     "341882259310"
     ]
    },
    {
-    "titulo": "Briga pela sucessão de Lula já começou dentro do PT",
+    "titulo": "O CNJ e o laboratório que aprende com os erros",
     "ids": [
-     "cb3c214a53e8"
-    ]
-   },
-   {
-    "titulo": "Lula nomeia o senador Camilo Santana para assumir o comando da Casa Civil",
-    "ids": [
-     "4a89584b73a3"
+     "795cb8f143e2"
     ]
    }
   ],
@@ -4299,7 +4825,7 @@
     "enquadramentos": {
      "877fcffe3d29": "Detalha os apontamentos do inquérito da Polícia Federal, citando emails, o papel de ex-assessores e a manifestação da defesa que classifica as acusações como arbitrárias."
     },
-    "usado_em": 1798142031.8138955
+    "usado_em": 1798177581.785645
    },
    "6002dba05dd7df9e": {
     "resumo": "O plano de segurança para a posse presidencial de Lula, marcada para 5 de janeiro em Brasília, envolverá 22 órgãos, câmeras inteligentes e ao menos três linhas de revista policial para o público. A intensificação dos protocolos ocorre após a desarticulação de um grupo suspeito de preparar atentados na capital federal.",
@@ -4312,7 +4838,7 @@
      "cafe7cbe7621": "Foca nos detalhes logísticos do esquema de segurança, restrições de itens na Esplanada e na avaliação das autoridades sobre o rigor dos protocolos.",
      "0d958c7366fa": "Enfatiza a revisão dos planos de segurança articulada pelo PT e pelo GDF após a descoberta de ameaças de atentados na capital."
     },
-    "usado_em": 1798142031.813896
+    "usado_em": 1798177581.785647
    },
    "41e9aefc85defb3a": {
     "resumo": "A presidente do TRF-1, desembargadora Maria do Carmo Cardoso, determinou a soltura de Márcio José Toledo Pinto, ex-assessor do STJ preso preventivamente em março de 2026 e suspeito de participar de um esquema de venda de decisões judiciais. Ele deverá usar tornozeleira eletrônica e cumprir medidas cautelares.",
@@ -4460,7 +4986,7 @@
      "7e68e86f6e16": "Foca no parecer jurídico de Gonet rejeitando as demandas do Distrito Federal e defendendo a rigidez na ordem de restituição de credores.",
      "a2e27f3cc177": "Destaca a posição da governadora Celina Leão defendendo que o BRB foi vítima de crime e detalha a estratégia local para salvar o banco sem ajuda federal."
     },
-    "usado_em": 1798157029.7254589
+    "usado_em": 1798177581.7856488
    },
    "9dc9806dad295fb2": {
     "resumo": "O governo brasileiro, por meio do Itamaraty, criticou os exercícios militares realizados pelos Estados Unidos nas proximidades de Cuba e alertou para o risco de escalada de tensões e agravamento da tragédia humanitária na ilha. A manifestação ocorre em meio à pressão da administração de Donald Trump sobre Havana e à paralisia do Conselho de Segurança da ONU, gerando apelos internacionais por diálogo e respeito à soberania cubana.",
@@ -4487,6 +5013,75 @@
      "6a8214b2444b": "Enfatiza a variação do perfil eleitoral no pessimismo, apontando diferenças regionais e de renda, e relaciona o cenário às escolhas ministeriais para o centro."
     },
     "usado_em": 1798157029.72546
+   },
+   "08bae54744a77ade": {
+    "resumo": "O presidente Lula fez um pronunciamento de Natal em cadeia nacional de rádio e televisão avaliando seu governo e adiantando medidas para o próximo mandato. Ele admitiu que o custo de vida continua elevado, mas destacou conquistas como o fim da escala 6x1 e a proibição das bets. Como novidades para 2027, prometeu tarifa zero no transporte público aos fins de semana e a ampliação do programa Pé-de-Meia. Veículos como a Revista Oeste apontaram que o presidente fez propaganda da gestão e lembram que o anúncio da gratuidade do transporte foi feito sem detalhamento de custos.",
+    "pontos": [
+     "Lula admitiu custo de vida alto e prometeu alimentos mais baratos.",
+     "Anunciada tarifa zero no transporte público aos fins de semana a partir de 2027.",
+     "Governo destacou balanço econômico e criação do Ministério da Segurança Pública."
+    ],
+    "enquadramentos": {
+     "bb252a857b53": "CartaCapital foca nas promessas sociais e econômicas detalhadas por Lula, como tarifa zero e isenção de imposto de renda.",
+     "cf5e5af00893": "Revista Oeste enquadra o pronunciamento como propaganda política e ressalta a falta de estimativas de custos para as promessas.",
+     "5551a6a72678": "g1 destaca de forma factual os temas centrais abordados pelo presidente, como facções, fila do SUS e custo de vida."
+    },
+    "usado_em": 1798177581.7856407
+   },
+   "e03312e81b08816a": {
+    "resumo": "A Procuradoria-Geral da República (PGR), chefiada por Paulo Gonet, pediu ao presidente do STF, Edson Fachin, que reassuma imediatamente a relatoria do caso Banco Master, atualmente sob responsabilidade de André Mendonça. A PGR argumenta que a permanência de Mendonça pode anular as investigações devido a questionamentos sobre imparcialidade. Caso Fachin não reassuma, a PGR pede um novo sorteio com exclusão de ministros citados em relatórios da PF. O pedido ocorre em meio a tensões sobre as ligações entre o banqueiro Daniel Vorcaro e autoridades.",
+    "pontos": [
+     "PGR pede que Fachin afaste André Mendonça da relatoria do caso Master.",
+     "Órgão aponta risco de anulação das investigações e sugere novo sorteio se necessário.",
+     "Pedido surge após desdobramentos de relatórios da Polícia Federal envolvendo ministros."
+    ],
+    "enquadramentos": {
+     "842d443d80b2": "Estadão destaca o caráter inédito do pedido da PGR e detalha os cenários possíveis para a presidência do STF.",
+     "57d59d8c7772": "CartaCapital enfatiza o risco de anulação das apurações e contextualiza o cenário político e as menções a ministros.",
+     "4d222811134f": "g1 foca nos argumentos imediatos da PGR e detalha quais ministros devem ser excluídos em caso de novo sorteio."
+    },
+    "usado_em": 1798177581.7856424
+   },
+   "32ad69b2dce4bf3d": {
+    "resumo": "O ministro Alexandre de Moraes reduziu as penas de mais 57 condenados pelos atos golpistas de 8 de janeiro de 2023, aplicando a Lei da Dosimetria validada pelo STF. Com a nova leva, o número de beneficiados chegou a 336 ou 337 segundo diferentes fontes. Entre os beneficiados estão réus foragidos, como o homem que transmitiu ao vivo a invasão da cadeira de Moraes, além de figuras ligadas à depredação de prédios públicos. A lei impede a cumulação de penas para crimes de golpe de Estado e abolição violenta do Estado Democrático.",
+    "pontos": [
+     "Moraes reduziu penas de mais 57 condenados pelo 8 de janeiro.",
+     "Total de beneficiados pela Lei da Dosimetria chega a mais de 330 pessoas.",
+     "Inclui réus foragidos que vandalizaram sedes dos Três Poderes."
+    ],
+    "enquadramentos": {
+     "b7f9b921dec8": "Gazeta do Povo destaca que entre os beneficiados estão réus foragidos que participaram diretamente de atos de vandalismo.",
+     "2d98a9708ff7": "Estadão foca na aplicação da Lei da Dosimetria e detalha os critérios de cálculo que reduzem as penas.",
+     "bd6507122651": "Folha enfatiza os nomes de destaque beneficiados, como o autor da transmissão ao vivo na cadeira de Moraes e vândalos do Planalto."
+    },
+    "usado_em": 1798177581.785643
+   },
+   "bcee06098c65da18": {
+    "resumo": "O presidente Lula anunciou novos nomes para o primeiro escalão do governo federal para o seu quarto mandato. Entre os destaques estão a nomeação da deputada Jack Rocha para o Ministério da Igualdade Racial, a escolha de Camilo Santana para chefiar a Casa Civil e a designação do diplomata Audo Faleiro para o comando do Itamaraty. Dados sobre os indicados apontam predominância masculina e de parlamentares do PT, além de debates sobre diversidade regional e representatividade.",
+    "pontos": [
+     "Lula definiu nomes centrais para pastas como Casa Civil, Itamaraty e Igualdade Racial.",
+     "Anúncios geram debates sobre representatividade de gênero e regional no primeiro escalão.",
+     "Nomes combinam figuras tradicionais do PT e novos quadros políticos."
+    ],
+    "enquadramentos": {
+     "80d59ad105a9": "Folha analisa o perfil demográfico dos indicados, apontando maioria de homens e concentração na região Sudeste.",
+     "df11cddc5cd3": "Estadão destaca a trajetória da deputada Jack Rocha e o significado político de sua nomeação para a Igualdade Racial.",
+     "4a89584b73a3": "Gazeta do Povo detalha a trajetória e os desafios políticos de Camilo Santana ao assumir o comando da Casa Civil."
+    },
+    "usado_em": 1798177581.7856436
+   },
+   "ccf9c3a0496ed125": {
+    "resumo": "O presidente do STF, Edson Fachin, reconheceu a existência de uma crise interna na Corte decorrente de conflitos entre ministros e desdobramentos de investigações, mas negou que a defesa institucional signifique blindagem de irregularidades. Em paralelo, o jornal Folha de S.Paulo publicou críticas severas ao sistema de Justiça, apontando promessas não cumpridas de ética, transparência, restrição de supersalários e criação de códigos de conduta ao longo do ano de 2026.",
+    "pontos": [
+     "Fachin reconhece crise interna no STF, mas defende a transparência institucional.",
+     "Críticas apontam falta de avanços em códigos de ética e combate a supersalários no Judiciário.",
+     "Conflitos entre ministros persistem em meio a investigações de grande repercussão."
+    ],
+    "enquadramentos": {
+     "e46eecc85a0b": "Gazeta do Povo retrata a crise institucional do STF a partir da visão de Fachin sobre transparência e cobranças por código de conduta.",
+     "563c62475432": "Folha adota tom crítico severo contra o Judiciário, listando promessas não cumpridas de moralidade e controle de gastos."
+    },
+    "usado_em": 1798177581.7856476
    }
   }
  }
