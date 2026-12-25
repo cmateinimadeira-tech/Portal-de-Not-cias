@@ -1173,28 +1173,6 @@
    ],
    "jogos": [
     {
-     "id": 560701,
-     "data": "2026-12-21T20:00:00Z",
-     "status": "FINISHED",
-     "rodada": 16,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 61,
-      "nome": "Chelsea",
-      "sigla": "CHE",
-      "escudo": "https://crests.football-data.org/61.png"
-     },
-     "fora": {
-      "id": 58,
-      "nome": "Aston Villa",
-      "sigla": "AVL",
-      "escudo": "https://crests.football-data.org/58.png"
-     },
-     "gols_casa": 0,
-     "gols_fora": 2,
-     "liga": "PL"
-    },
-    {
      "id": 560702,
      "data": "2026-12-26T12:30:00Z",
      "status": "TIMED",
@@ -1217,22 +1195,22 @@
      "liga": "PL"
     },
     {
-     "id": 560711,
+     "id": 560708,
      "data": "2026-12-26T15:00:00Z",
      "status": "TIMED",
      "rodada": 17,
      "fase": "REGULAR_SEASON",
      "casa": {
-      "id": 349,
-      "nome": "Ipswich Town",
-      "sigla": "IPS",
-      "escudo": "https://crests.football-data.org/349.png"
+      "id": 63,
+      "nome": "Fulham",
+      "sigla": "FUL",
+      "escudo": "https://crests.football-data.org/63.png"
      },
      "fora": {
-      "id": 402,
-      "nome": "Brentford",
-      "sigla": "BRE",
-      "escudo": "https://crests.football-data.org/402.png"
+      "id": 397,
+      "nome": "Brighton Hove",
+      "sigla": "BHA",
+      "escudo": "https://crests.football-data.org/397.png"
      },
      "gols_casa": null,
      "gols_fora": null,
@@ -1283,22 +1261,22 @@
      "liga": "PL"
     },
     {
-     "id": 560708,
+     "id": 560711,
      "data": "2026-12-26T15:00:00Z",
      "status": "TIMED",
      "rodada": 17,
      "fase": "REGULAR_SEASON",
      "casa": {
-      "id": 63,
-      "nome": "Fulham",
-      "sigla": "FUL",
-      "escudo": "https://crests.football-data.org/63.png"
+      "id": 349,
+      "nome": "Ipswich Town",
+      "sigla": "IPS",
+      "escudo": "https://crests.football-data.org/349.png"
      },
      "fora": {
-      "id": 397,
-      "nome": "Brighton Hove",
-      "sigla": "BHA",
-      "escudo": "https://crests.football-data.org/397.png"
+      "id": 402,
+      "nome": "Brentford",
+      "sigla": "BRE",
+      "escudo": "https://crests.football-data.org/402.png"
      },
      "gols_casa": null,
      "gols_fora": null,
@@ -1415,28 +1393,6 @@
      "liga": "PL"
     },
     {
-     "id": 560719,
-     "data": "2026-12-29T19:30:00Z",
-     "status": "TIMED",
-     "rodada": 18,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 73,
-      "nome": "Tottenham",
-      "sigla": "TOT",
-      "escudo": "https://crests.football-data.org/73.png"
-     },
-     "fora": {
-      "id": 397,
-      "nome": "Brighton Hove",
-      "sigla": "BHA",
-      "escudo": "https://crests.football-data.org/397.png"
-     },
-     "gols_casa": null,
-     "gols_fora": null,
-     "liga": "PL"
-    },
-    {
      "id": 560716,
      "data": "2026-12-29T19:30:00Z",
      "status": "TIMED",
@@ -1459,6 +1415,28 @@
      "liga": "PL"
     },
     {
+     "id": 560719,
+     "data": "2026-12-29T19:30:00Z",
+     "status": "TIMED",
+     "rodada": 18,
+     "fase": "REGULAR_SEASON",
+     "casa": {
+      "id": 73,
+      "nome": "Tottenham",
+      "sigla": "TOT",
+      "escudo": "https://crests.football-data.org/73.png"
+     },
+     "fora": {
+      "id": 397,
+      "nome": "Brighton Hove",
+      "sigla": "BHA",
+      "escudo": "https://crests.football-data.org/397.png"
+     },
+     "gols_casa": null,
+     "gols_fora": null,
+     "liga": "PL"
+    },
+    {
      "id": 560720,
      "data": "2026-12-29T20:15:00Z",
      "status": "TIMED",
@@ -1475,6 +1453,160 @@
       "nome": "Man City",
       "sigla": "MCI",
       "escudo": "https://crests.football-data.org/65.png"
+     },
+     "gols_casa": null,
+     "gols_fora": null,
+     "liga": "PL"
+    },
+    {
+     "id": 560712,
+     "data": "2026-12-30T19:30:00Z",
+     "status": "TIMED",
+     "rodada": 18,
+     "fase": "REGULAR_SEASON",
+     "casa": {
+      "id": 63,
+      "nome": "Fulham",
+      "sigla": "FUL",
+      "escudo": "https://crests.football-data.org/63.png"
+     },
+     "fora": {
+      "id": 57,
+      "nome": "Arsenal",
+      "sigla": "ARS",
+      "escudo": "https://crests.football-data.org/57.png"
+     },
+     "gols_casa": null,
+     "gols_fora": null,
+     "liga": "PL"
+    },
+    {
+     "id": 560717,
+     "data": "2026-12-30T19:30:00Z",
+     "status": "TIMED",
+     "rodada": 18,
+     "fase": "REGULAR_SEASON",
+     "casa": {
+      "id": 66,
+      "nome": "Man United",
+      "sigla": "MUN",
+      "escudo": "https://crests.football-data.org/66.png"
+     },
+     "fora": {
+      "id": 71,
+      "nome": "Sunderland",
+      "sigla": "SUN",
+      "escudo": "https://crests.football-data.org/71.png"
+     },
+     "gols_casa": null,
+     "gols_fora": null,
+     "liga": "PL"
+    },
+    {
+     "id": 560713,
+     "data": "2026-12-30T19:30:00Z",
+     "status": "TIMED",
+     "rodada": 18,
+     "fase": "REGULAR_SEASON",
+     "casa": {
+      "id": 1076,
+      "nome": "Coventry City",
+      "sigla": "COV",
+      "escudo": "https://crests.football-data.org/1076.png"
+     },
+     "fora": {
+      "id": 402,
+      "nome": "Brentford",
+      "sigla": "BRE",
+      "escudo": "https://crests.football-data.org/402.png"
+     },
+     "gols_casa": null,
+     "gols_fora": null,
+     "liga": "PL"
+    },
+    {
+     "id": 560715,
+     "data": "2026-12-30T19:30:00Z",
+     "status": "TIMED",
+     "rodada": 18,
+     "fase": "REGULAR_SEASON",
+     "casa": {
+      "id": 67,
+      "nome": "Newcastle",
+      "sigla": "NEW",
+      "escudo": "https://crests.football-data.org/67.png"
+     },
+     "fora": {
+      "id": 351,
+      "nome": "Nottingham",
+      "sigla": "NOT",
+      "escudo": "https://crests.football-data.org/351.png"
+     },
+     "gols_casa": null,
+     "gols_fora": null,
+     "liga": "PL"
+    },
+    {
+     "id": 560721,
+     "data": "2026-12-30T19:30:00Z",
+     "status": "TIMED",
+     "rodada": 18,
+     "fase": "REGULAR_SEASON",
+     "casa": {
+      "id": 354,
+      "nome": "Crystal Palace",
+      "sigla": "CRY",
+      "escudo": "https://crests.football-data.org/354.png"
+     },
+     "fora": {
+      "id": 1044,
+      "nome": "Bournemouth",
+      "sigla": "BOU",
+      "escudo": "https://crests.football-data.org/bournemouth.png"
+     },
+     "gols_casa": null,
+     "gols_fora": null,
+     "liga": "PL"
+    },
+    {
+     "id": 560718,
+     "data": "2026-12-30T20:15:00Z",
+     "status": "TIMED",
+     "rodada": 18,
+     "fase": "REGULAR_SEASON",
+     "casa": {
+      "id": 349,
+      "nome": "Ipswich Town",
+      "sigla": "IPS",
+      "escudo": "https://crests.football-data.org/349.png"
+     },
+     "fora": {
+      "id": 61,
+      "nome": "Chelsea",
+      "sigla": "CHE",
+      "escudo": "https://crests.football-data.org/61.png"
+     },
+     "gols_casa": null,
+     "gols_fora": null,
+     "liga": "PL"
+    },
+    {
+     "id": 560714,
+     "data": "2026-12-30T20:15:00Z",
+     "status": "TIMED",
+     "rodada": 18,
+     "fase": "REGULAR_SEASON",
+     "casa": {
+      "id": 58,
+      "nome": "Aston Villa",
+      "sigla": "AVL",
+      "escudo": "https://crests.football-data.org/58.png"
+     },
+     "fora": {
+      "id": 64,
+      "nome": "Liverpool",
+      "sigla": "LIV",
+      "escudo": "https://crests.football-data.org/64.png"
      },
      "gols_casa": null,
      "gols_fora": null,
@@ -1791,30 +1923,7 @@
      ]
     }
    ],
-   "jogos": [
-    {
-     "id": 564788,
-     "data": "2026-12-21T20:00:00Z",
-     "status": "FINISHED",
-     "rodada": 17,
-     "fase": "REGULAR_SEASON",
-     "casa": {
-      "id": 77,
-      "nome": "Athletic",
-      "sigla": "ATH",
-      "escudo": "https://crests.football-data.org/77.png"
-     },
-     "fora": {
-      "id": 90,
-      "nome": "Real Betis",
-      "sigla": "BET",
-      "escudo": "https://crests.football-data.org/90.png"
-     },
-     "gols_casa": 2,
-     "gols_fora": 1,
-     "liga": "PD"
-    }
-   ]
+   "jogos": []
   },
   "SA": {
    "nome": "Serie A",
@@ -2695,11 +2804,11 @@
   "proximos": [
    {
     "id": "401938807",
-    "data": "2027-01-24T20:00Z",
+    "data": "2027-01-24T19:00Z",
     "competicao": "Brazilian Supercopa Rei",
     "estado": "pre",
-    "detalhe": "TBD",
-    "local": null,
+    "detalhe": "1/24 - 2:00 PM EST",
+    "local": "Arena BRB Mané Garrincha",
     "casa": {
      "nome": "Flamengo",
      "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/819.png",
@@ -2895,5 +3004,5 @@
    }
   ]
  },
- "atualizado_em": "2026-12-24T19:16:51.592363+00:00"
+ "atualizado_em": "2026-12-25T19:04:20.780281+00:00"
 }
