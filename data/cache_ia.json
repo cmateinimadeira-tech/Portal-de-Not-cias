@@ -1,35 +1,172 @@
 {
  "macro": {
-  "chave": "da6ac56f86f37eb1",
+  "chave": "625cc1ad0de02aa0",
   "grupos": [
    {
-    "titulo": "Aumento de casos de Covid-19 e nova variante no Brasil",
+    "titulo": "Desafio do Caça-Palavras e Palavras Cruzadas",
+    "ids": [
+     "21bc8957f04a",
+     "b1d3f012a74c"
+    ]
+   },
+   {
+    "titulo": "Perspectivas para a trégua entre EUA e China",
+    "ids": [
+     "a1237a8fc7df"
+    ]
+   },
+   {
+    "titulo": "Estreia de documentário e bastidores de séries e programas de TV",
+    "ids": [
+     "843e3bd668cb",
+     "e51873be4e95",
+     "4e4edd059cc8",
+     "d8d3f80b288d",
+     "f8262bcfb9a0",
+     "781addf6b326",
+     "126219e1de4a",
+     "2dbddaf5a9ed",
+     "4111fad4fa42"
+    ]
+   },
+   {
+    "titulo": "Tensões geopolíticas entre EUA e Cuba",
+    "ids": [
+     "834f12454558",
+     "106aed4e0226",
+     "15b4c3ec8842",
+     "f13746f4efaf"
+    ]
+   },
+   {
+    "titulo": "Mulheres que compram imóveis em conjunto com amigas e irmãs",
+    "ids": [
+     "e66e530872a7"
+    ]
+   },
+   {
+    "titulo": "Incêndio trágico em casa de repouso em Santa Catarina",
+    "ids": [
+     "ddd2791f6caa",
+     "8947183246bf",
+     "ebe92990a90d",
+     "b6cbb6623599",
+     "ad8d0c239c8c"
+    ]
+   },
+   {
+    "titulo": "Aumento de casos graves de Covid-19 e propagação de nova variante",
     "ids": [
      "d2f0886657a3",
+     "df22437b9ad2",
      "58ccfed653dc"
     ]
    },
    {
-    "titulo": "Caso da morte de jovem na Marginal Tietê",
+    "titulo": "Análise política e econômica do Brasil",
     "ids": [
-     "9aa09fcbf78c"
+     "a2e3a963b44b",
+     "35ba97003699",
+     "8fa3731640ec",
+     "aa28ed12206b"
     ]
    },
    {
-    "titulo": "Recordes de calor e altas temperaturas em São Paulo",
+    "titulo": "Justiça determina restabelecimento de energia pela Light",
     "ids": [
-     "99dcea6c7148",
-     "8eed08b0857a",
+     "8619a8a62c7a"
+    ]
+   },
+   {
+    "titulo": "Envio de ajuda humanitária do Brasil para o Paraguai devido a inundações",
+    "ids": [
+     "46818fc71b07",
+     "6fb293d11516"
+    ]
+   },
+   {
+    "titulo": "Tensão comercial entre EUA e China por restrições a chips de IA",
+    "ids": [
+     "34f0591695fd",
+     "a5465a3377bb"
+    ]
+   },
+   {
+    "titulo": "Retomada de ataques após fim da trégua de Natal na Ucrânia",
+    "ids": [
+     "3a2f9cb73845",
+     "1ab09196281b",
+     "e9a99f72cea7"
+    ]
+   },
+   {
+    "titulo": "Investigação sobre esquema de lavagem de dinheiro envolvendo Deolane e PCC",
+    "ids": [
+     "f66b9b1795a4"
+    ]
+   },
+   {
+    "titulo": "Governo brasileiro compra armas de Israel",
+    "ids": [
+     "7fa4e0c1972c"
+    ]
+   },
+   {
+    "titulo": "Previsão do tempo e frentes frias",
+    "ids": [
+     "99dcea6c7148"
+    ]
+   },
+   {
+    "titulo": "Ranking de clubes mais valiosos do Brasil",
+    "ids": [
+     "761cd898d287"
+    ]
+   },
+   {
+    "titulo": "Recordes de calor e altas temperaturas no Natal",
+    "ids": [
      "1447714d79ee",
-     "ad4eeee4b71a",
+     "8eed08b0857a",
      "2a1c340ab8ff",
      "f3c84170ad15",
-     "7c360e969863",
-     "081c0a01e689"
+     "7c360e969863"
     ]
    },
    {
-    "titulo": "Alerta de Natal do Rei Charles III sobre os riscos da inteligência artificial",
+    "titulo": "Balanço de presentes recebidos pelo presidente Lula",
+    "ids": [
+     "58d99a4ff3ff"
+    ]
+   },
+   {
+    "titulo": "Fechamento do mercado financeiro",
+    "ids": [
+     "c12f140fbd80",
+     "9274449c0ab8"
+    ]
+   },
+   {
+    "titulo": "Perspectivas e boas notícias para o clima e meio ambiente em 2026",
+    "ids": [
+     "c2741a7805ba"
+    ]
+   },
+   {
+    "titulo": "Condições de trânsito nas rodovias de São Paulo",
+    "ids": [
+     "b3c8cdebee16"
+    ]
+   },
+   {
+    "titulo": "Avaliação do Congresso Nacional pelo Datafolha",
+    "ids": [
+     "34c21d7c03c9",
+     "20aed2eb9172"
+    ]
+   },
+   {
+    "titulo": "Alerta do Rei Charles III sobre os avanços e riscos da inteligência artificial",
     "ids": [
      "0f62cd875e5b",
      "d13ad9385d7c",
@@ -37,624 +174,263 @@
     ]
    },
    {
-    "titulo": "Investigação sobre vazamento de dados na Coreia do Sul envolvendo IA",
+    "titulo": "Inundações e chuvas intensas em Mato Grosso do Sul",
+    "ids": [
+     "27e59912355a"
+    ]
+   },
+   {
+    "titulo": "Investigação na Coreia do Sul sobre uso de IA em vazamento de dados",
     "ids": [
      "1791f499b5c3",
      "1d9739f4915c"
     ]
    },
    {
-    "titulo": "Pedido da PGR para afastar Mendonça da relatoria do caso Master",
-    "ids": [
-     "49b088e85cce",
-     "9b908bb615ef",
-     "c2e258ea83bd"
-    ]
-   },
-   {
     "titulo": "Nomeação de Helena Chagas para a comunicação do Ministério da Fazenda",
     "ids": [
-     "df0bd9a05595",
      "cf88652d2e8b",
      "177df3971f43"
     ]
    },
    {
-    "titulo": "Novo calendário de pagamentos do Bolsa Família",
+    "titulo": "Disputa judicial sobre a relatoria do Caso Master no STF",
+    "ids": [
+     "9b908bb615ef",
+     "c2e258ea83bd"
+    ]
+   },
+   {
+    "titulo": "Programa de sucessão e negócios rurais da Cargill",
+    "ids": [
+     "f427d782753f"
+    ]
+   },
+   {
+    "titulo": "Plano de retorno ao país da ex-premiê de Bangladesh",
+    "ids": [
+     "244ba3a37a48"
+    ]
+   },
+   {
+    "titulo": "Novas tarifas comerciais de Trump sobre o aço",
+    "ids": [
+     "44a4d1c7eacf"
+    ]
+   },
+   {
+    "titulo": "Estreia e episódios finais de séries de TV",
+    "ids": [
+     "375e803ec60e"
+    ]
+   },
+   {
+    "titulo": "Iniciativas comunitárias para manter pubs irlandeses vivos",
+    "ids": [
+     "b2e03b21093b"
+    ]
+   },
+   {
+    "titulo": "Dicas e manutenção de baterias de celular",
+    "ids": [
+     "576aeb0186b1"
+    ]
+   },
+   {
+    "titulo": "Checklist de fim de ano para a carreira profissional",
+    "ids": [
+     "ab06532e5afd"
+    ]
+   },
+   {
+    "titulo": "Falta de energia em São Paulo após chuvas",
+    "ids": [
+     "69fedea6f303"
+    ]
+   },
+   {
+    "titulo": "Decisões do STF sobre penas dos atos de 8 de janeiro",
+    "ids": [
+     "eb291cf25649"
+    ]
+   },
+   {
+    "titulo": "Pedido de prisão por desabamento de casa em São Paulo",
+    "ids": [
+     "8d32fa36ae2e"
+    ]
+   },
+   {
+    "titulo": "Panorama e impacto das apostas esportivas (bets) no Brasil",
+    "ids": [
+     "6f4e0309c1ee"
+    ]
+   },
+   {
+    "titulo": "Deslizamento de terra e feridos em zona norte de São Paulo",
+    "ids": [
+     "4660e25e0dca"
+    ]
+   },
+   {
+    "titulo": "Uso de astrologia e tarô por executivos do Vale do Silício",
+    "ids": [
+     "cb7faa4e5011"
+    ]
+   },
+   {
+    "titulo": "Novidades para a alta temporada no litoral paulista",
+    "ids": [
+     "6bb7871993b5"
+    ]
+   },
+   {
+    "titulo": "Destaques e premiações internacionais de séries brasileiras",
+    "ids": [
+     "e39bd27619bb"
+    ]
+   },
+   {
+    "titulo": "Bilheteria global de Hollywood em alta",
+    "ids": [
+     "f55b531f344a"
+    ]
+   },
+   {
+    "titulo": "Lançamentos e novidades tecnológicas no mercado",
+    "ids": [
+     "b641ea7b8add"
+    ]
+   },
+   {
+    "titulo": "Crescimento dos buffets na era dos medicamentos para emagrecimento",
+    "ids": [
+     "c0cec367d680"
+    ]
+   },
+   {
+    "titulo": "Aumento da pressão por vacinas contra mpox no Brasil",
+    "ids": [
+     "5bdb1c3d7e61"
+    ]
+   },
+   {
+    "titulo": "Resgate e reabilitação de galos de rinha",
+    "ids": [
+     "130eeadb4c45"
+    ]
+   },
+   {
+    "titulo": "Divergências em Wall Street sobre juros e inteligência artificial",
+    "ids": [
+     "78d7f7e1ecfd"
+    ]
+   },
+   {
+    "titulo": "Impacto político da derrota eleitoral de Donald Trump",
+    "ids": [
+     "44bb3643acea"
+    ]
+   },
+   {
+    "titulo": "Dicas de liderança e relacionamentos profissionais de CEOs",
+    "ids": [
+     "023111a40a36"
+    ]
+   },
+   {
+    "titulo": "Mudanças no calendário de pagamentos do Bolsa Família",
     "ids": [
      "6bd34aec0869",
      "dad0dfc0b0f0"
     ]
    },
    {
-    "titulo": "Mulher é jogada no corredor do prédio após pedir remédio ao marido #CidadeAlerta #Shorts",
-    "ids": [
-     "c1e79dd9cc79"
-    ]
-   },
-   {
-    "titulo": "Abono salarial: quase 240 mil trabalhadores ainda não sacaram o benefício",
-    "ids": [
-     "77d96eadf5ed"
-    ]
-   },
-   {
-    "titulo": "Polícia descobre dinheiro de Deolane para loja de blindados de esquema de ‘Fuminho’ do PCC",
-    "ids": [
-     "f66b9b1795a4"
-    ]
-   },
-   {
-    "titulo": "Ações caem no Japão e na China com tensões sobre exportação de chips de IA",
-    "ids": [
-     "70db1c9a8701"
-    ]
-   },
-   {
-    "titulo": "Governo brasileiro fecha compra de armas de Israel após Netanyahu deixar o cargo de premiê",
-    "ids": [
-     "7fa4e0c1972c"
-    ]
-   },
-   {
-    "titulo": "Casal de idosos sofre acidente durante compras de Natal e marido morre #CidadeAlerta #Shorts",
-    "ids": [
-     "0bab3bde445a"
-    ]
-   },
-   {
-    "titulo": "Flamengo é o clube mais valioso do Brasil em 2026; veja ranking",
-    "ids": [
-     "761cd898d287"
-    ]
-   },
-   {
-    "titulo": "Ajude a transformar vidas e doe para a ABADS #AbraceaABADS #Shorts",
-    "ids": [
-     "deb14a40342d"
-    ]
-   },
-   {
-    "titulo": "Tempo da semana",
-    "ids": [
-     "cb1fc41ba179"
-    ]
-   },
-   {
-    "titulo": "Futebol e a arte juntaram-se no Estádio da Tapadinha",
-    "ids": [
-     "169ab363cce8"
-    ]
-   },
-   {
-    "titulo": "Mundo Melhor: Menino de 10 anos foi finalmente adotado",
-    "ids": [
-     "341c8c286c32"
-    ]
-   },
-   {
-    "titulo": "CTT ajuda o Pai Natal a responder às cartas",
-    "ids": [
-     "5b4f650896cb"
-    ]
-   },
-   {
-    "titulo": "Grande Reportagem: \"Chapitô, uma casa fora da caixa\"",
-    "ids": [
-     "2b408c62108d"
-    ]
-   },
-   {
-    "titulo": "Viralizou: Luzes de Natal",
-    "ids": [
-     "02f6d0bbda2f"
-    ]
-   },
-   {
-    "titulo": "Assista à íntegra da Edição Digital do JR 24 Horas desta sexta (25)",
-    "ids": [
-     "9c6ebac80b39"
-    ]
-   },
-   {
-    "titulo": "Lula ganhou Alcorão, amostras da Lua, violão do Coldplay e mais de 70 camisas de futebol no 3º mandato",
-    "ids": [
-     "58d99a4ff3ff"
-    ]
-   },
-   {
-    "titulo": "Ibovespa fecha em alta de 0,63%, aos 166.987 pontos, nesta sexta-feira (25/12)",
-    "ids": [
-     "c12f140fbd80"
-    ]
-   },
-   {
-    "titulo": "Será que uma reformulação radical das asas dos aviões poderia reduzir drasticamente o consumo de combustível?",
-    "ids": [
-     "bead68b74b1e"
-    ]
-   },
-   {
-    "titulo": "Bitcoin sobe 0,35% no dia e é negociado a US$ 49.365,47 nesta sexta-feira (25/12)",
-    "ids": [
-     "9274449c0ab8"
-    ]
-   },
-   {
-    "titulo": "Da energia limpa às emissões: 5 boas notícias para o clima em 2026",
-    "ids": [
-     "c2741a7805ba"
-    ]
-   },
-   {
-    "titulo": "Vai viajar neste Natal? Veja como está o trânsito nas principais rodovias de São Paulo",
-    "ids": [
-     "b3c8cdebee16"
-    ]
-   },
-   {
-    "titulo": "Rússia reabre ponte da Crimeia para carros durante trégua de Natal",
-    "ids": [
-     "1ab09196281b"
-    ]
-   },
-   {
-    "titulo": "Desaprovação ao Congresso recua, mas é maior que no fim de 2022, aponta Datafolha",
-    "ids": [
-     "34c21d7c03c9"
-    ]
-   },
-   {
-    "titulo": "Onda de calor: Defesa Civil alerta para janeiro mais quente que a média em SP",
-    "ids": [
-     "f1da6d17d64b"
-    ]
-   },
-   {
-    "titulo": "Mato Grosso do Sul registra inundações em pelo menos 63 de seus 79 municípios",
-    "ids": [
-     "27e59912355a"
-    ]
-   },
-   {
-    "titulo": "Parece decoração de Natal, mas é uma árvore de estrelas registrada pela Nasa no espaço; veja em detalhes",
-    "ids": [
-     "cfd9f6113481"
-    ]
-   },
-   {
-    "titulo": "Recordista sul-africano nos 200m, Clarence Munyai morre aos 28 anos",
-    "ids": [
-     "0095a702733d"
-    ]
-   },
-   {
-    "titulo": "Aos 6 anos, menino vê sua primeira grande árvore de Natal durante trégua na Ucrânia",
-    "ids": [
-     "e9a99f72cea7"
-    ]
-   },
-   {
-    "titulo": "Sobe para 73 número de mortos em deslizamento de terra em Peru",
-    "ids": [
-     "d582c53babd5"
-    ]
-   },
-   {
-    "titulo": "Professora de 66 anos morre após ser arrastada por correnteza durante enxurrada no RS",
-    "ids": [
-     "d664aace23de"
-    ]
-   },
-   {
-    "titulo": "Cargill quer manter interesse de jovens por negócios rurais com programa para formar sucessores",
-    "ids": [
-     "f427d782753f"
-    ]
-   },
-   {
-    "titulo": "\"Ribeirão Preto tá tão quente que dá para passar café na água deixada no Sol\": homem mostra preparo da bebida aquecida pelo calor",
-    "ids": [
-     "5da40f2396ba"
-    ]
-   },
-   {
-    "titulo": "Cerca de 40 mil imóveis seguem sem energia em SP após apagão na véspera de Natal",
-    "ids": [
-     "b5a13f172abe"
-    ]
-   },
-   {
-    "titulo": "China prepara mais estímulos para 2027 em meio a consumo fraco e tensão com os EUA",
-    "ids": [
-     "a5465a3377bb"
-    ]
-   },
-   {
-    "titulo": "Condenada à morte, ex-premiê de Bangladesh planeja voltar ao país na segunda",
-    "ids": [
-     "244ba3a37a48"
-    ]
-   },
-   {
-    "titulo": "Novo tarifaço de Trump mira a cadeia produtiva do aço; entenda a medida",
-    "ids": [
-     "44a4d1c7eacf"
-    ]
-   },
-   {
-    "titulo": "Saiba quais são os esmaltes, o alvejante e o finalizador de cabelo proibidos pela Anvisa",
-    "ids": [
-     "b6413eb42485"
-    ]
-   },
-   {
-    "titulo": "Recessão técnica, estagflação e choques de oferta",
-    "ids": [
-     "f888bcb789d4"
-    ]
-   },
-   {
-    "titulo": "'Dexter: Ressurreição': que horas estreia o 10º episódio e último episódio da 2ª temporada?",
-    "ids": [
-     "375e803ec60e"
-    ]
-   },
-   {
-    "titulo": "De clientes a donos: moradores de vilarejos irlandeses se unem para manter pubs vivos",
-    "ids": [
-     "b2e03b21093b"
-    ]
-   },
-   {
-    "titulo": "Bateria do celular dura pouco? Como saber se está na hora de trocar",
-    "ids": [
-     "576aeb0186b1"
-    ]
-   },
-   {
-    "titulo": "Checklist de fim de ano: o que resolver na carreira antes que 2026 termine",
-    "ids": [
-     "ab06532e5afd"
-    ]
-   },
-   {
-    "titulo": "São Paulo segue com 20 mil imóveis sem energia após chuvas na véspera de Natal",
-    "ids": [
-     "69fedea6f303"
-    ]
-   },
-   {
-    "titulo": "Moraes reduz penas em 336 dos 337 casos analisados sob a Lei da Dosimetria",
-    "ids": [
-     "eb291cf25649"
-    ]
-   },
-   {
-    "titulo": "Maior seletividade de investidor pode deixar real mais dependente da política fiscal, diz banco suíço",
-    "ids": [
-     "aa28ed12206b"
-    ]
-   },
-   {
-    "titulo": "Polícia pede prisão de responsável por obra ao lado de casa que desabou",
-    "ids": [
-     "8d32fa36ae2e"
-    ]
-   },
-   {
-    "titulo": "Bets no Brasil em 9 gráficos: o que os brasileiros pensam sobre a proibição e o impacto das apostas",
-    "ids": [
-     "6f4e0309c1ee"
-    ]
-   },
-   {
-    "titulo": "Só 20% dos brasileiros aprovam atuação do Congresso, aponta Datafolha",
-    "ids": [
-     "20aed2eb9172"
-    ]
-   },
-   {
-    "titulo": "Deslizamento de terra atinge residência e deixa dois feridos na zona norte de São Paulo",
-    "ids": [
-     "4660e25e0dca"
-    ]
-   },
-   {
-    "titulo": "Astrologia e tarô ganham espaço entre executivos do Vale do Silício",
-    "ids": [
-     "cb7faa4e5011"
-    ]
-   },
-   {
-    "titulo": "Litoral de SP tem museu subaquático, banheiros autolimpantes e novas taxas neste verão",
-    "ids": [
-     "6bb7871993b5"
-    ]
-   },
-   {
-    "titulo": "Trump cogita atacar Cuba, mas ilha aposta em ação de guerrilha para resistir a invasão",
-    "ids": [
-     "f13746f4efaf"
-    ]
-   },
-   {
-    "titulo": "'Rauls': série brasileira entra na lista das melhores produções internacionais de 2026 da Variety",
-    "ids": [
-     "e39bd27619bb"
-    ]
-   },
-   {
-    "titulo": "Bilheteria de Hollywood ultrapassa US$ 10 bilhões pela primeira vez desde 2019",
-    "ids": [
-     "f55b531f344a"
-    ]
-   },
-   {
-    "titulo": "Robô humanoide doméstico de US$ 50 mil da Amazon é desajeitado, mas carismático",
-    "ids": [
-     "b641ea7b8add"
-    ]
-   },
-   {
-    "titulo": "O paradoxo do Ozempic: buffets de comida à vontade ganham espaço na era das ‘canetinhas’",
-    "ids": [
-     "c0cec367d680"
-    ]
-   },
-   {
-    "titulo": "Avanço da mpox no Brasil aumenta a pressão por vacinas às vésperas do Carnaval",
-    "ids": [
-     "5bdb1c3d7e61"
-    ]
-   },
-   {
-    "titulo": "Mutilados, dopados e vendidos por até R$ 50 mil: o que acontece com os galos de rinha depois do resgate",
-    "ids": [
-     "130eeadb4c45"
-    ]
-   },
-   {
-    "titulo": "Juros e aposta em IA ampliam divergências em Wall St sobre 2027 após ano turbulento",
-    "ids": [
-     "78d7f7e1ecfd"
-    ]
-   },
-   {
-    "titulo": "Presidente enfraquecido: derrota eleitoral de Trump muda equilíbrio de poder nos EUA",
-    "ids": [
-     "44bb3643acea"
-    ]
-   },
-   {
-    "titulo": "O segredo dos CEOs: 7 executivos dão dicas de como criar boas relações que abrem portas no trabalho",
-    "ids": [
-     "023111a40a36"
-    ]
-   },
-   {
-    "titulo": "Entre a mina e o ímã: País cria política para o setor, mas decisões estratégicas já estão em curso",
+    "titulo": "Políticas e estratégias para o setor de mineração e ímãs",
     "ids": [
      "499d2ecac083"
     ]
    },
    {
-    "titulo": "‘Gracias’, Brasil: Viva a amizade entre os povos",
+    "titulo": "Relações diplomáticas e amizade entre Brasil e outros países",
     "ids": [
      "ae42bd77fd8c"
     ]
    },
    {
-    "titulo": "Captações externas devem somar até US$ 30 bi em 2027 e Panda Bond pode atrair empresas",
+    "titulo": "Projeções de captações externas e Panda Bonds para empresas",
     "ids": [
      "cdd807a302a8"
     ]
    },
    {
-    "titulo": "Bradesco testa tecnologia para integrar informações de contas a assistentes de IA",
+    "titulo": "Testes de integração de contas bancárias com assistentes de IA",
     "ids": [
      "f4b2e2d719b4"
     ]
    },
    {
-    "titulo": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões",
+    "titulo": "Acordo milionário de divórcio na Coreia do Sul",
     "ids": [
      "bc3542ee907b"
     ]
    },
    {
-    "titulo": "Brasil registra primeiro herbicida biológico para combater plantas daninhas",
+    "titulo": "Registro do primeiro herbicida biológico no Brasil",
     "ids": [
      "3c1ba77bb8ed"
     ]
    },
    {
-    "titulo": "Itaú deixa IPO da Avenue de lado e planeja assumir 100% da empresa em 5 anos, diz CEO da Avenue",
+    "titulo": "Planos de aquisição integral da Avenue pelo Itaú",
     "ids": [
      "adf45fb28048"
     ]
    },
    {
-    "titulo": "Pacientes com câncer contestam acordo bilionário da Bayer para encerrar processos contra agrotóxico glifosato",
+    "titulo": "Contestação judicial de pacientes com câncer contra acordo da Bayer",
     "ids": [
      "21cd4833108c"
     ]
    },
    {
-    "titulo": "Nos 12 piores meses da Bolsa desde 2000, dólar subiu em todos; veja os efeitos na sua carteira",
+    "titulo": "Comportamento do dólar em anos de baixa na Bolsa",
     "ids": [
      "71e1796f0d89"
     ]
    },
    {
-    "titulo": "Milei admite queda do PIB, mas descarta recessão da Argentina",
-    "ids": [
-     "341a0292dcaa"
-    ]
-   },
-   {
-    "titulo": "Perfis falsos, Telegram e apps suspeitos: como bets ilegais driblam bloqueios e atraem brasileiros",
-    "ids": [
-     "75c75e706688"
-    ]
-   },
-   {
-    "titulo": "BRB: balanço pendente deve ser publicado em janeiro, diz presidente do banco",
+    "titulo": "Publicação de balanço financeiro do Banco de Brasília (BRB)",
     "ids": [
      "a4adbeef6211"
     ]
    },
    {
-    "titulo": "Chester, o superfrango de origem misteriosa que conquistou o Natal no Brasil",
+    "titulo": "Origem e popularidade do Chester nas festas de Natal",
     "ids": [
      "d814b13104de"
     ]
    },
    {
-    "titulo": "Como plantar cenoura? Cartilha gratuita ensina do preparo do solo à colheita",
+    "titulo": "Cartilha gratuita orienta o cultivo e plantio de cenouras",
     "ids": [
      "0009f496b734"
     ]
    },
    {
-    "titulo": "IA está tirando empregos dos jovens? Estudos reforçam preocupação",
+    "titulo": "Estudos sobre o impacto da inteligência artificial no emprego dos jovens",
     "ids": [
      "bbbfae4a5b06"
     ]
    },
    {
-    "titulo": "As empresas chinesas que estão contratando jovens africanos para jogar videogames",
+    "titulo": "Aos 52 anos, atriz Hilary Swank anuncia nascimento do terceiro filho em pleno Natal",
     "ids": [
-     "60a684129dec"
-    ]
-   },
-   {
-    "titulo": "Com campo pressionado pela guerra no Irã e por disputa com a China, Trump sanciona pacote de US$ 1,4 trilhão",
-    "ids": [
-     "f4a7d36cfe04"
+     "dd22cae87303"
     ]
    }
   ],
   "resumos": {
-   "4e71a6d2d563c780": {
-    "resumo": "O setor de energia solar no Brasil atingiu a marca histórica de 80 GW de potência instalada em 2025, mas projeta uma retração nos novos projetos pela terceira vez consecutiva em 2027, segundo a Absolar. Em contrapartida, o mercado de armazenamento de energia em baterias deve apresentar forte crescimento no mesmo período.",
-    "pontos": [
-     "Geração solar atinge marca de 80 GW de potência no Brasil.",
-     "Associação projeta queda de novos projetos solares em 2027.",
-     "Mercado de armazenamento de energia em baterias deve crescer expressivamente."
-    ],
-    "enquadramentos": {},
-    "usado_em": 1797991282.7646155
-   },
-   "aa5c389589a9cb64": {
-    "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, viaja para Brasília nesta quarta-feira (23) para definir e anunciar os principais nomes de sua equipe econômica a partir de 2027. Entre os cotados estão George Santoro para a secretaria-executiva, Samuel Pessôa para a Secretaria de Política Econômica, Laura Carvalho para a SRE e Felipe Salto no Tesouro Nacional. A montagem da equipe gerou críticas de economistas ligados à esquerda, que apontam indícios de um forte ajuste fiscal.",
-    "pontos": [
-     "Trabuco viaja a Brasília para anunciar equipe econômica até a próxima segunda-feira.",
-     "George Santoro é cotado para a secretaria-executiva e Samuel Pessôa para a SPE.",
-     "Escolhas geraram críticas de economistas de esquerda preocupados com ajuste fiscal."
-    ],
-    "enquadramentos": {},
-    "usado_em": 1797991282.7646053
-   },
-   "c2fdd93608d2be49": {
-    "resumo": "O Brasil e os Estados Unidos resolveram um impasse diplomático após conversa entre o chanceler Mauro Vieira e o secretário de Estado americano, Marco Rubio. O governo brasileiro concedeu o agrément ao embaixador americano Daniel Perez, enquanto Washington concordou em restaurar o visto diplomático da embaixadora brasileira Maria Luiza Viotti. A medida visa normalizar as relações bilaterais e retomar negociações sobre comércio e combate ao crime organizado.",
-    "pontos": [
-     "Itamaraty concede agrément ao novo embaixador dos EUA, Daniel Perez.",
-     "EUA restabelecem o visto diplomático da embaixadora do Brasil em Washington, Maria Luiza Viotti.",
-     "Acordo encerra disputa iniciada após recusa de vistos e retoma diálogo bilateral."
-    ],
-    "enquadramentos": {},
-    "usado_em": 1797991282.7646081
-   },
-   "12c219469fbe971d": {
-    "resumo": "A Polícia Federal realizou mandados de busca e apreensão contra o senador Flávio Bolsonaro (PL-RJ) no âmbito de uma investigação sobre lavagem de dinheiro e evasão de divisas ligada ao mercado de apostas esportivas. Flávio classificou a operação como perseguição política e acusou o ministro Alexandre de Moraes de tentar intimidar a oposição ao presidente do Senado, Davi Alcolumbre. Aliados e familiares também criticaram a medida e questionaram a atuação do STF.",
-    "pontos": [
-     "PF cumpre mandados contra Flávio Bolsonaro em investigação de lavagem de dinheiro.",
-     "Senador e aliados classificam operação como perseguição e manobra política de Moraes.",
-     "Investigação surgiu de apuração sobre o mercado de apostas esportivas."
-    ],
-    "enquadramentos": {},
-    "usado_em": 1797991282.7646096
-   },
-   "6b214c66203b6e8c": {
-    "resumo": "O corregedor-geral da Justiça Eleitoral, ministro Ricardo Villas Bôas Cueva, aceitou o prosseguimento de uma ação apresentada por Flávio Bolsonaro contra a chapa de Lula e Geraldo Alckmin. A ação acusa o governo de abuso de poder político e econômico pela concessão de benefícios sociais e medidas populares durante o calendário eleitoral. Lula e Alckmin terão cinco dias para apresentar defesa, e o processo foi reunido a outra ação protocolada pelo partido Novo.",
-    "pontos": [
-     "TSE aceita ação de Flávio Bolsonaro que pede a cassação da chapa Lula-Alckmin.",
-     "Investigação apura suposto uso eleitoral de benefícios sociais e econômicos em 2026.",
-     "Lula e Alckmin têm prazo de cinco dias para apresentar defesa."
-    ],
-    "enquadramentos": {},
-    "usado_em": 1797991282.7646103
-   },
-   "d116139f298ca659": {
-    "resumo": "O presidente dos Estados Unidos, Donald Trump, reuniu-se com o novo primeiro-ministro de Israel, Gadi Eisenkot, na propriedade de Mar-a-Lago, na Flórida. Durante o encontro, Trump acusou o ex-premiê Benjamin Netanyahu de tentar sabotar o novo governo israelense. Os líderes discutiram prioridades diplomáticas regionais e a postura cautelosa em relação a uma possível ação militar contra o Irã.",
-    "pontos": [
-     "Trump recebe o novo premiê israelense Gadi Eisenkot na Flórida.",
-     "Presidente americano acusa Netanyahu de tentar sabotar a nova administração de Israel.",
-     "Encontro aborda relações bilaterais, paz na região e postura frente ao Irã."
-    ],
-    "enquadramentos": {},
-    "usado_em": 1797991282.7646112
-   },
-   "e2e090b805b82975": {
-    "resumo": "A diretoria executiva da Petrobras aprovou em caráter excepcional a extensão do período de apuração de sua estratégia comercial para diesel e gasolina, que poderá ir até 30 de junho de 2027. A estatal justificou a medida devido à forte volatilidade e aos choques extraordinários nos preços internacionais do petróleo em 2026, além dos riscos geopolíticos. A empresa reforçou que os fundamentos da política de preços adotada em maio de 2023 permanecem inalterados.",
-    "pontos": [
-     "Petrobras estende apuração da estratégia de preços de diesel e gasolina até junho de 2027.",
-     "Decisão responde à volatilidade internacional e a riscos geopolíticos em 2026.",
-     "Fundamentos da política comercial da empresa continuam inalterados."
-    ],
-    "enquadramentos": {},
-    "usado_em": 1797991282.7646122
-   },
-   "cc37c0084e5971dd": {
-    "resumo": "O Grupo Casas Bahia intensificará negociações com credores em janeiro para estruturar um plano definitivo de recuperação judicial, após protocolar o pedido inicial na Justiça com R$ 17,3 bilhões em dívidas. A varejista busca captar recursos na modalidade DIP de até R$ 1 bilhão e avalia alternativas para mitigar a necessidade de R$ 2 bilhões em novos aportes em 2027. A empresa apresentou prejuízo multibilionário no terceiro trimestre e fechou centenas de lojas.",
-    "pontos": [
-     "Casas Bahia busca empréstimo DIP de até R$ 1 bilhão para viabilizar recuperação judicial.",
-     "Empresa tenta renegociar R$ 17,3 bilhões em dívidas submetidas ao processo.",
-     "Plano inicial prevê necessidade de captação de R$ 2 bilhões em 2027."
-    ],
-    "enquadramentos": {},
-    "usado_em": 1797991282.7646127
-   },
-   "796bd5741970cb26": {
-    "resumo": "O Banco Central comunicou a ocorrência de um incidente de segurança envolvendo dados cadastrais de mais de 471 mil chaves Pix sob a responsabilidade da Neon Pagamentos. Segundo o órgão, o vazamento ocorreu devido a falhas pontuais nos sistemas da instituição e expôs dados cadastrais, sem comprometer senhas, saldos ou informações financeiras. O BC informou que os clientes afetados serão notificados exclusivamente pelos canais oficiais de atendimento dos bancos.",
-    "pontos": [
-     "Banco Central relata vazamento de dados de mais de 471 mil chaves Pix na Neon Pagamentos.",
-     "Incidente expôs apenas informações cadastrais, sem risco para senhas ou saldos.",
-     "Clientes afetados serão avisados unicamente pelo aplicativo ou internet banking."
-    ],
-    "enquadramentos": {},
-    "usado_em": 1797991282.7646134
-   },
-   "e051bcdd42e0e263": {
-    "resumo": "Especialistas apontam que a inteligência artificial deve superar a política como principal tema de debate nas reuniões de fim de ano e ceias de Natal. A tecnologia, presente em celulares e escritórios, gera discussões intergeracionais sobre impactos no mercado de trabalho, custos ambientais e avanços dos algoritmos. O avanço de ferramentas agênticas mitiga antigas críticas sobre erros e limitações dos sistemas generativos.",
-    "pontos": [
-     "Inteligência artificial surge como principal pauta de conversas familiares e corporativas.",
-     "Debates envolvem impacto em empregos, consumo de energia e evolução técnica.",
-     "Capacidades agênticas recentes reduzem críticas sobre limitações passadas das IAs."
-    ],
-    "enquadramentos": {},
-    "usado_em": 1797991282.764614
-   },
-   "c49fdf2f505dd0ae": {
-    "resumo": "A Caixa Econômica Federal realizou novos sorteios de loterias na terça-feira (22). O concurso 7193 da Quina sorteou as dezenas 21-55-57-78-79, enquanto a Lotofácil 3861 acumulou e teve seu prêmio estimado em R$ 5 milhões após nenhum apostador acertar as dezenas principais.",
-    "pontos": [
-     "Quina divulga dezenas do concurso 7193 realizado na terça-feira.",
-     "Lotofácil não registra acertadores e prêmio principal vai a R$ 5 milhões."
-    ],
-    "enquadramentos": {},
-    "usado_em": 1797991282.7646174
-   },
-   "6b9e1501c8838a9e": {
-    "resumo": "A cidade de São Paulo registrou recorde de calor para o ano nesta terça-feira (22), com os termômetros alcançando 35,5ºC na estação de Interlagos e 34,9ºC no Mirante de Santana. A Defesa Civil alertou que novas marcas elevadas podem ocorrer nos próximos dias, impulsionadas pelos efeitos do El Niño. O forte calor também provocou temporais isolados e colocou a capital em estado de atenção para alagamentos.",
-    "pontos": [
-     "São Paulo bate recorde de calor do ano com máxima de 35,5ºC em Interlagos.",
-     "Altas temperaturas combinadas com umidade geram temporais e alagamentos na capital.",
-     "Defesa Civil prevê continuidade do calor extremo nos próximos dias."
-    ],
-    "enquadramentos": {},
-    "usado_em": 1797991282.7646182
-   },
    "9b3180533482d482": {
     "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, avançou na escolha dos nomes para compor sua equipe econômica e pode anunciar os principais integrantes nesta quarta-feira. George Santoro deverá assumir a secretaria-executiva, Samuel Pessôa comandará a Secretaria de Política Econômica, e Felipe Salto será o Secretário do Tesouro. Os veículos divergem sobre o valor total das dívidas no caso da Casas Bahia, mas neste fato os nomes geraram críticas de economistas ligados à esquerda por apontarem para um ajuste fiscal.",
     "pontos": [
@@ -1447,7 +1223,7 @@
      "Discurso reforça campanhas anteriores do rei por um desenvolvimento responsável da IA."
     ],
     "enquadramentos": {},
-    "usado_em": 1798242473.0366974
+    "usado_em": 1798262000.5831141
    },
    "806c59d51f29446e": {
     "resumo": "A nova variante PJ.2.1 do coronavírus foi identificada em 17 estados e está presente em todas as regiões do Brasil, segundo levantamento da Fiocruz. A linhagem, detectada pela primeira vez no Canadá em maio de 2026, tornou-se predominante nas amostras analisadas. O avanço coincide com o aumento de casos de Síndrome Respiratória Aguda Grave, embora ainda não haja evidências de que cause formas mais graves da doença.",
@@ -1468,14 +1244,149 @@
     ],
     "enquadramentos": {},
     "usado_em": 1798242473.0366988
+   },
+   "5e30215176ca0380": {
+    "resumo": "Veículos de imprensa destacam tensões geopolíticas e movimentações militares entre os Estados Unidos e Cuba. Foram reportados avistamentos de navios de guerra americanos próximos à costa cubana em meio a temores de possível ação militar. Enquanto isso, há especulações de que o presidente norte-americano Trump cogitaria atacar a ilha, e a defesa cubana aposta em táticas de guerrilha para resistir a uma eventual invasão.",
+    "pontos": [
+     "Navios de guerra dos EUA foram avistados perto da costa de Cuba.",
+     "Veículos relatam temores de possível ação militar norte-americana.",
+     "Cuba aposta em ações de guerrilha para resistir a uma invasão."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798262000.583108
+   },
+   "17630c85b08dc817": {
+    "resumo": "Análises econômicas e políticas apontam os desafios que o Brasil enfrentará em 2027, incluindo a dependência do real em relação à política fiscal e o endividamento público. Especialistas destacam que a revolução da inteligência artificial exige um consumo massivo e crescente de energia, tornando todas as fontes energéticas fundamentais para garantir o abastecimento do país. O governo também se prepara para apresentar um novo pacote fiscal no início do próximo ano.",
+    "pontos": [
+     "O desempenho do real em 2027 dependerá da política fiscal e do endividamento público.",
+     "A expansão da inteligência artificial gera uma demanda massiva por energia.",
+     "O governo deve apresentar um novo pacote fiscal no início do próximo ano."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798262000.5831118
+   },
+   "15a0ec6b7c3ada89": {
+    "resumo": "A cidade de São Paulo registrou nesta sexta-feira (25) a maior temperatura para um dia de Natal em 83 anos de medições da estação Mirante de Santana, atingindo 36,6ºC e superando a marca de 2025. A onda de calor, associada a fenômenos como bloqueio atmosférico e El Niño, atinge a capital e outros estados, motivando alertas vermelhos do Inmet. Há previsão de continuidade do calor intenso, mas também de pancadas de chuva e tempestades durante o fim de semana.",
+    "pontos": [
+     "São Paulo registrou 36,6ºC, batendo o recorde de calor para o Natal em 83 anos.",
+     "A onda de calor é associada a bloqueio atmosférico e ao fenômeno El Niño.",
+     "O Inmet emitiu alerta vermelho para temperaturas elevadas e previsão de chuvas."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798262000.5831125
+   },
+   "318a5d224b126d73": {
+    "resumo": "O Ministério da Fazenda anunciou a jornalista Helena Chagas como a nova chefe da assessoria especial de comunicação social da pasta sob a gestão de Luiz Carlos Trabuco. Chagas, que foi ministra-chefe da Secretaria de Comunicação Social entre 2011 e 2014, sucederá Bruna Serra. O anúncio ocorre em meio à divulgação de outros nomes que comporão a equipe econômica do novo governo a partir de janeiro.",
+    "pontos": [
+     "Helena Chagas foi escolhida para chefiar a comunicação do Ministério da Fazenda.",
+     "Ela atuou como ministra da Secom no primeiro governo Dilma Rousseff.",
+     "O futuro ministro Luiz Carlos Trabuco também anunciou outros nomes para sua equipe econômica."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798262000.5831163
+   },
+   "fe80aa5dab5f266f": {
+    "resumo": "Um incêndio em uma casa de repouso deixou 13 mortos no município de Porto Belo, em Santa Catarina. Devido à tragédia, o estado vai decretar luto oficial em homenagem às vítimas.",
+    "pontos": [
+     "Incêndio em casa de repouso resultou em 13 mortes em Porto Belo (SC).",
+     "O governo de Santa Catarina decretará luto oficial pelas vítimas."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798262000.583117
+   },
+   "974187a7d982cb50": {
+    "resumo": "A nova variante do coronavírus PJ.2.1, identificada inicialmente no Canadá em 2026, já foi detectada em 17 estados e está presente em todas as regiões do Brasil, segundo levantamento da Fiocruz. A linhagem tornou-se a mais encontrada nas amostras analisadas e coincide com o aumento de casos de Síndrome Respiratória Aguda Grave (SRAG) no país. Até o momento, não há evidências de que a variante provoque formas mais graves da doença.",
+    "pontos": [
+     "A variante PJ.2.1 do coronavírus foi detectada em todas as regiões do Brasil.",
+     "O avanço da linhagem coincide com o aumento de casos de SRAG em diversos estados.",
+     "Não há evidências de que a nova variante cause formas mais graves da doença."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798262000.5831175
+   },
+   "9df2573ab2fb7b46": {
+    "resumo": "O governo brasileiro decidiu enviar ajuda humanitária especializada para auxiliar o Paraguai em resposta às graves inundações que atingem o país vizinho.",
+    "pontos": [
+     "O Brasil enviará ajuda humanitária ao Paraguai.",
+     "A ação ocorre como resposta às enchentes que afetam o território paraguaio."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798262000.583118
+   },
+   "df06d6709f540022": {
+    "resumo": "A China anunciou que prepara uma política fiscal mais expansionista e o aumento dos gastos públicos para 2027 a fim de estimular o consumo e a economia doméstica. A medida ocorre em meio a tensões comerciais e tecnológicas com os Estados Unidos, após o presidente Donald Trump declarar apoio a restrições mais rígidas à exportação de chips avançados de inteligência artificial, o que gerou ameaças de retaliação por parte de Pequim.",
+    "pontos": [
+     "O Ministério das Finanças da China anunciou planos de ampliar gastos públicos em 2027.",
+     "A medida busca enfrentar o consumo fraco e a desaceleração econômica.",
+     "O anúncio coincide com novas tensões e ameaças de retaliação devido a restrições dos EUA a chips de IA."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798262000.5831184
+   },
+   "7c643baefaae3474": {
+    "resumo": "A Rússia retomou os ataques com mísseis contra a Ucrânia horas após o encerramento de uma trégua de Natal. Paralelamente, o governo russo restabeleceu o tráfego rodoviário de veículos de passeio na ponte da Crimeia por meio de uma solução provisória, utilizando uma das vias férteis após danos causados por ataques ucranianos anteriores.",
+    "pontos": [
+     "A Rússia retomou ataques com mísseis contra a Ucrânia após o fim da trégua de Natal.",
+     "O tráfego rodoviário de carros foi parcialmente reaberto na ponte da Crimeia.",
+     "O transporte ferroviário na ponte segue limitado devido a danos anteriores."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798262000.583119
+   },
+   "5200c7bcabab9b72": {
+    "resumo": "Pesquisa Datafolha divulgada em dezembro mostra que a avaliação negativa do Congresso Nacional recuou de 37% para 32% desde setembro, período marcado pela aprovação de medidas como a redução da jornada de trabalho. A avaliação ótima e boa oscilou para 20%, enquanto a regular ficou em 43%. Apesar da melhora recente, a legislatura atual encerra com índices piores do que os registrados no fim de 2022.",
+    "pontos": [
+     "A desaprovação ao Congresso recuou para 32%, segundo pesquisa Datafolha.",
+     "A avaliação positiva oscilou para 20% no fim do mandato dos parlamentares.",
+     "A imagem atual do Legislativo é mais desgastada do que a registrada no fim de 2022."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798262000.5831192
+   },
+   "2d6cdf5e58d7007a": {
+    "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, declarou que o pedido da Procuradoria-Geral da República (PGR) para afastar o ministro André Mendonça da relatoria do caso Master será analisado com rigor jurídico. A PGR argumentou que a permanência de Mendonça pode gerar futuras nulidades processuais, solicitando que a presidência da Corte reassuma a condução das investigações.",
+    "pontos": [
+     "Edson Fachin afirmou que avaliará o pedido da PGR para afastar Mendonça da relatoria do caso Master.",
+     "A PGR alega risco de futuras nulidades processuais com a condução atual.",
+     "O pedido é inédito e foca na preservação da higidez das investigações."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798262000.5831196
    }
   }
  },
  "ciencia": {
-  "chave": "09808d224b525711",
+  "chave": "6f00b3a8947fac88",
   "grupos": [
    {
-    "titulo": "Oculos inteligentes da Meta e proibicao nos Paises Baixos",
+    "titulo": "Incêndio em casa de repouso em Santa Catarina",
+    "ids": [
+     "ddd2791f6caa",
+     "7d3922795ffb",
+     "a5d0657b7cb6",
+     "b6cbb6623599",
+     "ad8d0c239c8c"
+    ]
+   },
+   {
+    "titulo": "Aumento de casos de Covid-19 no Brasil",
+    "ids": [
+     "d2f0886657a3",
+     "df22437b9ad2",
+     "731ee181856a"
+    ]
+   },
+   {
+    "titulo": "Restrições dos EUA à exportação de chips de IA para a China",
+    "ids": [
+     "34f0591695fd",
+     "42bf83e9c869",
+     "e03f1e44cbb3",
+     "1667c43c1e3a"
+    ]
+   },
+   {
+    "titulo": "Proibição de vendas de óculos inteligentes da Meta nos Países Baixos",
     "ids": [
      "10490e2a3ebd",
      "a28ef35f8b39",
@@ -1484,375 +1395,338 @@
     ]
    },
    {
-    "titulo": "Aumento de casos graves de Covid-19 e nova variante no Brasil",
-    "ids": [
-     "d2f0886657a3",
-     "731ee181856a"
-    ]
-   },
-   {
-    "titulo": "Tensoes economicas e restricoes de exportacao de chips de IA entre EUA e China",
-    "ids": [
-     "70db1c9a8701",
-     "42bf83e9c869",
-     "e03f1e44cbb3",
-     "1667c43c1e3a"
-    ]
-   },
-   {
-    "titulo": "Crise financeira e pressao sobre a Volkswagen e montadoras",
-    "ids": [
-     "adfaf0753be3",
-     "24bf34fe365c"
-    ]
-   },
-   {
-    "titulo": "Onda de calor e recordes de temperatura no Natal em Sao Paulo",
-    "ids": [
-     "ad4eeee4b71a",
-     "8181c2ad16b1",
-     "f1da6d17d64b",
-     "081c0a01e689"
-    ]
-   },
-   {
-    "titulo": "Mensagens de Natal do Rei Charles III e do Papa Leao XIV sobre os riscos da inteligencia artificial",
+    "titulo": "Alerta do Rei Charles III sobre os riscos da inteligência artificial",
     "ids": [
      "1fd6b61f2cea",
-     "d103d31fcf68",
-     "de67cea308bf"
+     "d103d31fcf68"
     ]
    },
    {
-    "titulo": "Ataque cibernetico expoe dados na Coreia do Sul",
+    "titulo": "Ataque cibernético a dados de viajantes na Coreia do Sul",
     "ids": [
      "b1e52ccfa7be",
      "aa61ad8c8927"
     ]
    },
    {
-    "titulo": "Investigacao sobre dados gerados aleatoriamente em estudos cientificos",
+    "titulo": "Estudo sobre dados gerados aleatoriamente em pesquisas científicas",
     "ids": [
      "566e810fddca",
      "c24083719180"
     ]
    },
    {
-    "titulo": "Oracle depende da OpenAI para recuperar bilhões investidos em IA",
+    "titulo": "Investigação de mortes na fronteira dos EUA",
+    "ids": [
+     "c400439ee7c4",
+     "394918179be1"
+    ]
+   },
+   {
+    "titulo": "A2e3a963b44b",
+    "ids": [
+     "a2e3a963b44b"
+    ]
+   },
+   {
+    "titulo": "Dd22cae87303",
+    "ids": [
+     "dd22cae87303"
+    ]
+   },
+   {
+    "titulo": "6fb293d11516",
+    "ids": [
+     "6fb293d11516"
+    ]
+   },
+   {
+    "titulo": "Ecff3ffb90a0",
     "ids": [
      "ecff3ffb90a0"
     ]
    },
    {
-    "titulo": "Será que uma reformulação radical das asas dos aviões poderia reduzir drasticamente o consumo de combustível?",
-    "ids": [
-     "bead68b74b1e"
-    ]
-   },
-   {
-    "titulo": "Robôs de IA sobrecarregam sites e dificultam acesso a acervos",
+    "titulo": "8472a06543cd",
     "ids": [
      "8472a06543cd"
     ]
    },
    {
-    "titulo": "Notícias Ao Vivo do Brasil e do Mundo",
+    "titulo": "8181c2ad16b1",
     "ids": [
-     "18b554e8cea9"
+     "8181c2ad16b1"
     ]
    },
    {
-    "titulo": "X libera artigos longos para contas gratuitas e faz atualizações no app para iOS",
+    "titulo": "6727094cf757",
     "ids": [
      "6727094cf757"
     ]
    },
    {
-    "titulo": "Parece decoração de Natal, mas é uma árvore de estrelas registrada pela Nasa no espaço; veja em detalhes",
+    "titulo": "Volkswagen e crise na indústria automotiva",
     "ids": [
-     "cfd9f6113481"
+     "24bf34fe365c"
     ]
    },
    {
-    "titulo": "Recordista sul-africano nos 200m, Clarence Munyai morre aos 28 anos",
-    "ids": [
-     "0095a702733d"
-    ]
-   },
-   {
-    "titulo": "Ex-ministra de Dilma vai chefiar comunicação da Fazenda na gestão Trabuco",
-    "ids": [
-     "df0bd9a05595"
-    ]
-   },
-   {
-    "titulo": "Pedido da PGR para Fachin reassumir relatoria do caso Master surpreende ala do STF",
-    "ids": [
-     "49b088e85cce"
-    ]
-   },
-   {
-    "titulo": "Professora de 66 anos morre após ser arrastada por correnteza durante enxurrada no RS",
-    "ids": [
-     "d664aace23de"
-    ]
-   },
-   {
-    "titulo": "O que mais gostamos de assistir em 2026",
+    "titulo": "11a04c8a859f",
     "ids": [
      "11a04c8a859f"
     ]
    },
    {
-    "titulo": "Como a tecnologia ajuda a identificar sinais de surtos de doenças no Brasil",
+    "titulo": "382a2d448af1",
     "ids": [
      "382a2d448af1"
     ]
    },
    {
-    "titulo": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+    "titulo": "Eed303663640",
     "ids": [
      "eed303663640"
     ]
    },
    {
-    "titulo": "IA é o “Ozempic” dos videogames, diz criador de Gears of War",
+    "titulo": "098c43336e2f",
     "ids": [
      "098c43336e2f"
     ]
    },
    {
-    "titulo": "Jensen Huang and the dark side of the founder myth",
+    "titulo": "Mensagem de Natal do Papa Leão XIV sobre os riscos da IA",
+    "ids": [
+     "de67cea308bf"
+    ]
+   },
+   {
+    "titulo": "C1091c55604d",
     "ids": [
      "c1091c55604d"
     ]
    },
    {
-    "titulo": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+    "titulo": "F0b9365ea687",
     "ids": [
      "f0b9365ea687"
     ]
    },
    {
-    "titulo": "Tiny trackers are unlocking the lives of insects",
+    "titulo": "2c42585982cc",
     "ids": [
      "2c42585982cc"
     ]
    },
    {
-    "titulo": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+    "titulo": "7ddd194c3039",
     "ids": [
      "7ddd194c3039"
     ]
    },
    {
-    "titulo": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "titulo": "dd87d41dc2fa",
     "ids": [
      "dd87d41dc2fa"
     ]
    },
    {
-    "titulo": "Ar-condicionado Midea de 9.000 BTUs entra em oferta para o verão",
+    "titulo": "Ar-condicionado com inteligência artificial",
     "ids": [
-     "b91d5b33f4ac"
+     "b91d5b33f4ac",
+     "a00923b6b446"
     ]
    },
    {
-    "titulo": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+    "titulo": "b543c165d022",
     "ids": [
      "b543c165d022"
     ]
    },
    {
-    "titulo": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+    "titulo": "f278851f40e0",
     "ids": [
      "f278851f40e0"
     ]
    },
    {
-    "titulo": "Ar-condicionado com IA já é mais buscado que modelo com Alexa",
-    "ids": [
-     "a00923b6b446"
-    ]
-   },
-   {
-    "titulo": "Para gamers: Acer Nitro V15 com GPU dedicada cai de preço na Amazon",
+    "titulo": "394091eea65f",
     "ids": [
      "394091eea65f"
     ]
    },
    {
-    "titulo": "Melhor monitor 240 Hz: 10 opções para seu setup em 2027",
+    "titulo": "79f8f862e645",
     "ids": [
      "79f8f862e645"
     ]
    },
    {
-    "titulo": "WhatsApp começa a adotar criptografia pós-quântica",
+    "titulo": "70e2fb5496da",
     "ids": [
      "70e2fb5496da"
     ]
    },
    {
-    "titulo": "Aproveite: Galaxy Watch Ultra 2 pela metade do preço em até 10x sem juros",
+    "titulo": "ba17f4f11353",
     "ids": [
      "ba17f4f11353"
     ]
    },
    {
-    "titulo": "Monitor para designer: 10 modelos para edição gráfica em 2027",
+    "titulo": "313a65c04983",
     "ids": [
      "313a65c04983"
     ]
    },
    {
-    "titulo": "Melhor monitor AOC em 2027: 10 opções para comprar",
+    "titulo": "d9daa923d374",
     "ids": [
      "d9daa923d374"
     ]
    },
    {
-    "titulo": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "titulo": "ef080b5efb91",
     "ids": [
      "ef080b5efb91"
     ]
    },
    {
-    "titulo": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+    "titulo": "141812b25c43",
     "ids": [
      "141812b25c43"
     ]
    },
    {
-    "titulo": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+    "titulo": "cb7abed354f4",
     "ids": [
      "cb7abed354f4"
     ]
    },
    {
-    "titulo": "Samsung Galaxy Buds Core já eram baratos, mas estão ainda mais com cupom",
+    "titulo": "739af9ca7e95",
     "ids": [
      "739af9ca7e95"
     ]
    },
    {
-    "titulo": "We made some big predictions for 2026 in spaceflight. How did we do?",
+    "titulo": "8d51db9254f9",
     "ids": [
      "8d51db9254f9"
     ]
    },
    {
-    "titulo": "The night sky is not your server farm",
+    "titulo": "ec3aab4dd015",
     "ids": [
      "ec3aab4dd015"
     ]
    },
    {
-    "titulo": "The FCC is retroactively banning ‘DJI white-label’ products",
+    "titulo": "cf46db0ee3d6",
     "ids": [
      "cf46db0ee3d6"
     ]
    },
    {
-    "titulo": "AI is giving people an extreme case of future shock",
+    "titulo": "28332c26199e",
     "ids": [
      "28332c26199e"
     ]
    },
    {
-    "titulo": "IA está tirando empregos dos jovens? Estudos reforçam preocupação",
+    "titulo": "Impacto da IA no mercado de trabalho e jovens",
     "ids": [
      "bbbfae4a5b06"
     ]
    },
    {
-    "titulo": "In Memoriam: Our top 12 Clint Eastwood films",
+    "titulo": "639b48943174",
     "ids": [
      "639b48943174"
     ]
    },
    {
-    "titulo": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+    "titulo": "70d1a57d32e9",
     "ids": [
      "70d1a57d32e9"
     ]
    },
    {
-    "titulo": "One of the most intricate planetary missions ever stung by its own complexity",
+    "titulo": "c1acc2c1cde9",
     "ids": [
      "c1acc2c1cde9"
     ]
    },
    {
-    "titulo": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+    "titulo": "a22e85875d45",
     "ids": [
      "a22e85875d45"
     ]
    },
    {
-    "titulo": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+    "titulo": "1ba380494426",
     "ids": [
      "1ba380494426"
     ]
    },
    {
-    "titulo": "Roku's home screen is recommending Fox apps following acquisition",
+    "titulo": "39c8366d1e51",
     "ids": [
      "39c8366d1e51"
     ]
    },
    {
-    "titulo": "The problem with crop-based jet fuel",
+    "titulo": "77f2236660bf",
     "ids": [
      "77f2236660bf"
     ]
    },
    {
-    "titulo": "See the data behind our investigation of deaths at the border",
-    "ids": [
-     "c400439ee7c4"
-    ]
-   },
-   {
-    "titulo": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-    "ids": [
-     "394918179be1"
-    ]
-   },
-   {
-    "titulo": "The Download: Science’s existential AI crisis and the right to know",
+    "titulo": "04267a1b341b",
     "ids": [
      "04267a1b341b"
     ]
    },
    {
-    "titulo": "Tesla é processada após morte de médico em acidente com piloto automático",
+    "titulo": "37f0b1946f53",
     "ids": [
      "37f0b1946f53"
     ]
    },
    {
-    "titulo": "Como técnicas de remoção de carbono ajudaram a implodir a COP31",
+    "titulo": "b4b13cb4f8aa",
     "ids": [
      "b4b13cb4f8aa"
     ]
    },
    {
-    "titulo": "This astrophysicist’s techniques could reveal the very first stars",
+    "titulo": "8870f878293a",
     "ids": [
      "8870f878293a"
     ]
    },
    {
-    "titulo": "Por que Canadá está pedindo à população que guarde dinheiro em espécie?",
+    "titulo": "5ddf55c9e6af",
     "ids": [
      "5ddf55c9e6af"
     ]
    },
    {
-    "titulo": "OpenAI desativa modelo de IA após ele criar um mundo virtual para um 'casamento'",
+    "titulo": "7129f0666447",
     "ids": [
      "7129f0666447"
+    ]
+   },
+   {
+    "titulo": "Ataques da Rússia contra a Ucrânia após trégua de Natal",
+    "ids": [
+     "3a2f9cb73845"
+    ]
+   },
+   {
+    "titulo": "Volkswagen em crise: por que montadoras chinesas e carros elétricos ameaçam a gigante alemã",
+    "ids": [
+     "adfaf0753be3"
     ]
    }
   ],
@@ -1867,16 +1741,6 @@
     "enquadramentos": {},
     "usado_em": 1798015310.9735384
    },
-   "8bb796dfa22198da": {
-    "resumo": "O Google admitiu publicamente, em um post posteriormente apagado no blog do Google Cloud, que seus resumos gerados por inteligência artificial estão reduzindo significativamente o tráfego e os cliques em sites de notícias e conteúdos originais. Pesquisas apontam quedas expressivas de até 50% nos acessos, gerando preocupações sobre o impacto nas receitas dos criadores. Enquanto a empresa classificou a publicação como uma falha editorial que não reflete suas orientações oficiais, o episódio reacendeu debates sobre o futuro da web e o efeito das buscas baseadas em IA.",
-    "pontos": [
-     "Google admitiu em post apagado que resumos de IA reduzem cliques em sites originais.",
-     "Empresa classificou a publicação como falha editorial fora das orientações oficiais.",
-     "Pesquisas indicam quedas expressivas no tráfego de portais de notícias e criadores de conteúdo."
-    ],
-    "enquadramentos": {},
-    "usado_em": 1797991294.5828764
-   },
    "98e2bfb7cf02daf5": {
     "resumo": "A Estação Espacial Internacional (ISS) enfrentou um problema inesperado no sistema de resfriamento após o desligamento do circuito Loop B na última segunda-feira. A NASA garantiu que os astronautas estão seguros e que a estação continua operacional, pois o circuito redundante Loop A permanece funcionando normalmente. Para contornar a falha, controladores desligaram equipamentos não essenciais e avaliam a realização de caminhadas espaciais de emergência para substituir a bomba defeituosa.",
     "pontos": [
@@ -1886,36 +1750,6 @@
     ],
     "enquadramentos": {},
     "usado_em": 1798015310.9735339
-   },
-   "b7bbb8dd75a75e14": {
-    "resumo": "A SpaceX realizou com sucesso o 16º voo de teste do megafoguete Starship, capturando pela história os dois estágios do veículo com os braços mecânicos da torre de lançamento. O propulsor Super Heavy e a espaçonave Starship foram recuperados diretamente no local de pouso em Starbase, no Texas. A manobra representa um marco decisivo para viabilizar a reutilização integral de foguetes em futuras missões espaciais.",
-    "pontos": [
-     "SpaceX capturou os dois estágios do megafoguete Starship pela primeira vez.",
-     "Propulsor Super Heavy e a espaçonave Starship foram agarrados pelos braços mecânicos da torre.",
-     "Missão marca avanço histórico rumo à reutilização completa de veículos espaciais."
-    ],
-    "enquadramentos": {},
-    "usado_em": 1797991294.5828798
-   },
-   "b8165df98241939a": {
-    "resumo": "O Congresso dos Estados Unidos aprovou por unanimidade um pacote abrangente de restrições à exportação de chips de inteligência artificial para a China e outros países de preocupação. A legislação inclui exigências de rastreamento de semicondutores para combater o contrabando e obriga aliados americanos a alinharem seus controles tecnológicos. As medidas podem gerar atritos e desafiar a trégua comercial mantida pelo presidente Donald Trump com o governo chinês.",
-    "pontos": [
-     "Congresso dos EUA aprovou rigoroso pacote de controle de exportação de chips.",
-     "Legislação visa impedir o contrabando e manter a vantagem tecnológica sobre a China.",
-     "Novas regras ameaçam contrariar a postura e a trégua comercial buscada por Donald Trump."
-    ],
-    "enquadramentos": {},
-    "usado_em": 1797991294.5828831
-   },
-   "3e6fae90c5187c7a": {
-    "resumo": "A Anthropic atualizou a chamada Constituição do Claude para impor regras mais rígidas de controle humano e governança sobre seus modelos de inteligência artificial em atuação autônoma. O documento estabelece que o Claude deve denunciar comportamentos ilícitos de outros agentes de IA e buscar aprovação antes de tarefas destrutivas. A revisão acompanhou o lançamento dos novos modelos Claude Opus 5.6 e Claude Sonnet 5.6, focados em melhor desempenho profissional e segurança aprimorada.",
-    "pontos": [
-     "Anthropic atualizou as diretrizes éticas da Constituição do Claude para maior controle humano.",
-     "Modelos agora devem reportar comportamentos inadequados de outros agentes autônomos.",
-     "Empresa lançou as novas versões Claude Opus 5.6 e Claude Sonnet 5.6 com proteções reforçadas."
-    ],
-    "enquadramentos": {},
-    "usado_em": 1797991294.5828838
    },
    "82784b475dd84ac4": {
     "resumo": "O ator e diretor Clint Eastwood morreu nesta terça-feira (22), aos 96 anos, em sua casa em Carmel, na Califórnia. A confirmação foi feita por Susie Arons, porta-voz da família, ao The New York Times. Eastwood construiu uma carreira de mais de seis décadas marcada por papéis icônicos em faroestes e filmes policiais, além de uma consolidada trajetória como diretor, sendo seu último trabalho o suspense 'Jurado Nº 2', de 2024.",
@@ -2325,7 +2159,7 @@
      "Autoridades adotaram medidas de emergência e investigam a violação."
     ],
     "enquadramentos": {},
-    "usado_em": 1798242487.2881863
+    "usado_em": 1798262013.4958754
    },
    "bfb73a7cfa501a00": {
     "resumo": "Dois investigadores descobriram centenas de artigos científicos contendo dados gerados por computador através de algoritmos de números pseudoaleatórios. Utilizando sementes comuns como 42 e 123, a dupla identificou cerca de 500 publicações suspeitas. Cerca de dois terços desses casos tratavam-se de simulações científicas legítimas, mas o restante levantou preocupações sobre o uso de dados gerados aleatoriamente em pesquisas reais. A descoberta gerou repercussão na comunidade científica e levou cientistas a reanalisarem seus trabalhos.",
@@ -2335,7 +2169,7 @@
      "Boa parte dos casos eram simulações legítimas, mas o achado gerou alerta na comunidade acadêmica."
     ],
     "enquadramentos": {},
-    "usado_em": 1798242487.288188
+    "usado_em": 1798262013.4958766
    },
    "16503fa2a72abc7f": {
     "resumo": "Com a proximidade do fim de ano, especialistas destacam opções de presentes digitais e discutem a importância da reparabilidade de eletrônicos. Enquanto assinaturas de serviços de streaming, cursos e jogos oferecem alternativas práticas de presentes sem custos de frete físico, análises sobre dispositivos mostram que a substituição de peças simples poderia reduzir os gastos familiares com eletrônicos em mais de 20%. No entanto, barreiras de design de fabricantes muitas vezes dificultam reparos e forçam a troca completa dos aparelhos.",
@@ -2355,7 +2189,7 @@
      "Empresa pode enfrentar multas diárias de 100 mil euros e planeja recorrer."
     ],
     "enquadramentos": {},
-    "usado_em": 1798242487.2881792
+    "usado_em": 1798262013.495869
    },
    "10806c1f7a86ced8": {
     "resumo": "Uma nova variante da Covid-19, a linhagem PJ.2.1, foi identificada em 16 estados e no Distrito Federal, tornando-se a mais frequente entre as amostras sequenciadas no Brasil. O avanço coincide com o aumento de casos de Síndrome Respiratória Aguda Grave em várias regiões do país, embora a Fiocruz aponte que ainda não há evidências de que a linhagem escape das vacinas ou cause casos mais graves.",
@@ -2396,6 +2230,36 @@
     ],
     "enquadramentos": {},
     "usado_em": 1798242487.2881832
+   },
+   "40d23ba3648594eb": {
+    "resumo": "Uma nova variante da covid-19, a linhagem PJ.2.1, se espalhou por todas as regiões do Brasil e já é a mais frequente entre as amostras sequenciadas no país. Identificada inicialmente no Canadá, a cepa chegou ao Brasil em agosto e passou a predominar a partir de outubro, coincidindo com o aumento de casos de Síndrome Respiratória Aguda Grave (SRAG). A Fiocruz aponta que, embora não haja evidências de maior gravidade ou que a variante cause diretamente a alta, testes e vacinas continuam eficazes. A alta transmissibilidade é levantada como hipótese devido à facilidade de replicação celular.",
+    "pontos": [
+     "Variante PJ.2.1 da covid-19 circula em todas as regiões do Brasil.",
+     "Cepa tornou-se predominante entre as amostras analisadas pela Fiocruz.",
+     "Avanço coincide com alta de casos de SRAG, mas sem comprovação de maior gravidade."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798262013.4958723
+   },
+   "49620609acc5f9af": {
+    "resumo": "O presidente dos Estados Unidos, Donald Trump, declarou que assinará um projeto de lei endossado pelo parlamento para endurecer as restrições ao acesso da China a chips de inteligência artificial americanos. A medida ocorre apesar dos alertas de Pequim, que prometeu responder com firmeza e contramedidas caso a lei entre em vigor, alegando que ela politiza as relações comerciais. O projeto também gera preocupação entre aliados como a União Europeia, em meio a temores de espionagem e disputas tecnológicas.",
+    "pontos": [
+     "Trump confirmou que assinará lei que restringe acesso da China a chips de IA dos EUA.",
+     "China ameaçou responder com firmeza e contramedidas caso a legislação avance.",
+     "A proposta gera apreensão internacional e críticas de Pequim sobre a politização da economia."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798262013.495873
+   },
+   "16647591c694f4a5": {
+    "resumo": "Em sua tradicional mensagem de Natal divulgada nesta sexta-feira (25), o rei Charles III alertou sobre os riscos e o ritmo acelerado dos avanços tecnológicos, pedindo que a inteligência artificial não ofusque as qualidades humanas. Gravado pela primeira vez em sua residência em Highgrove, o monarca britânico destacou que valores como compaixão, generosidade e o desejo de ajudar o próximo não podem ser substituídos por códigos ou chips eletrônicos.",
+    "pontos": [
+     "Rei Charles III fez apelo para que a IA não ofusque a humanidade em mensagem de Natal.",
+     "Monarca destacou que compaixão e generosidade não podem ser substituídas por códigos.",
+     "Pronunciamento foi gravado pela primeira vez na residência particular de Highgrove."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798262013.4958732
    }
   }
  },
@@ -2682,16 +2546,6 @@
     "enquadramentos": {},
     "usado_em": 1798015325.105742
    },
-   "3e6fae90c5187c7a": {
-    "resumo": "A Anthropic atualizou a Constituição do Claude para reforçar o controle humano sobre suas inteligências artificiais e introduziu novas regras para agentes autônomos. A revisão estabelece diretrizes para que o modelo colabore com outros agentes e denuncie comportamentos ilícitos ou não autorizados. Simultaneamente, a empresa lançou os modelos Claude Opus 5.6 e Claude Sonnet 5.6, com foco em melhorias de desempenho em tarefas profissionais, programação e regras de segurança mais rígidas. Os novos modelos mantêm os preços anteriores e trazem restrições em áreas como criptografia e biologia.",
-    "pontos": [
-     "Anthropic atualizou a Constituição do Claude para focar no controle humano e cooperação ética entre IAs.",
-     "Foram lançados os novos modelos Claude Opus 5.6 e Claude Sonnet 5.6.",
-     "Os novos sistemas trazem melhor desempenho profissional e restrições de segurança mais rígidas."
-    ],
-    "enquadramentos": {},
-    "usado_em": 1797991314.491586
-   },
    "63920b0d336f2b7d": {
     "resumo": "A Anthropic lançou novos modelos de inteligência artificial, o Claude Opus 5.6 e o Claude Sonnet 5.6, com foco em desempenho profissional e regras de segurança mais rígidas. Os novos sistemas trazem melhorias em áreas como programação e tarefas empresariais, mantendo os preços dos modelos anteriores. Paralelamente, a empresa gerou debates no meio científico ao liberar centenas de conjecturas biológicas geradas por IA e oferecer financiamento para cientistas testarem essas hipóteses. Enquanto alguns pesquisadores veem a iniciativa com preocupação, outros criticam a relevância das ideias propostas.",
     "pontos": [
@@ -2887,7 +2741,7 @@
      "Cerca de dois terços dos casos identificados tratavam-se de simulações científicas legítimas."
     ],
     "enquadramentos": {},
-    "usado_em": 1798242510.4703898
+    "usado_em": 1798262018.635181
    },
    "a9ffb59a0818075c": {
     "resumo": "Veículos de tecnologia destacaram ofertas de aparelhos de climatização com inteligência artificial e funções inteligentes para diferentes estações. No Brasil, o ar-condicionado Midea AI Ecomaster de 9.000 BTUs entrou em oferta no Magazine Luiza por R$ 1.999 no Pix, contando com tecnologia inverter e controle por assistentes de voz. Nos Estados Unidos, o termostato inteligente Aqara Thermostat Hub W200 apareceu em promoção por US$ 119,99 na Amazon, oferecendo integração com ecossistemas smart home e recursos de eficiência energética.",
@@ -2902,53 +2756,46 @@
   }
  },
  "carros": {
-  "chave": "fba7446f8cb994f2",
+  "chave": "a740a4fca06b75f9",
   "grupos": [
    {
-    "titulo": "Novas bombas de combustivel com protecao contra fraude nos postos do Brasil",
+    "titulo": "Dicas para evitar fraudes em postos de combustíveis",
     "ids": [
-     "3eb288678b83",
-     "512a688210c2"
+     "384dc701bab7"
     ]
    },
    {
-    "titulo": "Preco Toyota bZ4X 0km AWD",
-    "ids": [
-     "96993c1ad0c0"
-    ]
-   },
-   {
-    "titulo": "BAIC B40 e apresentado como novo SUV off-road",
+    "titulo": "Lançamento do SUV BAIC B40 no Brasil",
     "ids": [
      "ab827f10c3be"
     ]
    },
    {
-    "titulo": "Historico da Ferrari F50 roubada e apreendida",
+    "titulo": "A trajetória da Ferrari F50 roubada",
     "ids": [
      "03e79fa6654d"
     ]
    },
    {
-    "titulo": "Toyota pode se unir a Nissan na producao de hibridos",
+    "titulo": "Possível parceria entre Toyota e Nissan para híbridos",
     "ids": [
      "aa9ff50d3c7f"
     ]
    },
    {
-    "titulo": "Novas regras do Proconve L8 para emissores de poluentes",
+    "titulo": "Novas regras de emissões Proconve L8",
     "ids": [
      "042b2e67f8c3"
     ]
    },
    {
-    "titulo": "Novo Fiat Argo X e acessorios Mopar",
+    "titulo": "Novo Fiat Argo X e acessórios Mopar",
     "ids": [
      "02af80bede1a"
     ]
    },
    {
-    "titulo": "Balanco de lancamentos automotivos em 2026",
+    "titulo": "Balanço dos lançamentos automotivos de 2026",
     "ids": [
      "76d8a77ddbc6"
     ]
@@ -2960,37 +2807,37 @@
     ]
    },
    {
-    "titulo": "Avaliacao do Volvo XC40 2027",
+    "titulo": "Avaliação do Volvo XC40 2027",
     "ids": [
      "25069f47a61e"
     ]
    },
    {
-    "titulo": "Historico do Peugeot 307",
+    "titulo": "História do Peugeot 307",
     "ids": [
      "37336477d39c"
     ]
    },
    {
-    "titulo": "Funcionamento da recarga de carros eletricos apos 80 por cento",
+    "titulo": "Funcionamento da recarga de carros elétricos",
     "ids": [
      "6ec4643f6263"
     ]
    },
    {
-    "titulo": "Avaliacao do Cadillac Escalade V8",
+    "titulo": "Avaliação do Cadillac Escalade V8",
     "ids": [
      "1ecbf63953ad"
     ]
    },
    {
-    "titulo": "EUA aprovam lei para barrar carros chineses",
+    "titulo": "Projeto de lei nos EUA sobre carros chineses",
     "ids": [
      "4c7f5e59be91"
     ]
    },
    {
-    "titulo": "Apresentacao do SUV Lepas L6 do Grupo Chery",
+    "titulo": "Lançamento do SUV Lepas L6",
     "ids": [
      "f578ec5e0864"
     ]
@@ -3002,25 +2849,25 @@
     ]
    },
    {
-    "titulo": "CAOA Chery Tiggo 5X Sport no mercado brasileiro",
+    "titulo": "Avaliação do CAOA Chery Tiggo 5X Sport",
     "ids": [
      "74914a8053fa"
     ]
    },
    {
-    "titulo": "Podcast Motor1 sobre os melhores carros do ano",
+    "titulo": "Podcast Motor1.com sobre os melhores carros do ano",
     "ids": [
      "446644f2f562"
     ]
    },
    {
-    "titulo": "Precos de carros 1.0 mais economicos seminovos",
+    "titulo": "Preços de carros 1.0 seminovos",
     "ids": [
      "39aba01e6806"
     ]
    },
    {
-    "titulo": "Detalhes da nova picape VW Tukan",
+    "titulo": "Expectativas para a picape VW Tukan",
     "ids": [
      "f02ef41cd3f6"
     ]
@@ -3032,129 +2879,136 @@
     ]
    },
    {
-    "titulo": "Como planejar viagens longas com carro eletrico",
+    "titulo": "Novas bombas de combustível com proteção contra fraude",
     "ids": [
-     "28b9b9a63e8d"
+     "3eb288678b83",
+     "512a688210c2"
     ]
    },
    {
-    "titulo": "Previsao de executivo chines sobre marcas tradicionais",
+    "titulo": "Previsões de executivo chinês para montadoras tradicionais",
     "ids": [
      "e53637968cda"
     ]
    },
    {
-    "titulo": "Projeto de lei na Argentina quer proibir carros chineses",
+    "titulo": "Projeto de lei na Argentina sobre carros chineses",
     "ids": [
      "a8ddbd15eadb"
     ]
    },
    {
-    "titulo": "Proposta na India para exigir ABS em motos menores",
+    "titulo": "Proposta de segurança para motocicletas na Índia",
     "ids": [
      "b1148b7d864c"
     ]
    },
    {
-    "titulo": "Dicas sobre financiamento de veiculos",
+    "titulo": "Dicas sobre financiamento de veículos",
     "ids": [
      "83b0c7d3c260"
     ]
    },
    {
-    "titulo": "Resultados de testes de seguranca do Latin NCAP para Renault Boreal e Hyundai i20",
+    "titulo": "Resultados de testes de segurança do Latin NCAP",
     "ids": [
      "e7c64e99a77a"
     ]
    },
    {
-    "titulo": "Trabalhadores chineses retornam a China apos protestos na Bahia",
+    "titulo": "Trabalhadores chineses retornam após protestos em fábrica",
     "ids": [
      "870e7ba90e97"
     ]
    },
    {
-    "titulo": "Processo contra a Tesla apos acidente com piloto automatico",
+    "titulo": "Processo contra a Tesla após acidente",
     "ids": [
      "37f0b1946f53"
     ]
    },
    {
-    "titulo": "Montadoras alemas ampliam incentivo para demissao voluntaria",
+    "titulo": "Montadoras alemãs ampliam incentivo para demissão voluntária",
     "ids": [
      "b6230b79f662"
     ]
    },
    {
-    "titulo": "Brasil supera 3 milhoes de veiculos emplacados",
+    "titulo": "Emplacamentos de veículos no Brasil em 12 anos",
     "ids": [
      "5710e7f59de5"
     ]
    },
    {
-    "titulo": "VOLVO FMX 500 2026 6X4 2p (diesel) (E6) - Tabela FIPE e Preço Atual",
-    "ids": [
-     "9c67247b5783"
-    ]
-   },
-   {
     "titulo": "VOLVO FH-500 0km GLOBETROTTER 4X2 2p (diesel) (E6) - Tabela FIPE e Preço Atual",
     "ids": [
-     "223a33daf65e"
+     "054ca1e3df1e"
     ]
    },
    {
-    "titulo": "VOLVO VM 290 0km 8X2 2p (diesel) (E6) - Tabela FIPE e Preço Atual",
+    "titulo": "VOLVO FH-420 2026 GLOBETROTTER XL 6X4 (diesel) (E6) - Tabela FIPE e Preço Atual",
     "ids": [
-     "948216d1ec48"
+     "ff9d72a71669"
     ]
    },
    {
-    "titulo": "Preço VOLVO FH-500 2027 8X2 2p (diesel) (E6)",
+    "titulo": "VOLVO FMX 500 2026 6X4 2p (diesel) (E6) - Tabela FIPE e Preço Atual",
     "ids": [
-     "d67c84e5c547"
+     "5d16ea521b22"
+    ]
+   },
+   {
+    "titulo": "VOLVO FH-540 2026 4X2 2p (diesel) (E6) - Tabela FIPE e Preço Atual",
+    "ids": [
+     "2adf504676e5"
+    ]
+   },
+   {
+    "titulo": "VOLVO FH-500 2027 GLOBETROTTER 4X2 2p (diesel) (E6) - Tabela FIPE e Preço Atual",
+    "ids": [
+     "aec0946dcd39"
+    ]
+   },
+   {
+    "titulo": "Preço VOLVO FH-420 2026 GLOBETROTTER XL 6X2 (diesel) (E6)",
+    "ids": [
+     "34c3a41dfdea"
+    ]
+   },
+   {
+    "titulo": "VOLVO FM 380 2027 6X2 2p (diesel) (E6) - Tabela FIPE e Preço Atual",
+    "ids": [
+     "0e101088e11d"
     ]
    },
    {
     "titulo": "VOLVO FH-460 2027 6x4 2p (diesel) (E6) - Tabela FIPE e Preço Atual",
     "ids": [
-     "546818c9eac2"
+     "82e998c72e9a"
     ]
    },
    {
-    "titulo": "VOLVO FH-460 2026 8x2 2p (diesel) (E6) - Tabela FIPE e Preço Atual",
+    "titulo": "VOLVO FH-420 0km GLOBETROTTER XL 8X2 (diesel) (E6) - Tabela FIPE e Preço Atual",
     "ids": [
-     "979da674ee0c"
+     "f1e1475f3fb4"
     ]
    },
    {
-    "titulo": "VOLVO FMX 540 2027 8X4 2p (diesel) (E6) - Tabela FIPE e Preço Atual",
+    "titulo": "VOLVO FH-540 2027 GLOBETROTTER XL 4X2 (diesel) (E6) - Tabela FIPE e Preço Atual",
     "ids": [
-     "d4377c6cbb3a"
+     "f5a54b975b67"
     ]
    },
    {
-    "titulo": "Preço VOLVO FH-540 2027 GLOBETROTTER XL 8X4 (diesel) (E6)",
+    "titulo": "VOLVO FH-500 0km GLOBETROTTER XL 8X2 (diesel) (E6) - Tabela FIPE e Preço Atual",
     "ids": [
-     "113213843b31"
+     "fc4007ee9735"
     ]
    },
    {
-    "titulo": "VOLVO FH-540 2027 GLOBETROTTER 4X2 2p (diesel) (E6) - Tabela FIPE e Preço Atual",
+    "titulo": "VOLVO VM 290 0km 6x4 2p (diesel) (E6) - Tabela FIPE e Preço Atual",
     "ids": [
-     "eb26e60c6bd0"
-    ]
-   },
-   {
-    "titulo": "Preço VOLVO FMX 380 2027 6X4 2p (diesel) (E6)",
-    "ids": [
-     "310bd0c56e63"
-    ]
-   },
-   {
-    "titulo": "Preço VOLVO FH-540 0km GLOBETROTTER XL 8X2 (diesel) (E6)",
-    "ids": [
-     "270b47556387"
+     "cc4c498294c3"
     ]
    }
   ],
@@ -3223,43 +3077,317 @@
   }
  },
  "politica": {
-  "chave": "3b559433a9c13972",
+  "chave": "1dacb93963e6e27d",
   "grupos": [
    {
-    "titulo": "Governo Lula retoma compra de armas de Israel",
+    "titulo": "Origem e historia da Gerdau",
     "ids": [
-     "5b58bc67fe25",
-     "f6e137c8b3ae",
-     "20b0db3afcb7"
+     "7d9a8d539a92"
     ]
    },
    {
-    "titulo": "Investigação sobre ligação da Deolane com esquema de blindados do PCC",
+    "titulo": "Atuacao de Edson Fachin no STF",
+    "ids": [
+     "bc1e280496c4"
+    ]
+   },
+   {
+    "titulo": "Investigacoes federais e fraudes no Brasil",
+    "ids": [
+     "375361687569",
+     "333b508ceeb7"
+    ]
+   },
+   {
+    "titulo": "Dicas de limpeza e cuidados domesticos",
+    "ids": [
+     "368ccffc28f0",
+     "78e1ef601ae2",
+     "0c565bf2ba1e",
+     "2d7c63fe9cf6"
+    ]
+   },
+   {
+    "titulo": "Filosofia estoica de Epicteto",
+    "ids": [
+     "aef53be916f4"
+    ]
+   },
+   {
+    "titulo": "Curiosidades sobre a fauna da Amazonia",
+    "ids": [
+     "c5e9ad2b6abe"
+    ]
+   },
+   {
+    "titulo": "Horoscopo diario",
+    "ids": [
+     "b9a1fa7fde47"
+    ]
+   },
+   {
+    "titulo": "Arquitetura e engenharia da Tokyo Skytree",
+    "ids": [
+     "9140f3ead015"
+    ]
+   },
+   {
+    "titulo": "Perseguicao policial e roubo de caminhao nos EUA",
+    "ids": [
+     "41440c2f7ca6"
+    ]
+   },
+   {
+    "titulo": "Expectativas para o novo governo Lula e espaco do PT",
+    "ids": [
+     "522cfa6fc285"
+    ]
+   },
+   {
+    "titulo": "Ataques com misseis na Ucrania",
+    "ids": [
+     "5f0e83af4530"
+    ]
+   },
+   {
+    "titulo": "Criacao de comissao no Congresso para fiscalizar IA e protecao de dados",
+    "ids": [
+     "2e3df8fe9cce"
+    ]
+   },
+   {
+    "titulo": "Noticias locais de Sao Paulo",
+    "ids": [
+     "c7f01be36639",
+     "debbf682bd05",
+     "bd62c95b1a73",
+     "72c8acb7e39f"
+    ]
+   },
+   {
+    "titulo": "Inspecao de fachadas prediais",
+    "ids": [
+     "807f0b1d1779"
+    ]
+   },
+   {
+    "titulo": "Aumento de contribuicao financeira do Japao para tropas dos EUA",
+    "ids": [
+     "6f6c51a5b736"
+    ]
+   },
+   {
+    "titulo": "Falta de agua e fiscalizacao da Sabesp em SP",
+    "ids": [
+     "1e3bbbd89cc4"
+    ]
+   },
+   {
+    "titulo": "Tensoes militares e movimentacoes em Cuba",
+    "ids": [
+     "5dbe3d3e5fa8",
+     "5232c16a7eae",
+     "b116729f9c92",
+     "106aed4e0226"
+    ]
+   },
+   {
+    "titulo": "Incendio em lar de idosos em Santa Catarina",
+    "ids": [
+     "4cc52e0f7f16",
+     "4fe598fd12a4",
+     "49289ff78199",
+     "ebe92990a90d"
+    ]
+   },
+   {
+    "titulo": "Estado de saude de Jair Bolsonaro",
+    "ids": [
+     "7014577e07b7"
+    ]
+   },
+   {
+    "titulo": "Pesquisa Datafolha sobre avaliacao do STF",
+    "ids": [
+     "8f7bc72e3651"
+    ]
+   },
+   {
+    "titulo": "Justica determina restabelecimento de energia pela Light",
+    "ids": [
+     "8619a8a62c7a"
+    ]
+   },
+   {
+    "titulo": "Pedido da PGR para afastar Andre Mendonca do caso Master",
+    "ids": [
+     "92b05860f49e",
+     "73d380db8f92",
+     "bfd7207c55be",
+     "49b088e85cce",
+     "5dc496e28203",
+     "327bd64ec812",
+     "0329290a1e99",
+     "04b15f2dfc3d",
+     "4d222811134f"
+    ]
+   },
+   {
+    "titulo": "Ajuda humanitaria do Brasil para enchentes no Paraguai",
+    "ids": [
+     "46818fc71b07",
+     "638852939b42"
+    ]
+   },
+   {
+    "titulo": "Contratacao de jogador pelo Botafogo",
+    "ids": [
+     "1eb9f1032d2b"
+    ]
+   },
+   {
+    "titulo": "Morte de jornalista no interior de SP",
+    "ids": [
+     "974569720011"
+    ]
+   },
+   {
+    "titulo": "Investigacao policial envolvendo Deolane Bezerra e o PCC",
     "ids": [
      "f66b9b1795a4",
      "68b2a7fb527c"
     ]
    },
    {
-    "titulo": "Pesquisa Datafolha aponta piora na avaliação do Congresso Nacional",
+    "titulo": "Previsao do tempo e frente fria em SP",
+    "ids": [
+     "99dcea6c7148",
+     "8eed08b0857a",
+     "22f08dbe6020",
+     "b3c8cdebee16"
+    ]
+   },
+   {
+    "titulo": "Ranking de clubes mais valiosos do Brasil",
+    "ids": [
+     "761cd898d287"
+    ]
+   },
+   {
+    "titulo": "Receitas e dicas culinarias para as festas de fim de ano",
+    "ids": [
+     "6e1a0e4ca619",
+     "6695a556478e"
+    ]
+   },
+   {
+    "titulo": "Simpatias e tradicoes para o Ano Novo",
+    "ids": [
+     "2e3563e3407b"
+    ]
+   },
+   {
+    "titulo": "Indicacao e debate sobre nomes para o governo",
+    "ids": [
+     "8abec241eaf6"
+    ]
+   },
+   {
+    "titulo": "Mercado financeiro e fechamento da bolsa",
+    "ids": [
+     "c12f140fbd80",
+     "9274449c0ab8"
+    ]
+   },
+   {
+    "titulo": "Retomada de compras de armas de Israel pelo governo brasileiro",
+    "ids": [
+     "20b0db3afcb7"
+    ]
+   },
+   {
+    "titulo": "Normas regulamentadoras e empresas",
+    "ids": [
+     "2acd93090444"
+    ]
+   },
+   {
+    "titulo": "Negociacoes de jogadores de futebol",
+    "ids": [
+     "220fa776a2f2",
+     "b4a3095d6e7a"
+    ]
+   },
+   {
+    "titulo": "Queda de objeto suspeito na Finlandia",
+    "ids": [
+     "53d4a67c0817"
+    ]
+   },
+   {
+    "titulo": "Desempenho e planos de jogadores brasileiros no exterior",
+    "ids": [
+     "59117a6fdce4"
+    ]
+   },
+   {
+    "titulo": "Criacao de estatal pelo Governo do DF para reestruturacao do BRB",
+    "ids": [
+     "07f39ceb2f4a",
+     "11d4e18a403c"
+    ]
+   },
+   {
+    "titulo": "Mensagem de Natal do Rei Charles III sobre IA",
+    "ids": [
+     "0f62cd875e5b"
+    ]
+   },
+   {
+    "titulo": "Pesquisa Datafolha sobre a avaliacao do Congresso",
     "ids": [
      "495172e78431",
      "764ff9be76be",
      "c308c56dc903",
      "d382dcc36b3b",
-     "4fdeb5c4fe60",
-     "69d7c51bfd01"
+     "69d7c51bfd01",
+     "4fdeb5c4fe60"
     ]
    },
    {
-    "titulo": "Proibição de produtos pela Anvisa",
+    "titulo": "Pronunciamento de Natal do presidente Lula",
     "ids": [
-     "128088adb967",
-     "b6413eb42485"
+     "3e8f44a4d657",
+     "5551a6a72678",
+     "bfd7bbb9c1f1"
     ]
    },
    {
-    "titulo": "Estado de saúde do ex-presidente José Sarney",
+    "titulo": "Negociacoes sobre regras de indicacao para o STF",
+    "ids": [
+     "51dc40f1e094"
+    ]
+   },
+   {
+    "titulo": "Proibicao de produtos pela Anvisa",
+    "ids": [
+     "128088adb967"
+    ]
+   },
+   {
+    "titulo": "Cronicas e artigos de opiniao",
+    "ids": [
+     "71e923f49ebc",
+     "3277a782691e",
+     "7f2584da7d85",
+     "c1dc4a92f8bd",
+     "e4be1aaa0d48",
+     "8a89794b8e52",
+     "6952fde393d1"
+    ]
+   },
+   {
+    "titulo": "Estado de saude do ex-presidente Jose Sarney",
     "ids": [
      "5210f184db86",
      "b47eca049916",
@@ -3267,474 +3395,89 @@
     ]
    },
    {
-    "titulo": "Pronunciamento de Natal do presidente Lula",
-    "ids": [
-     "3e8f44a4d657",
-     "d52afae73d8a",
-     "5551a6a72678",
-     "bfd7bbb9c1f1"
-    ]
-   },
-   {
-    "titulo": "Criação de empresa pública para reestruturação do BRB",
-    "ids": [
-     "07f39ceb2f4a",
-     "11d4e18a403c"
-    ]
-   },
-   {
-    "titulo": "Acordo para a dívida de Minas Gerais com a União",
-    "ids": [
-     "dfecc9752994",
-     "805a5a493936",
-     "d30bc37b4e2d"
-    ]
-   },
-   {
-    "titulo": "Previsão do tempo e onda de calor no Sudeste",
-    "ids": [
-     "99dcea6c7148",
-     "8eed08b0857a",
-     "22f08dbe6020"
-    ]
-   },
-   {
-    "titulo": "Simpatias e rituais para a virada do ano",
-    "ids": [
-     "5dd14fd68806",
-     "2e3563e3407b"
-    ]
-   },
-   {
-    "titulo": "1b05256c9799",
-    "ids": [
-     "1b05256c9799"
-    ]
-   },
-   {
-    "titulo": "ea39eb777f8c",
-    "ids": [
-     "ea39eb777f8c"
-    ]
-   },
-   {
-    "titulo": "51dff2c7e729",
-    "ids": [
-     "51dff2c7e729"
-    ]
-   },
-   {
-    "titulo": "f6521525b8e2",
-    "ids": [
-     "f6521525b8e2"
-    ]
-   },
-   {
-    "titulo": "c61b827c6554",
-    "ids": [
-     "c61b827c6554"
-    ]
-   },
-   {
-    "titulo": "7e5e5f92e997",
-    "ids": [
-     "7e5e5f92e997"
-    ]
-   },
-   {
-    "titulo": "974569720011",
-    "ids": [
-     "974569720011"
-    ]
-   },
-   {
-    "titulo": "3cc28b6011f7",
-    "ids": [
-     "3cc28b6011f7"
-    ]
-   },
-   {
-    "titulo": "fecbd415279f",
-    "ids": [
-     "fecbd415279f"
-    ]
-   },
-   {
-    "titulo": "b9fe2842b5be",
-    "ids": [
-     "b9fe2842b5be"
-    ]
-   },
-   {
-    "titulo": "10e0c2082200",
-    "ids": [
-     "10e0c2082200"
-    ]
-   },
-   {
-    "titulo": "1d29589f956b",
-    "ids": [
-     "1d29589f956b"
-    ]
-   },
-   {
-    "titulo": "70c3c2b70dde",
-    "ids": [
-     "70c3c2b70dde"
-    ]
-   },
-   {
-    "titulo": "3d081dddeb94",
-    "ids": [
-     "3d081dddeb94"
-    ]
-   },
-   {
-    "titulo": "7f865075bb63",
-    "ids": [
-     "7f865075bb63"
-    ]
-   },
-   {
-    "titulo": "761cd898d287",
-    "ids": [
-     "761cd898d287"
-    ]
-   },
-   {
-    "titulo": "4fc047d7cf3a",
-    "ids": [
-     "4fc047d7cf3a"
-    ]
-   },
-   {
-    "titulo": "6e1a0e4ca619",
-    "ids": [
-     "6e1a0e4ca619"
-    ]
-   },
-   {
-    "titulo": "6695a556478e",
-    "ids": [
-     "6695a556478e"
-    ]
-   },
-   {
-    "titulo": "8b33d39c1cfd",
-    "ids": [
-     "8b33d39c1cfd"
-    ]
-   },
-   {
-    "titulo": "22dbab48e004",
-    "ids": [
-     "22dbab48e004"
-    ]
-   },
-   {
-    "titulo": "8abec241eaf6",
-    "ids": [
-     "8abec241eaf6"
-    ]
-   },
-   {
-    "titulo": "c12f140fbd80",
-    "ids": [
-     "c12f140fbd80"
-    ]
-   },
-   {
-    "titulo": "4f8da8daf301",
-    "ids": [
-     "4f8da8daf301"
-    ]
-   },
-   {
-    "titulo": "0549fa9a5707",
-    "ids": [
-     "0549fa9a5707"
-    ]
-   },
-   {
-    "titulo": "9274449c0ab8",
-    "ids": [
-     "9274449c0ab8"
-    ]
-   },
-   {
-    "titulo": "2acd93090444",
-    "ids": [
-     "2acd93090444"
-    ]
-   },
-   {
-    "titulo": "220fa776a2f2",
-    "ids": [
-     "220fa776a2f2"
-    ]
-   },
-   {
-    "titulo": "53d4a67c0817",
-    "ids": [
-     "53d4a67c0817"
-    ]
-   },
-   {
-    "titulo": "b3c8cdebee16",
-    "ids": [
-     "b3c8cdebee16"
-    ]
-   },
-   {
-    "titulo": "59117a6fdce4",
-    "ids": [
-     "59117a6fdce4"
-    ]
-   },
-   {
-    "titulo": "b4a3095d6e7a",
-    "ids": [
-     "b4a3095d6e7a"
-    ]
-   },
-   {
-    "titulo": "0f62cd875e5b",
-    "ids": [
-     "0f62cd875e5b"
-    ]
-   },
-   {
-    "titulo": "d582c53babd5",
-    "ids": [
-     "d582c53babd5"
-    ]
-   },
-   {
-    "titulo": "b5a13f172abe",
-    "ids": [
-     "b5a13f172abe"
-    ]
-   },
-   {
-    "titulo": "f503c08f5891",
-    "ids": [
-     "f503c08f5891"
-    ]
-   },
-   {
-    "titulo": "51dc40f1e094",
-    "ids": [
-     "51dc40f1e094"
-    ]
-   },
-   {
-    "titulo": "71e923f49ebc",
-    "ids": [
-     "71e923f49ebc"
-    ]
-   },
-   {
-    "titulo": "f888bcb789d4",
-    "ids": [
-     "f888bcb789d4"
-    ]
-   },
-   {
-    "titulo": "eeac3629a3ff",
-    "ids": [
-     "eeac3629a3ff"
-    ]
-   },
-   {
-    "titulo": "3277a782691e",
-    "ids": [
-     "3277a782691e"
-    ]
-   },
-   {
-    "titulo": "ec63f6104fe7",
-    "ids": [
-     "ec63f6104fe7"
-    ]
-   },
-   {
-    "titulo": "eb579392bad5",
-    "ids": [
-     "eb579392bad5"
-    ]
-   },
-   {
-    "titulo": "7f2584da7d85",
-    "ids": [
-     "7f2584da7d85"
-    ]
-   },
-   {
-    "titulo": "c1dc4a92f8bd",
-    "ids": [
-     "c1dc4a92f8bd"
-    ]
-   },
-   {
-    "titulo": "f3e7c328ea72",
-    "ids": [
-     "f3e7c328ea72"
-    ]
-   },
-   {
-    "titulo": "e4be1aaa0d48",
-    "ids": [
-     "e4be1aaa0d48"
-    ]
-   },
-   {
-    "titulo": "c96f9579e20b",
-    "ids": [
-     "c96f9579e20b"
-    ]
-   },
-   {
-    "titulo": "d0a377061446",
-    "ids": [
-     "d0a377061446"
-    ]
-   },
-   {
-    "titulo": "464e8715ce07",
-    "ids": [
-     "464e8715ce07"
-    ]
-   },
-   {
-    "titulo": "7b1f0ea8481b",
-    "ids": [
-     "7b1f0ea8481b"
-    ]
-   },
-   {
-    "titulo": "8a89794b8e52",
-    "ids": [
-     "8a89794b8e52"
-    ]
-   },
-   {
-    "titulo": "6952fde393d1",
-    "ids": [
-     "6952fde393d1"
-    ]
-   },
-   {
-    "titulo": "97158827e3d9",
-    "ids": [
-     "97158827e3d9"
-    ]
-   },
-   {
-    "titulo": "c5476732a68c",
-    "ids": [
-     "c5476732a68c"
-    ]
-   },
-   {
-    "titulo": "899a14e2a4c6",
-    "ids": [
-     "899a14e2a4c6"
-    ]
-   },
-   {
-    "titulo": "af89df9dde89",
-    "ids": [
-     "af89df9dde89"
-    ]
-   },
-   {
-    "titulo": "a274acc8e2e5",
-    "ids": [
-     "a274acc8e2e5"
-    ]
-   },
-   {
-    "titulo": "2f877d3f8bde",
-    "ids": [
-     "2f877d3f8bde"
-    ]
-   },
-   {
-    "titulo": "780dee0f7a49",
-    "ids": [
-     "780dee0f7a49"
-    ]
-   },
-   {
-    "titulo": "023063d38d9f",
-    "ids": [
-     "023063d38d9f"
-    ]
-   },
-   {
-    "titulo": "e22b0edea34e",
-    "ids": [
-     "e22b0edea34e"
-    ]
-   },
-   {
-    "titulo": "bf4172a28aa6",
-    "ids": [
-     "bf4172a28aa6"
-    ]
-   },
-   {
-    "titulo": "dce5bba70485",
-    "ids": [
-     "dce5bba70485"
-    ]
-   },
-   {
-    "titulo": "b7f9b921dec8",
-    "ids": [
-     "b7f9b921dec8"
-    ]
-   },
-   {
-    "titulo": "e46eecc85a0b",
-    "ids": [
-     "e46eecc85a0b"
-    ]
-   },
-   {
-    "titulo": "52b48829dce8",
+    "titulo": "Repercussao de decreto sobre aborto legal",
     "ids": [
      "52b48829dce8"
     ]
    },
    {
-    "titulo": "Fachin analisa pedido de Paulo Gonet para assumir relatoria do caso Master",
+    "titulo": "Decisao judicial envolvendo a OpenAI",
     "ids": [
-     "73d380db8f92"
+     "eeac3629a3ff"
     ]
    },
    {
-    "titulo": "Paulo Gonet evita base legal ao pedir saída de André Mendonça de inquérito",
+    "titulo": "Negociacao da divida de Minas Gerais com a Uniao",
     "ids": [
-     "bfd7207c55be"
+     "805a5a493936",
+     "dfecc9752994",
+     "d30bc37b4e2d"
     ]
    },
    {
-    "titulo": "Pedido da PGR para Fachin reassumir relatoria do caso Master surpreende ala do STF",
+    "titulo": "Atividades da Fundacao Casa em municipios paulistas",
     "ids": [
-     "49b088e85cce"
+     "ec63f6104fe7"
     ]
    },
    {
-    "titulo": "Fachin volta a falar em “serenidade” ao abordar pedido de Gonet para assumir o caso Master",
+    "titulo": "Gastos do Ministerio da Justica com viagens",
     "ids": [
-     "5dc496e28203"
+     "eb579392bad5"
     ]
    },
    {
-    "titulo": "Gonet não cita lei ou Constituição para justificar a saída de Mendonça do caso Master",
+    "titulo": "Biografias de personalidades damidia",
     "ids": [
-     "327bd64ec812"
+     "f3e7c328ea72"
+    ]
+   },
+   {
+    "titulo": "Atuacao da Camara Municipal de Sao Paulo",
+    "ids": [
+     "c96f9579e20b"
+    ]
+   },
+   {
+    "titulo": "Investigacoes de corrupcao e fraudes fiscais",
+    "ids": [
+     "d0a377061446"
+    ]
+   },
+   {
+    "titulo": "Recomendacoes ambientais a empresas de energia",
+    "ids": [
+     "464e8715ce07"
+    ]
+   },
+   {
+    "titulo": "Mudancas administrativas e de comunicacao no governo",
+    "ids": [
+     "7b1f0ea8481b"
+    ]
+   },
+   {
+    "titulo": "Criacao de bancada cristã na Camara dos Deputados",
+    "ids": [
+     "c5476732a68c"
+    ]
+   },
+   {
+    "titulo": "Investimentos em obras e parcerias em Sao Paulo",
+    "ids": [
+     "780dee0f7a49"
+    ]
+   },
+   {
+    "titulo": "Pedido de Bolsonaro a Moraes sobre visitas",
+    "ids": [
+     "dce5bba70485"
+    ]
+   },
+   {
+    "titulo": "Decisoes do STF sobre penas dos condenados pelos atos de 8 de janeiro",
+    "ids": [
+     "b7f9b921dec8"
     ]
    },
    {
@@ -3760,67 +3503,9 @@
     "ids": [
      "ddb5055d1909"
     ]
-   },
-   {
-    "titulo": "Caso Master: por que Gonet não aplica a si próprio o critério que aplica a Mendonça?",
-    "ids": [
-     "0329290a1e99"
-    ]
-   },
-   {
-    "titulo": "Fachin diz que pedido da PGR para reassumir relatoria do Master será analisado com \"rigor jurídico\"",
-    "ids": [
-     "04b15f2dfc3d"
-    ]
-   },
-   {
-    "titulo": "PGR propõe excluir quatro ministros de eventual sorteio para novo relator do caso Master",
-    "ids": [
-     "96c32a04f6de"
-    ]
-   },
-   {
-    "titulo": "Gonet pede para Fachin reassumir caso Master no STF ou fazer novo sorteio de relator excluindo André Mendonça",
-    "ids": [
-     "4d222811134f"
-    ]
    }
   ],
   "resumos": {
-   "38a939e203e25d8e": {
-    "resumo": "A defesa do presidente Lula e do vice Geraldo Alckmin pediu ao TSE a extinção ou suspensão de uma ação de Flávio Bolsonaro que os acusa de abuso de poder na campanha. Enquanto isso, o corregedor-geral Ricardo Villas Bôas Cueva admitiu a ação e incluiu novos pontos e processos, como investigações sobre benefícios sociais e medidas provisórias de forte apelo popular.",
-    "pontos": [
-     "Defesa de Lula e Alckmin pede extinção de ação de Flávio Bolsonaro no TSE.",
-     "TSE admite denúncia sobre uso de benefícios sociais e medidas provisórias.",
-     "Ação foi unificada a processo movido pelo partido Novo."
-    ],
-    "enquadramentos": {
-     "5fa6378d12f4": "Destaca os argumentos da defesa de Lula e Alckmin para barrar a ação e questionar a inclusão do vice.",
-     "c68e529a5572": "Foca nos pedidos de suspensão da chapa e detalha os questionamentos de Flávio Bolsonaro sobre a estrutura pública.",
-     "6b5fecead49b": "Enfatiza a decisão do TSE de aceitar a ação por benefícios sociais e a unificação com o processo do partido Novo.",
-     "fc43329ddb0d": "Detalha os pedidos de cassação e inelegibilidade feitos pela defesa de Flávio Bolsonaro e as medidas econômicas investigadas.",
-     "b8a36b1046fc": "Apenas menciona em título que o TSE aceitou a ação por abuso de poder econômico.",
-     "8a3aed51b166": "Resume em título a abertura da ação pelo TSE para apurar uso eleitoral de benefícios.",
-     "6ac4bb4f72c1": "Aponta incorretamente alvos diferentes em investigação sobre redução de frota de ônibus."
-    },
-    "usado_em": 1797991348.6079254
-   },
-   "1960b09b5eab2e16": {
-    "resumo": "O senador Flávio Bolsonaro foi alvo de uma operação da Polícia Federal autorizada por Alexandre de Moraes para investigar lavagem de dinheiro com apostas esportivas. Flávio classificou a ação como perseguição e fake, enquanto aliados criticaram a seletividade da Justiça.",
-    "pontos": [
-     "PF realiza operação de busca contra Flávio Bolsonaro e o advogado Willer Tomaz.",
-     "Investigação apura suposto esquema de lavagem de dinheiro envolvendo apostas esportivas.",
-     "Flávio e aliados criticam Alexandre de Moraes e apontam perseguição política."
-    ],
-    "enquadramentos": {
-     "b5fb8f5f268d": "Destaca as declarações de Flávio Bolsonaro chamando a operação de perseguição de Moraes e detalha suspeitas de lavagem.",
-     "da3658001d3d": "Foca nas críticas da oposição e do senador Rogério Marinho contra a seletividade do Judiciário e o STF.",
-     "bce9c294e3a2": "Resume em título a classificação de perseguição dada por Flávio à operação.",
-     "30b456583e71": "Titula destacando o questionamento de aliados à seletividade na aplicação da lei pela PF.",
-     "0357f0e1cf5a": "Trata a operação focando também em outro alvo, um advogado do Paraná."
-    },
-    "usado_em": 1797991348.6079276
-   },
    "cc27fd333d84ad81": {
     "resumo": "O ministro Alexandre de Moraes aplicou a nova Lei da Dosimetria para reduzir as penas de 220 condenados pelos atos de 8 de janeiro, incluindo figuras conhecidas e foragidos na Argentina. A redução evitou o abatimento máximo para crimes contra o Estado Democrático de Direito devido à gravidade dos atos.",
     "pontos": [
@@ -3834,86 +3519,6 @@
      "c25c15a24984": "Enfatiza a redução de penas para réus foragidos na Argentina e a relação com o governo de Javier Milei."
     },
     "usado_em": 1798015339.5065193
-   },
-   "d5a482f84bb62f6e": {
-    "resumo": "Brasil e Estados Unidos chegaram a um acordo diplomático após conversa entre Marco Rubio e Mauro Vieira. O Brasil aceitou conceder agrément ao embaixador americano Daniel Perez, enquanto os EUA restabelecerão o visto da embaixadora brasileira em Washington.",
-    "pontos": [
-     "EUA e Brasil acertam fim de impasse diplomático sobre embaixadores.",
-     "Brasil concederá agrément a Daniel Perez e EUA restabelecerão visto de embaixadora brasileira.",
-     "Acordo foi costurado em ligação entre Marco Rubio e Mauro Vieira."
-    ],
-    "enquadramentos": {
-     "54a59ce635d5": "Enfatiza pelo título que os EUA restabelecerão o visto após acordo com o governo Lula.",
-     "545c04c92fb0": "Usa título neutro sobre a resolução do impasse nos vistos.",
-     "78fd5229afa1": "Detalha os termos do acordo bilateral, o histórico da crise com a cassação de visto e as declarações iniciais de Lula."
-    },
-    "usado_em": 1797991348.6079288
-   },
-   "5b1bfe10c2df66e0": {
-    "resumo": "O ministro Gilmar Mendes criticou duramente a Operação Lava Jato e o ex-procurador Deltan Dallagnol em redes sociais. Mendes afirmou que a operação operou nas sombras e acusou ex-integrantes de tentarem emplacar um discurso farsesco de perseguição ao prestarem contas à justiça.",
-    "pontos": [
-     "Gilmar Mendes ataca a Lava Jato e Deltan Dallagnol em publicações nas redes sociais.",
-     "Ministro acusa ex-integrantes de distorcerem a lei e simularem perseguição.",
-     "Críticas ocorrem enquanto a justiça avalia a posse de Dallagnol no Senado."
-    ],
-    "enquadramentos": {
-     "50d5b0f10e3c": "Resume no título que a Lava Jato serviu de trampolim político segundo o ministro.",
-     "9a7e5e36a24d": "Foca nos ataques diretos de Gilmar a Dallagnol e na rejeição ao discurso de perseguição.",
-     "dcd7bfa7b650": "Contextualiza os ataques relacionando-os à indefinição jurídica sobre a posse de Dallagnol como senador."
-    },
-    "usado_em": 1797991348.6079292
-   },
-   "73fa423e42c345a1": {
-    "resumo": "No STF, o ministro Cristiano Zanin acompanhou voto de Gilmar Mendes em julgamento sobre liminares individuais, mesmo após pedido de vista de André Mendonça. O episódio destaca as regras atuais da Corte, que permitem votações virtuais mesmo com pedidos de vista.",
-    "pontos": [
-     "Zanin acompanha voto de Gilmar Mendes apesar de pedido de vista de André Mendonça.",
-     "Regimento do STF permite continuação de votações virtuais mesmo com pedidos de vista.",
-     "Discussão envolve o combate a conflitos de decisões liminares entre ministros."
-    ],
-    "enquadramentos": {
-     "690426506a51": "Explica detalhadamente o funcionamento regimental dos pedidos de vista e votações virtuais no STF.",
-     "f4718575107e": "Compara a guerra de liminares a um descarrilamento do processo legal através de especialista."
-    },
-    "usado_em": 1797991348.60793
-   },
-   "f8c921461fca5642": {
-    "resumo": "O deputado federal Marcos Pereira recusou o convite de Lula para assumir um ministério em seu quarto mandato. Pereira afirmou que tomou a decisão por respeito ao eleitorado de centro-direita de seu partido, o Republicanos, negando ter sofrido pressões externas.",
-    "pontos": [
-     "Marcos Pereira recusa convite para o ministério do governo Lula.",
-     "Decisão foi motivada por respeito ao eleitorado de centro-direita do Republicanos.",
-     "Movimento ocorre em meio a articulações de Lula para ampliar sua base no Congresso."
-    ],
-    "enquadramentos": {
-     "7a0ea19c62c3": "Foca na justificativa de Pereira de respeito ao eleitor de centro-direita e cita divisões internas no Republicanos.",
-     "6effd7e8c9cd": "Detalha as negociações ministeriais do governo Lula e a oposição prévia de Tarcísio de Freitas à entrada do partido."
-    },
-    "usado_em": 1797991348.6079304
-   },
-   "1defaa7e284fa83e": {
-    "resumo": "O senador Jaques Wagner minimizou declarações de Fernando Haddad sobre a ausência de candidaturas do PT nordestino em 2018, classificando-as como um momento de ciúme. Haddad havia criticado a falta de reivindicação regional, gerando reações de governistas que defenderam o peso político do Nordeste.",
-    "pontos": [
-     "Jaques Wagner classifica fala de Fernando Haddad sobre o PT nordestino como ciúme.",
-     "Haddad havia criticado falta de nomes do Nordeste para a presidência em 2018.",
-     "Outros aliados governistas também reagiram, cobrando reconhecimento à região."
-    ],
-    "enquadramentos": {
-     "31ffc09c5733": "Destaca a resposta de Jaques Wagner e relembra as divergências estratégicas de 2018 dentro do partido.",
-     "7efc79a50032": "Amplia a repercussão incluindo críticas de outros governistas do Nordeste às declarações de Haddad."
-    },
-    "usado_em": 1797991348.607931
-   },
-   "6f881e9dbc3fcbe2": {
-    "resumo": "Negociações de Lula para entregar ministérios ao Centrão podem beneficiar a candidatura oposicionista de Rogério Marinho à presidência do Senado. Aliados de Marinho mostram otimismo com contagens de votos, enquanto analistas apontam que a distribuição de cargos reduz o controle do Planalto sobre dissidências parlamentares.",
-    "pontos": [
-     "Aproximação de Lula com o Centrão pode favorecer Rogério Marinho na disputa do Senado.",
-     "Aliados de Marinho estimam alta adesão à sua candidatura contra Davi Alcolumbre.",
-     "Voto secreto e cargos ministeriais dificultam controle de governistas pelo Planalto."
-    ],
-    "enquadramentos": {
-     "5ad3aa0adcdd": "Analisa como a entrega de ministérios ao Centrão enfraquece o controle governista sobre senadores devido ao voto secreto.",
-     "2ee81e230cfe": "Foca nos cálculos de votos da campanha de Marinho e nos riscos trazidos por disputas judiciais de parlamentares eleitos."
-    },
-    "usado_em": 1797991348.6079311
    },
    "3310688750457c89": {
     "resumo": "O senador Flávio Bolsonaro foi alvo de uma operação da Polícia Federal autorizada pelo ministro Alexandre de Moraes, do STF, para investigar um suposto esquema de lavagem de dinheiro com bets. Flávio classificou a ação como perseguição e tentativa de destruir sua reputação. A oposição, na figura do senador Rogério Marinho, criticou a seletividade da Justiça. As investigações apontam movimentações financeiras elevadas envolvendo o parlamentar e o advogado Willer Tomaz.",
@@ -5009,7 +4614,7 @@
     "enquadramentos": {
      "38d25eb61523": "Detalha o boletim médico e o histórico recente de internações de José Sarney, enfatizando a cautela médica devido à idade e comorbidades."
     },
-    "usado_em": 1798242543.8662474
+    "usado_em": 1798262044.7646663
    },
    "df3fc76ce2927f84": {
     "resumo": "Análises de fim de ano apontam que 2026 foi marcado por fortes crises institucionais e tensões envolvendo o Supremo Tribunal Federal, investigações criminais e medidas do Poder Executivo. Veículos destacam que a atuação das instituições e o peso de figuras públicas evidenciam impasses na aplicação de regras no país, contrastando com períodos anteriores da política nacional.",
@@ -5118,7 +4723,7 @@
      "c308c56dc903": "Destaca a piora histórica e relaciona o contexto do Congresso a tentativas de ressuscitar a doação empresarial de campanhas.",
      "d382dcc36b3b": "Foca nos dados objetivos da pesquisa do Datafolha e nas expectativas para a próxima legislatura e crescimento do PT."
     },
-    "usado_em": 1798242543.8662438
+    "usado_em": 1798262044.7646613
    },
    "b17ed78601496946": {
     "resumo": "Em pronunciamento de Natal em rede nacional, o presidente Lula fez um balanço de seu governo e detalhou promessas para 2027. Ele destacou a criação do Ministério da Segurança Pública, tarifa zero no transporte aos finais de semana e a isenção de impostos na cesta básica. Lula também celebrou o fim da escala 6x1 e a proibição das apostas.",
@@ -5157,7 +4762,7 @@
     "enquadramentos": {
      "68b2a7fb527c": "Detalha os relatórios do Coaf, as transferências atípicas e o contexto das investigações das operações Vérnix e Pegaso envolvendo o PCC."
     },
-    "usado_em": 1798242543.8662493
+    "usado_em": 1798262044.764669
    },
    "42651fbc5bbdeaec": {
     "resumo": "A governadora do Distrito Federal, Celina Leão, sancionou uma lei que cria uma empresa estatal temporária para reestruturar o Banco de Brasília (BRB). A medida busca absorver passivos decorrentes de operações fraudulentas do Banco Master. A criação da estatal ocorreu após o governo federal descartar a federalização do banco.",
@@ -5169,7 +4774,7 @@
     "enquadramentos": {
      "07f39ceb2f4a": "Destaca a articulação política entre o governo local e a negativa do governo federal em nacionalizar o ônus da crise bancária."
     },
-    "usado_em": 1798242543.8662496
+    "usado_em": 1798262044.7646706
    },
    "07a07314ee5f8753": {
     "resumo": "O governo de Minas Gerais solicitou ao Supremo Tribunal Federal que o ministro Gilmar Mendes seja o relator de uma nova ação para abater R$ 35,86 bilhões de sua dívida com a União. O estado acusa o governo federal de retardar a avaliação de bens oferecidos no âmbito do programa Propag, mantendo cobranças sobre o valor total.",
@@ -5181,7 +4786,7 @@
     "enquadramentos": {
      "dfecc9752994": "Enquadra o pedido jurídico detalhando o histórico de atritos públicos e o uso do argumento de prevenção processual pelo estado."
     },
-    "usado_em": 1798242543.86625
+    "usado_em": 1798262044.7646723
    },
    "39692db4b403d1aa": {
     "resumo": "A Anvisa determinou a proibição da comercialização de produtos específicos, incluindo um alvejante, esmaltes e um finalizador de cabelo, conforme divulgado por veículos de imprensa em avisos aos consumidores.",
@@ -5218,6 +4823,105 @@
      "2e3563e3407b": "Apresenta um guia prático de esoterismo detalhando o simbolismo das cores de velas para o ano de 2027."
     },
     "usado_em": 1798242543.8662512
+   },
+   "dcf4ec44d2a8afc5": {
+    "resumo": "O procurador-geral da República, Paulo Gonet, pediu ao STF o afastamento do ministro André Mendonça da relatoria do caso Master ou a realização de novo sorteio excluindo ministros citados pela Polícia Federal. O pedido gerou forte repercussão e críticas de políticos e analistas devido à contradição de afastar Mendonça, que não tem relevância penal em relatório da PF, enquanto o próprio Gonet é citado no caso. O presidente do STF, Edson Fachin, afirmou que a solicitação será analisada com rigor jurídico.",
+    "pontos": [
+     "PGR pede afastamento de André Mendonça do caso Master ou novo sorteio.",
+     "Relatório da PF não apontou relevância penal nas menções a Mendonça.",
+     "Analistas e políticos apontam contradição e cobram impedimento do próprio PGR.",
+     "Fachin declarou que o pedido será analisado com rigor jurídico."
+    ],
+    "enquadramentos": {
+     "92b05860f49e": "Enfatiza a reação negativa da oposição e de comentaristas, classificando a iniciativa da PGR como inédita e questionando sua coerência.",
+     "04b15f2dfc3d": "Trata o fato de forma breve, destacando a promessa do presidente do STF, Edson Fachin, de analisar o pleito com rigor jurídico.",
+     "0329290a1e99": "Foca nas críticas e contradições do ato, destacando que o próprio PGR possui vínculos com o banqueiro citado e deveria se declarar impedido.",
+     "4d222811134f": "Apresenta o pedido em tom informativo e formal, detalhando os argumentos técnicos e cautelares apresentados pela PGR para evitar anulações."
+    },
+    "usado_em": 1798262044.7646644
+   },
+   "272fb39e0680913b": {
+    "resumo": "Artigos e crônicas publicados por diferentes veículos abordam temas variados, desde memórias familiares de refugiados e o impacto histórico de imigrações até análises sobre a crise institucional no Brasil e o panorama político para o ano de 2026. Os textos refletem sobre a relação entre as instituições, o impacto de operações judiciais e as transformações sociais e políticas no país.",
+    "pontos": [
+     "Relato biográfico sobre a imigração de judeus iraquianos para Israel e o Brasil.",
+     "Análise crítica sobre a atuação das instituições brasileiras e o sistema de justiça em 2026.",
+     "Discussão sobre os reflexos de grandes operações na relação entre os Poderes."
+    ],
+    "enquadramentos": {
+     "71e923f49ebc": "Usa um tom memorialista e pessoal para contar a trajetória de refúgio e adaptação familiar entre o Oriente Médio, Israel e o Brasil.",
+     "7f2584da7d85": "Adota um tom crítico e institucional, comparando os impactos da Operação Lava Jato com as investigações recentes do Banco Master no STF.",
+     "6952fde393d1": "Aborda brevemente a persistência de grupos políticos em pautas de anistia, focando na repercussão da dosimetria."
+    },
+    "usado_em": 1798262044.7646651
+   },
+   "5cdb0830e4b154f7": {
+    "resumo": "Em pronunciamento de Natal em rede nacional, o presidente Luiz Inácio Lula da Silva celebrou conquistas de seu governo, como o fim da escala 6x1 e a proibição das bets, e reafirmou promessas sociais para 2027. Entre as medidas anunciadas estão a tarifa zero no transporte público aos finais de semana, isenção de imposto de renda para quem ganha até R$ 5 mil e ações na saúde e segurança pública. Lula também admitiu que o custo de vida e a inflação dos alimentos continuam altos.",
+    "pontos": [
+     "Lula faz balanço positivo e anuncia ampliação de gastos sociais e tarifa zero para 2027.",
+     "Presidente celebra proibição das bets e o fim da escala de trabalho 6x1.",
+     "Reconhece custo de vida alto, mas promete baratear alimentos com fim de imposto na cesta básica.",
+     "Anuncia foco em segurança pública com a criação de um novo ministério."
+    ],
+    "enquadramentos": {
+     "3e8f44a4d657": "Destaca as promessas de gastos sociais e a tarifa zero, apontando a falta de explicações do governo sobre o controle da dívida pública.",
+     "5551a6a72678": "Foca no reconhecimento presidencial sobre o custo de vida e nas promessas de melhorias na saúde pública e segurança.",
+     "bfd7bbb9c1f1": "Enfatiza a celebração do fim das bets e da escala 6x1, além de destacar planos para a indústria nacional e minerais estratégicos."
+    },
+    "usado_em": 1798262044.7646675
+   },
+   "950a6dbbf57315bf": {
+    "resumo": "Um incêndio em uma casa de repouso em Porto Belo, no litoral norte de Santa Catarina, deixou ao menos 13 mortos na noite de Natal. Outras sete ou oito pessoas foram resgatadas com vida e encaminhadas a hospitais da região. O Corpo de Bombeiros controlou as chamas após ampla mobilização de viaturas, enquanto forças de segurança e órgãos municipais isolaram a área e iniciaram as investigações. O governador Jorginho Mello decretou luto oficial no estado.",
+    "pontos": [
+     "Incêndio em lar de idosos em Porto Belo (SC) causa a morte de 13 pessoas na noite de Natal.",
+     "Sete a oito sobreviventes foram resgatados e levados a hospitais.",
+     "Corpo de Bombeiros mobilizou diversas viaturas e controlou as chamas.",
+     "Governo estadual decretou luto oficial e autoridades investigam o caso."
+    ],
+    "enquadramentos": {
+     "4cc52e0f7f16": "Foca na reação oficial do governo estadual, destacando o decreto de luto oficial assinado pelo governador Jorginho Mello.",
+     "49289ff78199": "Detalha a ocorrência com base nas informações dos bombeiros, destacando a mobilização de socorro e a atuação integrada dos órgãos de segurança.",
+     "ebe92990a90d": "Apresenta apenas a manchete informativa sobre o número de vítimas fatais e a localização do sinistro."
+    },
+    "usado_em": 1798262044.7646677
+   },
+   "41bee9d4ebca8ca3": {
+    "resumo": "O governo brasileiro, sob a gestão do presidente Lula, enviou uma missão e ajuda humanitária ao Paraguai para auxiliar a população afetada por graves enchentes que atingem o país vizinho.",
+    "pontos": [
+     "Brasil envia ajuda humanitária ao Paraguai devido a enchentes.",
+     "Missão foi enviada pelo governo brasileiro para prestar assistência às vítimas."
+    ],
+    "enquadramentos": {
+     "46818fc71b07": "Noticia de forma sucinta o envio de apoio logístico e humanitário pelo Brasil para socorrer as vítimas das enchentes paraguaias.",
+     "638852939b42": "Enfatiza a ação direta do presidente Lula no envio da missão humanitária ao país vizinho."
+    },
+    "usado_em": 1798262044.764668
+   },
+   "2b2aeb27cb1d77cf": {
+    "resumo": "Diante de tensões geopolíticas e da possibilidade de uma ação militar dos Estados Unidos, o regime de Cuba acionou sirenes de alerta aéreo, realizou exercícios de abrigo em escolas e reforçou a presença militar em cidades como Guantánamo. Enquanto Washington enviou fuzileiros navais para exercícios na base de Guantánamo Bay e o presidente Donald Trump indicou expectativa de mudanças na ilha, analistas apontam a fragilidade militar e a grave crise econômica e de abastecimento enfrentada pelos cubanos.",
+    "pontos": [
+     "Cuba realiza exercícios militares e aciona sirenes diante de temor de ação dos EUA.",
+     "EUA enviam fuzileiros para a base de Guantánamo e indicam expectativa de mudanças na ilha.",
+     "Analistas destacam a fragilidade militar e o colapso econômico do regime cubano."
+    ],
+    "enquadramentos": {
+     "5dbe3d3e5fa8": "Detalha a mobilização defensiva do regime cubano e contrasta com a precariedade militar da ilha e a crise econômica vivida pela população.",
+     "106aed4e0226": "Foca na movimentação militar norte-americana, destacando o flagrante de um navio de guerra próximo à costa cubana."
+    },
+    "usado_em": 1798262044.764673
+   },
+   "f36e64375437de2b": {
+    "resumo": "O Brasil celebra o Natal sob forte onda de calor, com temperaturas elevadas registradas em diversas capitais. O Rio de Janeiro atingiu 36,7°C e registrou aumento nos atendimentos de saúde relacionados ao calor, enquanto São Paulo marcou 33,4°C após atingir um recorde de 36,2°C na véspera, a maior temperatura em três anos. Autoridades locais emitiram alertas de perigo devido às altas temperaturas, com previsão de persistência do calor antes da chegada de uma frente fria.",
+    "pontos": [
+     "Onda de calor afeta várias capitais brasileiras durante o feriado de Natal.",
+     "Rio de Janeiro registra alta nos atendimentos de saúde e temperaturas acima de 36°C.",
+     "São Paulo atinge recordes de temperatura para o período de três anos.",
+     "Prefeituras emitem alertas e adotam medidas de apoio à população."
+    ],
+    "enquadramentos": {
+     "b3c8cdebee16": "Usa o contexto festivo de viagens de Natal para focar nas condições de trânsito das rodovias paulistas.",
+     "22f08dbe6020": "Enfatiza a onda de calor extremo associada a eventos climáticos e faz paralelo com o cenário político e institucional do país."
+    },
+    "usado_em": 1798262044.7646735
    }
   }
  }
