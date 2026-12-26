@@ -1285,7 +1285,7 @@
     {
      "id": 560710,
      "data": "2026-12-26T17:30:00Z",
-     "status": "IN_PLAY",
+     "status": "FINISHED",
      "rodada": 17,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1300,8 +1300,8 @@
       "sigla": "LIV",
       "escudo": "https://crests.football-data.org/64.png"
      },
-     "gols_casa": 0,
-     "gols_fora": 0,
+     "gols_casa": 1,
+     "gols_fora": 1,
      "liga": "PL"
     },
     {
@@ -3004,5 +3004,5 @@
    }
   ]
  },
- "atualizado_em": "2026-12-26T17:52:03.234582+00:00"
+ "atualizado_em": "2026-12-26T19:39:03.871088+00:00"
 }
