@@ -1175,7 +1175,7 @@
     {
      "id": 560702,
      "data": "2026-12-26T12:30:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 17,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1190,14 +1190,14 @@
       "sigla": "LEE",
       "escudo": "https://crests.football-data.org/341.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 2,
+     "gols_fora": 0,
      "liga": "PL"
     },
     {
      "id": 560708,
      "data": "2026-12-26T15:00:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "rodada": 17,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1212,14 +1212,14 @@
       "sigla": "BHA",
       "escudo": "https://crests.football-data.org/397.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 0,
+     "gols_fora": 1,
      "liga": "PL"
     },
     {
      "id": 560709,
      "data": "2026-12-26T15:00:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "rodada": 17,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1234,14 +1234,14 @@
       "sigla": "BOU",
       "escudo": "https://crests.football-data.org/bournemouth.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 0,
+     "gols_fora": 0,
      "liga": "PL"
     },
     {
      "id": 560705,
      "data": "2026-12-26T15:00:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "rodada": 17,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1256,14 +1256,14 @@
       "sigla": "SUN",
       "escudo": "https://crests.football-data.org/71.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 0,
+     "gols_fora": 0,
      "liga": "PL"
     },
     {
      "id": 560711,
      "data": "2026-12-26T15:00:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "rodada": 17,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1278,8 +1278,8 @@
       "sigla": "BRE",
       "escudo": "https://crests.football-data.org/402.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 0,
+     "gols_fora": 0,
      "liga": "PL"
     },
     {
@@ -3004,5 +3004,5 @@
    }
   ]
  },
- "atualizado_em": "2026-12-25T19:04:20.780281+00:00"
+ "atualizado_em": "2026-12-26T15:13:37.043055+00:00"
 }
