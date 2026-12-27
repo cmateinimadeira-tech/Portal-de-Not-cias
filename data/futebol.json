@@ -1351,7 +1351,7 @@
     {
      "id": 560703,
      "data": "2026-12-27T16:30:00Z",
-     "status": "IN_PLAY",
+     "status": "FINISHED",
      "rodada": 17,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1373,7 +1373,7 @@
     {
      "id": 560704,
      "data": "2026-12-27T19:00:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 17,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1388,8 +1388,8 @@
       "sigla": "ARS",
       "escudo": "https://crests.football-data.org/57.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 1,
+     "gols_fora": 1,
      "liga": "PL"
     },
     {
@@ -3026,5 +3026,5 @@
    }
   ]
  },
- "atualizado_em": "2026-12-27T18:15:42.148548+00:00"
+ "atualizado_em": "2026-12-27T21:23:13.535996+00:00"
 }
