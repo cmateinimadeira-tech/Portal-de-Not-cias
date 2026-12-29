@@ -1395,7 +1395,7 @@
     {
      "id": 560719,
      "data": "2026-12-29T19:30:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "rodada": 18,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1410,14 +1410,14 @@
       "sigla": "BHA",
       "escudo": "https://crests.football-data.org/397.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 1,
+     "gols_fora": 1,
      "liga": "PL"
     },
     {
      "id": 560716,
      "data": "2026-12-29T19:30:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "rodada": 18,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1432,14 +1432,14 @@
       "sigla": "LEE",
       "escudo": "https://crests.football-data.org/341.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 0,
+     "gols_fora": 3,
      "liga": "PL"
     },
     {
      "id": 560720,
      "data": "2026-12-29T20:15:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "rodada": 18,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1454,8 +1454,8 @@
       "sigla": "MCI",
       "escudo": "https://crests.football-data.org/65.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 0,
+     "gols_fora": 0,
      "liga": "PL"
     },
     {
@@ -3491,5 +3491,5 @@
    }
   ]
  },
- "atualizado_em": "2026-12-28T23:01:58.429641+00:00"
+ "atualizado_em": "2026-12-29T20:24:20.311846+00:00"
 }
