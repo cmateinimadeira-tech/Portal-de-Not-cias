@@ -1307,7 +1307,7 @@
     {
      "id": 560712,
      "data": "2026-12-30T19:30:00Z",
-     "status": "IN_PLAY",
+     "status": "FINISHED",
      "rodada": 18,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1323,13 +1323,13 @@
       "escudo": "https://crests.football-data.org/57.png"
      },
      "gols_casa": 1,
-     "gols_fora": 1,
+     "gols_fora": 2,
      "liga": "PL"
     },
     {
      "id": 560721,
      "data": "2026-12-30T19:30:00Z",
-     "status": "IN_PLAY",
+     "status": "FINISHED",
      "rodada": 18,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1345,13 +1345,13 @@
       "escudo": "https://crests.football-data.org/bournemouth.png"
      },
      "gols_casa": 0,
-     "gols_fora": 0,
+     "gols_fora": 2,
      "liga": "PL"
     },
     {
      "id": 560717,
      "data": "2026-12-30T19:30:00Z",
-     "status": "IN_PLAY",
+     "status": "FINISHED",
      "rodada": 18,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1366,14 +1366,14 @@
       "sigla": "SUN",
       "escudo": "https://crests.football-data.org/71.png"
      },
-     "gols_casa": 1,
+     "gols_casa": 2,
      "gols_fora": 0,
      "liga": "PL"
     },
     {
      "id": 560713,
      "data": "2026-12-30T19:30:00Z",
-     "status": "IN_PLAY",
+     "status": "FINISHED",
      "rodada": 18,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1388,14 +1388,14 @@
       "sigla": "BRE",
       "escudo": "https://crests.football-data.org/402.png"
      },
-     "gols_casa": 0,
-     "gols_fora": 1,
+     "gols_casa": 1,
+     "gols_fora": 3,
      "liga": "PL"
     },
     {
      "id": 560715,
      "data": "2026-12-30T19:30:00Z",
-     "status": "IN_PLAY",
+     "status": "FINISHED",
      "rodada": 18,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1410,14 +1410,14 @@
       "sigla": "NOT",
       "escudo": "https://crests.football-data.org/351.png"
      },
-     "gols_casa": 1,
-     "gols_fora": 0,
+     "gols_casa": 2,
+     "gols_fora": 2,
      "liga": "PL"
     },
     {
      "id": 560718,
      "data": "2026-12-30T20:15:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 18,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1432,14 +1432,14 @@
       "sigla": "CHE",
       "escudo": "https://crests.football-data.org/61.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 0,
+     "gols_fora": 4,
      "liga": "PL"
     },
     {
      "id": 560714,
      "data": "2026-12-30T20:15:00Z",
-     "status": "TIMED",
+     "status": "FINISHED",
      "rodada": 18,
      "fase": "REGULAR_SEASON",
      "casa": {
@@ -1454,8 +1454,8 @@
       "sigla": "LIV",
       "escudo": "https://crests.football-data.org/64.png"
      },
-     "gols_casa": null,
-     "gols_fora": null,
+     "gols_casa": 2,
+     "gols_fora": 5,
      "liga": "PL"
     },
     {
@@ -3711,5 +3711,5 @@
    }
   ]
  },
- "atualizado_em": "2026-12-30T19:56:08.111002+00:00"
+ "atualizado_em": "2026-12-30T22:24:37.198599+00:00"
 }
