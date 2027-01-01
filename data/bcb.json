@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T20:16:14.059108+00:00",
+ "atualizado_em": "2027-01-01T20:33:05.586757+00:00",
  "selic": {
   "valor": 13.75,
   "anterior": 14.0,
@@ -26,39 +26,39 @@
  },
  "focus": {
   "data": "2026-12-24",
-  "ano": 2026,
+  "ano": 2027,
   "linhas": [
    {
     "rotulo": "IPCA",
     "unidade": "%",
-    "ano": 5.2133,
-    "ano_4sem": 5.1716,
-    "prox": 5.3818,
-    "prox_4sem": 5.1877
+    "ano": 5.3818,
+    "ano_4sem": 5.1877,
+    "prox": 4.0952,
+    "prox_4sem": 4.0109
    },
    {
     "rotulo": "Selic fim de ano",
     "unidade": "% a.a.",
-    "ano": null,
-    "ano_4sem": 13.75,
-    "prox": 12.75,
-    "prox_4sem": 13.0
+    "ano": 12.75,
+    "ano_4sem": 13.0,
+    "prox": 11.0,
+    "prox_4sem": 11.25
    },
    {
     "rotulo": "PIB",
     "unidade": "%",
-    "ano": 1.6725,
-    "ano_4sem": 1.6997,
-    "prox": 0.6,
-    "prox_4sem": 0.8988
+    "ano": 0.6,
+    "ano_4sem": 0.8988,
+    "prox": 1.6,
+    "prox_4sem": 1.69
    },
    {
     "rotulo": "Dólar fim de ano",
     "unidade": "R$",
-    "ano": 5.675,
-    "ano_4sem": 5.6,
-    "prox": 5.55,
-    "prox_4sem": 5.5
+    "ano": 5.55,
+    "ano_4sem": 5.5,
+    "prox": 5.6,
+    "prox_4sem": 5.506
    }
   ],
   "fonte": "https://www.bcb.gov.br/publicacoes/focus"
