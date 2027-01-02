@@ -1,462 +1,617 @@
 {
  "macro": {
-  "chave": "ceaee888ab0ebb79",
+  "chave": "f12dac08d57551df",
   "grupos": [
    {
-    "titulo": "Ataques dos EUA e de Israel contra o Irã e reações internacionais",
+    "titulo": "Sorteio e resultados da Mega da Virada 2026",
     "ids": [
-     "0016f42221da",
-     "e4347cbc3151",
-     "b808fc9d3a8e",
-     "b6e7d3b25eab",
-     "506b58c6897a",
-     "3dcfb47004ac",
-     "c3ff1795736e"
+     "983b50e21718",
+     "6400043cdd6d",
+     "333db515698b",
+     "ecb884a6a53b"
     ]
    },
    {
-    "titulo": "Acidente e morte de idoso atropelado em São Paulo",
+    "titulo": "Novas regras e perdão de dívidas para MEIs em 2027",
     "ids": [
-     "b028f93ba70d"
+     "eebd0659e3eb",
+     "72f7e0bf2f93"
     ]
    },
    {
-    "titulo": "Verão e reportagens de turismo e lazer",
+    "titulo": "Novidades da novela Até Onde Ele Vai",
     "ids": [
-     "1cee2e63f2b9"
+     "1cf2b5f7e2de",
+     "653986f605e2"
     ]
    },
    {
-    "titulo": "Reflexões filosóficas e comportamento",
+    "titulo": "Vetos de Lula na LDO",
+    "ids": [
+     "8a3e8adca081",
+     "c8a06db2b1dc"
+    ]
+   },
+   {
+    "titulo": "Irã pede reunião de emergência do Conselho de Segurança após ataques de EUA e Israel",
+    "ids": [
+     "717aa4ab26f0"
+    ]
+   },
+   {
+    "titulo": "Caça-Palavras: Acerte ou Caia - Desafio do dia 02/01/2027",
+    "ids": [
+     "914bdb053644"
+    ]
+   },
+   {
+    "titulo": "Palavras Cruzadas: Acerte ou Caia - Desafio do dia 02/01/2027",
+    "ids": [
+     "477962612d2e"
+    ]
+   },
+   {
+    "titulo": "AeroPark Camboriú projeta início das obras em 2027",
+    "ids": [
+     "06b1dca78b27"
+    ]
+   },
+   {
+    "titulo": "Gente como a gente! Gottino prova que não manda em nada em casa e recebe apoio de outros homens: ‘Entendemos perfeitamente’",
+    "ids": [
+     "83d862fc03bf"
+    ]
+   },
+   {
+    "titulo": "Alfredo Amaral anuncia reunião de peões e deixa mistério no ar: ‘Quem será que vem?’",
+    "ids": [
+     "5cf2434c486b"
+    ]
+   },
+   {
+    "titulo": "Quem é Tûba Büyüküstün? A protagonista de Destinos Cruzados",
+    "ids": [
+     "555a854b08da"
+    ]
+   },
+   {
+    "titulo": "Conheça a história da novela turca Destinos Cruzados",
+    "ids": [
+     "eca83e7bd807"
+    ]
+   },
+   {
+    "titulo": "Casado com outra! Aras recupera a memória e se lembra de Leyla em Iludida",
+    "ids": [
+     "7c7e7989ba7c"
+    ]
+   },
+   {
+    "titulo": "Vídeo: EUA dizem ter usado “mãe de todas as bombas” na retomada dos ataques ao Irã",
+    "ids": [
+     "7118c53497a0"
+    ]
+   },
+   {
+    "titulo": "Líder do Parlamento iraniano promete “golpes devastadores” a EUA e Israel",
+    "ids": [
+     "3b3edc1c4ad8"
+    ]
+   },
+   {
+    "titulo": "Arteta chama Declan Rice de 'termômetro'",
+    "ids": [
+     "505bb2fbbf98"
+    ]
+   },
+   {
+    "titulo": "Inmet emite alerta amarelo de tempestade para 12 estados; veja as cidades",
+    "ids": [
+     "6e0703d09ede"
+    ]
+   },
+   {
+    "titulo": "Instalação nuclear de Fordow é alvo de ataque dos EUA e de Israel, informa imprensa iraniana",
+    "ids": [
+     "6f6a5867c154"
+    ]
+   },
+   {
+    "titulo": "Defesa Civil emite alerta severo de chuvas intensas em Santa Catarina; veja as cidades",
+    "ids": [
+     "ba621440a848"
+    ]
+   },
+   {
+    "titulo": "Trump: EUA atingiram local onde estava o Líder Supremo do Irã, Mojtaba Khamenei",
+    "ids": [
+     "cc889b46f80a"
+    ]
+   },
+   {
+    "titulo": "Israel afirma ter atingido centenas de alvos no Irã",
+    "ids": [
+     "8cc1889bb39c"
+    ]
+   },
+   {
+    "titulo": "Ataques ao Irã: o que se sabe até agora sobre a nova ofensiva de EUA e Israel",
+    "ids": [
+     "83e795bfd979"
+    ]
+   },
+   {
+    "titulo": "Irã lança mísseis contra países do Golfo após ataques de EUA e Israel",
+    "ids": [
+     "9885d5111e2b"
+    ]
+   },
+   {
+    "titulo": "Previsão do tempo hoje para São Miguel dos Milagres (AL): Muitas nuvens durante o dia; chuva isolada à noite",
+    "ids": [
+     "f80bf4cd2ae1"
+    ]
+   },
+   {
+    "titulo": "Previsão do tempo hoje para Vitória (ES): Muitas nuvens, com máxima de 31°C",
+    "ids": [
+     "1173b2fcf3a5"
+    ]
+   },
+   {
+    "titulo": "Previsão do tempo hoje em Campos do Jordão (SP)",
+    "ids": [
+     "774dda3cbc91"
+    ]
+   },
+   {
+    "titulo": "Previsão do tempo hoje para Parnaíba (PI): Muitas nuvens de manhã e à noite; poucas nuvens à tarde",
+    "ids": [
+     "130718817fce"
+    ]
+   },
+   {
+    "titulo": "Previsão do tempo hoje para Cabo Frio (RJ): Muitas nuvens de manhã e à noite; chuva isolada à tarde",
+    "ids": [
+     "c60aa0eaab7b"
+    ]
+   },
+   {
+    "titulo": "Previsão do tempo hoje para Santarém (PA): Muitas nuvens, com máxima de 37°C",
+    "ids": [
+     "0efba5fc9e7c"
+    ]
+   },
+   {
+    "titulo": "Previsão do tempo hoje para Parintins (AM): Muitas nuvens com chuva isolada, com máxima de 36°C",
+    "ids": [
+     "053a9863e776"
+    ]
+   },
+   {
+    "titulo": "Previsão do tempo hoje em Balneário Camboriú (SC)",
+    "ids": [
+     "82f6e1a3f369"
+    ]
+   },
+   {
+    "titulo": "Previsão do tempo hoje para Ouro Preto (MG): Claro de manhã; poucas nuvens à tarde e à noite",
+    "ids": [
+     "c5a9b7e61632"
+    ]
+   },
+   {
+    "titulo": "Previsão do tempo hoje em Paraty (RJ)",
+    "ids": [
+     "27b1585f6012"
+    ]
+   },
+   {
+    "titulo": "Irã divulga imagens dos ataques com drones e mísseis realizados contra Israel",
+    "ids": [
+     "a8ad27ffa0d7"
+    ]
+   },
+   {
+    "titulo": "Relatório de inteligência dos EUA indica que Irã continua a aprimorar meios para promover guerra química e biológica",
+    "ids": [
+     "9d30080cf1b2"
+    ]
+   },
+   {
+    "titulo": "Ataques matam dois nomes do alto escalão do Irã; destino do líder supremo é incerto",
+    "ids": [
+     "b40e712ef3f7"
+    ]
+   },
+   {
+    "titulo": "Trump descarta acordo com o Irã e diz que ofensiva não tem prazo para acabar",
+    "ids": [
+     "87917013407d"
+    ]
+   },
+   {
+    "titulo": "Abono salarial PIS/Pasep 2027: veja calendário, quem tem direito e as regras para receber",
+    "ids": [
+     "46da8d5cda1b"
+    ]
+   },
+   {
+    "titulo": "Estoques de algumas armas dos EUA estão em níveis \"perigosamente baixos\" após combates anteriores contra o Irã",
+    "ids": [
+     "c3ef0d691ff0"
+    ]
+   },
+   {
+    "titulo": "Trump e primeiro-ministro israelense, Eisenkot discutiram ataque ao Irã por semanas, afirma autoridade israelense",
+    "ids": [
+     "1ebbcf384438"
+    ]
+   },
+   {
+    "titulo": "Premiê de Israel diz que operação contra o Irã levará tempo",
+    "ids": [
+     "e9a805c75631"
+    ]
+   },
+   {
+    "titulo": "Ministério das Relações Exteriores do Irã diz que ataque dos EUA é \"violação flagrante\" da Carta da ONU",
+    "ids": [
+     "a6df5a4ad40c"
+    ]
+   },
+   {
+    "titulo": "Trump afirma que os EUA “provavelmente” atacarão o Monte Pickaxe “antes que tudo termine”",
+    "ids": [
+     "f702b9e8b8e4"
+    ]
+   },
+   {
+    "titulo": "Israel alerta pela 7ª vez sobre mísseis vindos do Irã e pede para população se proteger; sistemas de defesa foram acionados",
+    "ids": [
+     "e70498d8194b"
+    ]
+   },
+   {
+    "titulo": "Saiba quais equipamentos, caças e navios os EUA estão utilizando para atacar o Irã",
+    "ids": [
+     "cb1f46181887"
+    ]
+   },
+   {
+    "titulo": "Mudança de regime não é o objetivo, diz agente do Exército de Israel sobre ataques ao Irã",
+    "ids": [
+     "95419aa55aa8"
+    ]
+   },
+   {
+    "titulo": "- Reuters",
+    "ids": [
+     "c32292cb4b97"
+    ]
+   },
+   {
+    "titulo": "Bilionário mais rico da Índia, Gautam Adani quer vender IA e computação como serviço",
+    "ids": [
+     "a3749d5adfe2"
+    ]
+   },
+   {
+    "titulo": "EUA e Israel lançam nova onda de ataques contra o Irã e reacendem conflito no Oriente Médio",
+    "ids": [
+     "1c89e4e0f0ab"
+    ]
+   },
+   {
+    "titulo": "Ataques de EUA e Israel levantam dúvidas sobre líder supremo do Irã",
+    "ids": [
+     "278cd2d0b497"
+    ]
+   },
+   {
+    "titulo": "Sem reformas estruturais, estamos caminhando para a recessão, a inflação ou ambas",
+    "ids": [
+     "6be7f44e5ef7"
+    ]
+   },
+   {
+    "titulo": "Com mercados fechados, Bitcoin cai 5% após novos ataques ao Irã",
+    "ids": [
+     "4b203cc2d87c"
+    ]
+   },
+   {
+    "titulo": "Democratas preparam votação contra guerra no Irã e pedido de impeachment de Trump",
+    "ids": [
+     "7aa5154d4897"
+    ]
+   },
+   {
+    "titulo": "Quem é Mojtaba Khamenei, líder supremo do Irã que teria sido alvo de ataque de Israel",
+    "ids": [
+     "fc07a85e07c4"
+    ]
+   },
+   {
+    "titulo": "Trump confirma retomada de ataques dos EUA e Israel contra o Irã",
+    "ids": [
+     "5e06354b3aff"
+    ]
+   },
+   {
+    "titulo": "Ataques conjuntos de EUA e Israel contra o Irã foram retomados, diz funcionário de Washington",
+    "ids": [
+     "7d1602765e7c"
+    ]
+   },
+   {
+    "titulo": "EUA e Israel lançam novos ataques ao Irã, relata agência",
+    "ids": [
+     "b808fc9d3a8e"
+    ]
+   },
+   {
+    "titulo": "A paz é uma invenção humana?",
     "ids": [
      "6edf7ce49038"
     ]
    },
    {
-    "titulo": "Explosão de fogos de artifício causa mortes no interior de São Paulo",
-    "ids": [
-     "e17b95905862",
-     "e00844c6cc31"
-    ]
-   },
-   {
-    "titulo": "Sanção da LDO de 2027 e vetos de Lula a regras de despesas",
-    "ids": [
-     "4ac23a309b92",
-     "9df8c0000bcb",
-     "8a3e8adca081",
-     "c8a06db2b1dc",
-     "52579ae9c4e0"
-    ]
-   },
-   {
-    "titulo": "Desabamento de bar em Salvador que resultou na morte de médica",
-    "ids": [
-     "b1a177dcae66",
-     "9e09d251595d"
-    ]
-   },
-   {
-    "titulo": "Alertas da Defesa Civil e Inmet sobre temporais e condições climáticas",
-    "ids": [
-     "0cef326ac85a",
-     "3ea045cdbba8",
-     "6e0703d09ede",
-     "91bc0eddf7b9"
-    ]
-   },
-   {
-    "titulo": "Análises sobre o governo Lula e perspectivas políticas para 2030",
+    "titulo": "Análise: Lula busca legado e blindagem contra a falta de perspectiva de poder em 2030",
     "ids": [
      "d0c6db610ced"
     ]
    },
    {
-    "titulo": "Artigos genéricos e comunicados de agências de notícias",
-    "ids": [
-     "eed96ce5c2f4",
-     "20d0796bd8ba"
-    ]
-   },
-   {
-    "titulo": "Problemas técnicos com o Pix no Banco de Brasília (BRB)",
+    "titulo": "BRB segue com Pix fora do ar pelo 3º dia seguido após ocorrência de segurança",
     "ids": [
      "eb00f005e6e9"
     ]
    },
    {
-    "titulo": "Desculpas da Anthropic por compartilhamento de dados do Claude",
+    "titulo": "Anthropic se desculpa por compartilhar dados de conversas e de localização do Claude",
     "ids": [
-     "01b0fccc57cf"
+     "d745319b68bc"
     ]
    },
    {
-    "titulo": "Recaptura de Lindemberg Alves, assassino de Eloá, após 'saidinha'",
+    "titulo": "Irã contra-ataca com mísseis; Israel aciona sirenes e explosões são ouvidas em Tel Aviv",
     "ids": [
-     "c8d65f9f0e67",
-     "cc0f407fd947"
+     "dbf3273863f7"
     ]
    },
    {
-    "titulo": "Início da vigência das novas regras do salário-paternidade",
-    "ids": [
-     "9b8ce577c86e",
-     "b99e94d52a8a"
-    ]
-   },
-   {
-    "titulo": "Bombardeio colombiano contra reduto do cartel Conquistadores de la Sierra Nevada",
+    "titulo": "Colômbia bombardeia reduto de cartel de drogas e deixa 29 mortos, anuncia presidente",
     "ids": [
      "eec371c9ea6e"
     ]
    },
    {
-    "titulo": "Acidente de trabalho na montagem da estrutura para a posse presidencial",
+    "titulo": "Trabalhador cai durante montagem de estrutura para a posse de Lula e é hospitalizado",
     "ids": [
-     "ab22693b847b",
-     "770d6780a78a",
-     "9896fd53e002"
+     "ab22693b847b"
     ]
    },
    {
-    "titulo": "Telejornalismo e edições de notícias em vídeo",
+    "titulo": "Ataques dos EUA e de Israel contra o Irã: o que se sabe até agora",
     "ids": [
-     "42c197950e0f"
+     "065708bd0ad5"
     ]
    },
    {
-    "titulo": "Desempenho do Bitcoin e criptomoedas no mercado financeiro",
+    "titulo": "Líder supremo do Irã foi alvo de ataques dos EUA, diz jornal",
     "ids": [
-     "bcec782ffb5f"
+     "4dc867a1b322"
     ]
    },
    {
-    "titulo": "Ações solidárias e visitas a crianças hospitalizadas",
-    "ids": [
-     "e5639171a06a"
-    ]
-   },
-   {
-    "titulo": "Conteúdos em formato curto e curiosidades da internet",
-    "ids": [
-     "c8f54cb690c5",
-     "75ec718dfbc0",
-     "8bd40195f4cc",
-     "5004432b683f"
-    ]
-   },
-   {
-    "titulo": "Declarações de Cuba sobre drones e alegações envolvendo os EUA e o Irã",
-    "ids": [
-     "2a83fcda76d6",
-     "fbc35915cebc",
-     "3958404ba9e4"
-    ]
-   },
-   {
-    "titulo": "Portais de notícias e editorias gerais",
-    "ids": [
-     "47d48f521f88",
-     "6bd844a9ffa0"
-    ]
-   },
-   {
-    "titulo": "Enchentes e cheias no Paraguai devido ao fenômeno El Niño",
-    "ids": [
-     "bf5f13a4aa9c"
-    ]
-   },
-   {
-    "titulo": "Andamento judicial sobre acidente de lancha que vitimou o goleiro Diógenes",
-    "ids": [
-     "c23ea285b48e",
-     "09539d580082"
-    ]
-   },
-   {
-    "titulo": "Polêmica e proibição de bicicletas elétricas no Espírito Santo",
-    "ids": [
-     "363e8fad9aff"
-    ]
-   },
-   {
-    "titulo": "Retorno do jogador Raphael Veiga ao Palmeiras",
-    "ids": [
-     "0cb1dbc5936b"
-    ]
-   },
-   {
-    "titulo": "Análise política sobre o mapa da América Latina e eleições",
+    "titulo": "Como o mapa político da América Latina mudou em 2026 e o que esperar das urnas em 2027",
     "ids": [
      "c9738f58c665"
     ]
    },
    {
-    "titulo": "Atuação do vice-presidente Alckmin e segurança pública no Espírito Santo",
+    "titulo": "Trump confirma ataque dos EUA ao Irã e ameaça 'obliterar' infraestrutura do país",
     "ids": [
-     "4ef27e62bf94"
+     "c3ff1795736e"
     ]
    },
    {
-    "titulo": "Negociação da dívida de Minas Gerais e recusa da União pelo Propag",
+    "titulo": "União recusa ações da Cemig, MGI e Codemge para abater dívida de MG no âmbito do Propag",
     "ids": [
      "dd64a4a633a2"
     ]
    },
    {
-    "titulo": "Salários mínimos na América Latina e comparações econômicas regionais",
+    "titulo": "ANP define metas preliminares redução de emissões para distribuidoras de combustíveis em 2027",
     "ids": [
-     "c435576ec07b",
+     "086b3ca61705"
+    ]
+   },
+   {
+    "titulo": "Os maiores e menores salários mínimos da América Latina em dólar no início de 2027",
+    "ids": [
+     "c435576ec07b"
+    ]
+   },
+   {
+    "titulo": "Salário-paternidade começa a valer nesta sexta-feira; veja quem tem direito ao benefício",
+    "ids": [
+     "b99e94d52a8a"
+    ]
+   },
+   {
+    "titulo": "Brasil fecha 2026 com 9 dos 20 mais ricos da América Latina; Carlos Slim segue no topo",
+    "ids": [
      "e849150f950e"
     ]
    },
    {
-    "titulo": "Negociação de futebol frustrada entre São Paulo e Vasco envolvendo Adson",
-    "ids": [
-     "735e3201fae8"
-    ]
-   },
-   {
-    "titulo": "Metas de redução de emissões e oferta de blocos de petróleo",
-    "ids": [
-     "086b3ca61705",
-     "308bb928e2a8"
-    ]
-   },
-   {
-    "titulo": "Fim da isenção de Imposto de Renda para LCIs e LCAs",
-    "ids": [
-     "a4adcc85d71b"
-    ]
-   },
-   {
-    "titulo": "Estado de saúde do ex-presidente José Sarney após alta da UTI",
-    "ids": [
-     "a0f033744527"
-    ]
-   },
-   {
-    "titulo": "Eleição de Catherine Pollard para o comando da ONU",
-    "ids": [
-     "df32f6427ad8"
-    ]
-   },
-   {
-    "titulo": "Equilíbrio entre vida pessoal e profissional para executivos e CEOs",
-    "ids": [
-     "121d7d52124c"
-    ]
-   },
-   {
-    "titulo": "Posicionamento político e econômico do presidente argentino Javier Milei",
-    "ids": [
-     "3b3415a37429"
-    ]
-   },
-   {
-    "titulo": "Ameaça de tarifas de Donald Trump sobre veículos canadenses",
-    "ids": [
-     "5749ead0fcaa"
-    ]
-   },
-   {
-    "titulo": "Crise de falta de energia elétrica no Rio de Janeiro no início do ano",
-    "ids": [
-     "1366b51cf965"
-    ]
-   },
-   {
-    "titulo": "Condenação do ex-presidente do Panamá em caso de corrupção",
-    "ids": [
-     "b0200fc79590"
-    ]
-   },
-   {
-    "titulo": "Crescimento das vendas internacionais da montadora BYD",
-    "ids": [
-     "da134306c090"
-    ]
-   },
-   {
-    "titulo": "Propostas e debates sobre regulamentação e pausa no avanço da inteligência artificial",
-    "ids": [
-     "3a2f74937505"
-    ]
-   },
-   {
-    "titulo": "Emissão de dívidas por escolas de elite nos Estados Unidos",
-    "ids": [
-     "1923d0015009"
-    ]
-   },
-   {
-    "titulo": "Espetáculo de fogos e drones em comemorações de fim de ano",
-    "ids": [
-     "e4b34a04c1fc"
-    ]
-   },
-   {
-    "titulo": "Lições e retrospectivas do mercado financeiro e investimentos",
-    "ids": [
-     "188889a2f610",
-     "8e02f5ecec71"
-    ]
-   },
-   {
-    "titulo": "Efeitos de políticas de estímulo econômico e endividamento",
-    "ids": [
-     "2a1415f0e372"
-    ]
-   },
-   {
-    "titulo": "Avaliação de veículos e dicas de porta-malas para viagens",
-    "ids": [
-     "c5f7a21157fa"
-    ]
-   },
-   {
-    "titulo": "Calendários de pagamento e regras de impostos como IPVA, Bolsa Família e BPC/Loas",
-    "ids": [
-     "88d6918c4f51",
-     "940489a60279",
-     "00982c55cefa"
-    ]
-   },
-   {
-    "titulo": "Mudanças nas leis trabalhistas, previdenciárias e tributárias para empresas e MEIs",
-    "ids": [
-     "9772412fbece",
-     "10c3f10fabae",
-     "6400043cdd6d",
-     "72f7e0bf2f93",
-     "131a14715f5b"
-    ]
-   },
-   {
-    "titulo": "Retaliação da China após proibição de carros chineses nos Estados Unidos",
-    "ids": [
-     "1dc065a29a87"
-    ]
-   },
-   {
-    "titulo": "Desenvolvimento do setor de construção e data centers em Santa Catarina",
-    "ids": [
-     "e63055db75c2"
-    ]
-   },
-   {
-    "titulo": "Relações diplomáticas e diálogo entre o Brasil e a União Europeia",
-    "ids": [
-     "5ceb25213245"
-    ]
-   },
-   {
-    "titulo": "Indicações e nomeações para cargos ministeriais e governamentais",
-    "ids": [
-     "3dcf8a3901fb"
-    ]
-   },
-   {
-    "titulo": "Tendências de mercado, consumo e diversificação de portfólio de marcas",
-    "ids": [
-     "f10526130bc1",
-     "a40867728aa6"
-    ]
-   },
-   {
-    "titulo": "Redução no preço do querosene de aviação anunciada pela Petrobras",
-    "ids": [
-     "b5b376dc4290"
-    ]
-   },
-   {
-    "titulo": "Mudanças tributárias e migração para o regime do Lucro Real",
-    "ids": [
-     "8ce2da79e7a5"
-    ]
-   },
-   {
-    "titulo": "Perspectivas e análises de analistas para empresas latino-americanas",
+    "titulo": "Da WEG à Petrobras: as empresas da América Latina no radar de analistas para 2027",
     "ids": [
      "1503bd26b979"
     ]
    },
    {
-    "titulo": "Crescimento econômico e atração de investimentos em municípios mineiros",
+    "titulo": "Avaliação de ministérios permite oferta de 29 blocos marítimos de petróleo no Nordeste",
+    "ids": [
+     "308bb928e2a8"
+    ]
+   },
+   {
+    "titulo": "Por que marcas decidiram diversificar portfólio apostando no segmento de tranças em 2026",
+    "ids": [
+     "f10526130bc1"
+    ]
+   },
+   {
+    "titulo": "Quanto as empresas deixam de ganhar por falta de itens específicos para consumidor negro",
+    "ids": [
+     "a40867728aa6"
+    ]
+   },
+   {
+    "titulo": "Após 81 anos de história, ONU passa a ser comandada por uma mulher pela primeira vez",
+    "ids": [
+     "df32f6427ad8"
+    ]
+   },
+   {
+    "titulo": "Jornadas de até 12 horas por dia: como CEOs tentam equilibrar trabalho e vida pessoal",
+    "ids": [
+     "121d7d52124c"
+    ]
+   },
+   {
+    "titulo": "Milei diz que será reeleito sem abandonar austeridade fiscal e rejeita 'populismo'",
+    "ids": [
+     "3b3415a37429"
+    ]
+   },
+   {
+    "titulo": "Trump ameaça aplicar tarifa de 35% sobre veículos e peças automotivas canadenses",
+    "ids": [
+     "5749ead0fcaa"
+    ]
+   },
+   {
+    "titulo": "Rio inicia 2027 com mais de 46 mil clientes sem luz; Copacabana lidera",
+    "ids": [
+     "1366b51cf965"
+    ]
+   },
+   {
+    "titulo": "Ex-presidente do Panamá é condenado em caso de corrupção envolvendo a Odebrecht",
+    "ids": [
+     "b0200fc79590"
+    ]
+   },
+   {
+    "titulo": "Vendas da BYD no exterior crescem 76% e ultrapassam 1,8 milhão pela primeira vez",
+    "ids": [
+     "da134306c090"
+    ]
+   },
+   {
+    "titulo": "Trump diz que não há ‘nada iminente’ sobre o Irã em meio a temores com novos ataques",
+    "ids": [
+     "3dcfb47004ac"
+    ]
+   },
+   {
+    "titulo": "Como municípios mineiros atraíram R$ 56 bilhões em investimentos privados em 2026",
     "ids": [
      "b2f99b873450"
     ]
    },
    {
-    "titulo": "Bolão que apostou R$ 11 milhões na Mega da Virada ganha R$ 294 mil",
+    "titulo": "Petrobras anuncia redução do preço do querosene de aviação a partir desta sexta-feira",
     "ids": [
-     "07c8856198e3"
+     "b5b376dc4290"
     ]
    },
    {
-    "titulo": "Ganhador da Mega da Virada nunca buscou R$ 162 milhões; veja o destino do dinheiro",
+    "titulo": "Cuba reconhece que fabricava drones 'defensivos' em local bombardeado pelos EUA",
     "ids": [
-     "d5278d8603f7"
+     "fbc35915cebc"
     ]
    },
    {
-    "titulo": "Bolões da Mega da Virada ganham até R$ 1,3 milhão além da sena; entenda a conta",
+    "titulo": "O fim dos incentivos e a migração em massa para o Lucro Real em 2026",
     "ids": [
-     "923f958aa381"
+     "8ce2da79e7a5"
     ]
    },
    {
-    "titulo": "Mega da Virada 2026: de R$ 1,3 milhão a R$ 129 milhões, veja quanto leva cada cota",
+    "titulo": "Escolas de elite dos EUA emitem dívida para modernizar campus e atrair alunos ricos",
     "ids": [
-     "3e2620288e43"
+     "1923d0015009"
     ]
    },
    {
-    "titulo": "Mega-Sena volta na terça com prêmio de R$ 3,5 milhões; entenda a nova divisão",
+    "titulo": "Estímulos do governo esbarram em dívidas e não impulsionam o consumo",
     "ids": [
-     "ef9da43a80f9"
+     "2a1415f0e372"
     ]
    },
    {
-    "titulo": "Bolão de São Bernardo leva R$ 129 milhões na Mega da Virada; veja valor da cota",
+    "titulo": "LISTA: veja os 10 carros de até R$ 200 mil com os maiores porta-malas",
     "ids": [
-     "593a19aa1587"
+     "c5f7a21157fa"
     ]
    },
    {
-    "titulo": "Quina da Mega da Virada: veja quantas apostas foram premiadas em cada estado",
+    "titulo": "IPVA 2027: calendário já está disponível em 21 estados; veja datas e quais têm desconto",
     "ids": [
-     "bec55978452b"
+     "88d6918c4f51"
     ]
    },
    {
-    "titulo": "Mega da Virada tem dezena sorteada pela 1ª vez na história; veja quais nunca saíram",
+    "titulo": "Ano novo, regras novas: o que muda para MEIs, pequenas empresas, autônomos e quem quer se aposentar",
     "ids": [
-     "c82017537906"
+     "9772412fbece"
     ]
    },
    {
-    "titulo": "Mega da Virada 2026: confira os números sorteados; sete apostas ganharam",
+    "titulo": "China anuncia que tomará medidas contra EUA após proibição de carros chineses até 2042",
     "ids": [
-     "983b50e21718"
+     "1dc065a29a87"
     ]
    },
    {
-    "titulo": "Os erros que podem fazer o ganhador de R$ 1 bilhão da Mega da Virada ficar pobre",
+    "titulo": "Bolsa Família 2027: veja as datas de pagamento de janeiro e o calendário completo",
     "ids": [
-     "ecb884a6a53b"
+     "940489a60279"
     ]
    },
    {
-    "titulo": "'Rei do Bolão' que organizou R$ 60 milhões em apostas ganha Mega da Virada e divide R$ 130 milhões",
+    "titulo": "Calendário BPC/Loas janeiro 2027: veja datas de pagamento",
     "ids": [
-     "83ca0665547e"
+     "00982c55cefa"
     ]
    },
    {
-    "titulo": "Mega da Virada 2026: que horas será o sorteio nesta sexta-feira?",
+    "titulo": "Simples Nacional muda em 2027: veja as novas regras para empresas",
     "ids": [
-     "333db515698b"
+     "10c3f10fabae"
+    ]
+   },
+   {
+    "titulo": "Grandes bancos perdem valor de mercado na B3 em 2026, mas Itaú destoa",
+    "ids": [
+     "8e02f5ecec71"
+    ]
+   },
+   {
+    "titulo": "Construtora de SC prevê faturar R$ 300 milhões com obras de data centers",
+    "ids": [
+     "e63055db75c2"
+    ]
+   },
+   {
+    "titulo": "Após governo dar início a processo de reciprocidade, UE diz que continuará dialogando com o Brasil",
+    "ids": [
+     "5ceb25213245"
     ]
    }
   ],
@@ -1017,7 +1172,7 @@
      "Vetos presidenciais serão analisados em sessão conjunta do Congresso."
     ],
     "enquadramentos": {},
-    "usado_em": 1798826414.1646285
+    "usado_em": 1798867766.2367306
    },
    "8f6bf24aa05a945c": {
     "resumo": "A Petrobras reduziu em 20,9% o preço médio de venda do Querosene de Aviação (QAV) para as distribuidoras, representando uma queda de R$ 1,41 por litro. Os novos valores entram em vigor nesta sexta-feira. Segundo a empresa, a precificação segue fórmula paramétrica prevista em contrato para garantir previsibilidade ao mercado.",
@@ -1115,86 +1270,82 @@
     ],
     "enquadramentos": {},
     "usado_em": 1798846159.8545156
+   },
+   "32a25979b071e64c": {
+    "resumo": "O ano de 2027 traz mudanças importantes para os Microempreendedores Individuais (MEIs), incluindo novas regras, aumento da contribuição mensal e reajuste gradual no teto de faturamento. A contribuição do INSS e os novos tributos da Reforma Tributária, como o IBS e a CBS, elevam os valores mensais das guias de pagamento conforme a categoria. Além disso, o limite de faturamento anual passará para R$ 110 mil em 2027 e R$ 140 mil em 2028. Veículos também mencionam um perdão automático de dívidas para milhões de MEIs.",
+    "pontos": [
+     "Aumento da contribuição mensal do MEI a partir de janeiro de 2027.",
+     "Reajuste do teto de faturamento anual para R$ 110 mil em 2027.",
+     "Inclusão de tributos da Reforma Tributária (IBS e CBS) nas guias."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798867766.2367287
+   },
+   "64e94540f6c341b5": {
+    "resumo": "O sorteio da Mega da Virada 2026 pagou um prêmio total de mais de R$ 905 milhões para sete apostas vencedoras que acertaram as seis dezenas sorteadas. Cada ganhador vai receber cerca de R$ 129,3 milhões, sendo seis apostas na modalidade bolão e uma aposta simples registrada em Maceió. Especialistas alertam que vencedores de prêmios bilionários podem perder grandes fortunas devido a decisões financeiras equivocadas, como investimentos de risco ou estilo de vida insustentável.",
+    "pontos": [
+     "Sete apostas acertaram as seis dezenas da Mega da Virada 2026.",
+     "Prêmio por aposta vencedora é de cerca de R$ 129,3 milhões.",
+     "Especialistas alertam sobre riscos de perda de fortunas por má gestão financeira."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798867766.2367322
    }
   }
  },
  "ciencia": {
-  "chave": "53ece80adf771896",
+  "chave": "26c8b26aebeba77c",
   "grupos": [
    {
-    "titulo": "Sancionamento da LDO de 2027",
+    "titulo": "Ataques dos EUA e de Israel contra o Irã",
     "ids": [
-     "4ac23a309b92",
-     "9df8c0000bcb",
-     "9651ef7f2669"
+     "6f6a5867c154",
+     "cc889b46f80a",
+     "8cc1889bb39c",
+     "a8ad27ffa0d7",
+     "1ebbcf384438",
+     "a6df5a4ad40c",
+     "f702b9e8b8e4",
+     "e70498d8194b",
+     "cb1f46181887",
+     "95419aa55aa8"
     ]
    },
    {
-    "titulo": "Explosões no Irã e retirada de funcionários do Reino Unido",
+    "titulo": "Relatório de inteligência dos EUA sobre guerra química e biológica do Irã",
     "ids": [
-     "b6e7d3b25eab",
-     "506b58c6897a"
+     "9d30080cf1b2"
     ]
    },
    {
-    "titulo": "Desabamento em festa de Réveillon em Salvador",
+    "titulo": "Estoques de armas dos EUA após combates contra o Irã",
     "ids": [
-     "9e09d251595d"
+     "c3ef0d691ff0"
     ]
    },
    {
-    "titulo": "Anthropic admite compartilhamento indevido de dados de usuários",
+    "titulo": "Anthropic admite compartilhamento indevido de dados de usuários do Claude",
     "ids": [
      "ae0fd666b4c7",
      "953292800cf8"
     ]
    },
    {
-    "titulo": "Alerta do ChatGPT sobre ameaça leva a investigação policial em MT",
+    "titulo": "Alerta do ChatGPT leva polícia a investigar homem em Mato Grosso",
     "ids": [
      "0b798c0bbbb0"
     ]
    },
    {
-    "titulo": "Possível acesso de hacker a gravações e conversas do Plaud",
+    "titulo": "Possível acesso de hacker a gravações e conversas do Plaud AI",
     "ids": [
      "51d23a277cd2"
     ]
    },
    {
-    "titulo": "Cuba comenta destino de drones após ataque dos EUA",
-    "ids": [
-     "2a83fcda76d6"
-    ]
-   },
-   {
-    "titulo": "Polêmica sobre proibição de bicicletas elétricas no Espírito Santo",
-    "ids": [
-     "363e8fad9aff"
-    ]
-   },
-   {
-    "titulo": "Palmeiras anuncia o retorno de Raphael Veiga",
-    "ids": [
-     "0cb1dbc5936b"
-    ]
-   },
-   {
-    "titulo": "Meteoro cruza os céus de São Paulo e Rio de Janeiro",
+    "titulo": "Meteoro cruza céus de São Paulo e Rio de Janeiro",
     "ids": [
      "04267b30c29e"
-    ]
-   },
-   {
-    "titulo": "Declarações do novo governador do Espírito Santo sobre segurança",
-    "ids": [
-     "4ef27e62bf94"
-    ]
-   },
-   {
-    "titulo": "Negociação entre São Paulo e Vasco por Adson é cancelada",
-    "ids": [
-     "735e3201fae8"
     ]
    },
    {
@@ -1204,19 +1355,13 @@
     ]
    },
    {
-    "titulo": "EUA aprovam novas restrições a chips para a China",
+    "titulo": "Novas restrições dos EUA a chips para a China",
     "ids": [
      "9b3b08adc6b9"
     ]
    },
    {
-    "titulo": "Enterro do goleiro Diógenes em Santos",
-    "ids": [
-     "45be41aabd3d"
-    ]
-   },
-   {
-    "titulo": "Demonstrações dos robôs Optimus da Tesla",
+    "titulo": "Robôs Optimus da Tesla em novos vídeos",
     "ids": [
      "0024d21fadd4"
     ]
@@ -1228,79 +1373,79 @@
     ]
    },
    {
-    "titulo": "Apelo do Papa Leão XIV por limites para IA e proibição de armas autônomas",
+    "titulo": "Papa Leão XIV pede limites para inteligência artificial e armas autônomas",
     "ids": [
      "3250a60a518d"
     ]
    },
    {
-    "titulo": "Calendário de estreias e lançamentos para 2027",
+    "titulo": "Calendário de grandes estreias do entretenimento para 2027",
     "ids": [
      "93d68b2bae93"
     ]
    },
    {
-    "titulo": "Declaração de desenvolvedor da Microsoft sobre IA na engenharia de software",
+    "titulo": "Declarações sobre o impacto da inteligência artificial na engenharia de software",
     "ids": [
      "2d5fdb83631c"
     ]
    },
    {
-    "titulo": "Aumento de preços da linha Pixel 11 pelo Google",
+    "titulo": "Google aumenta preços da linha Pixel 11",
     "ids": [
      "4db02d5414d5"
     ]
    },
    {
-    "titulo": "Estudo sobre o impacto de detritos bacterianos em células",
+    "titulo": "Estudo sobre detritos bacterianos e relógios celulares",
     "ids": [
      "c963a1607a6f"
     ]
    },
    {
-    "titulo": "Proposta de lei na China para controlar riscos extremos da IA",
+    "titulo": "China propõe lei para controlar riscos extremos de IA",
     "ids": [
      "dffbfd24f9fc"
     ]
    },
    {
-    "titulo": "Livro sobre as mulheres na computação da NSA",
+    "titulo": "Livro aborda mulheres da computação na NSA",
     "ids": [
      "b37f8985f987"
     ]
    },
    {
-    "titulo": "Lançamento do trailer da segunda temporada de Ahsoka",
+    "titulo": "Lançamento do trailer completo da segunda temporada de Ahsoka",
     "ids": [
      "2a237d265509"
     ]
    },
    {
-    "titulo": "Obras clássicas entram em domínio público",
+    "titulo": "Obras clássicas entram em domínio público no início do ano",
     "ids": [
      "8ae0750b5fdb"
     ]
    },
    {
-    "titulo": "Novas leis tecnológicas para 2027",
+    "titulo": "Novas leis de tecnologia em vigor em 2027",
     "ids": [
      "c6fd94d5401c"
     ]
    },
    {
-    "titulo": "Expectativas para a feira CES 2027",
+    "titulo": "Expectativas para a feira de tecnologia CES 2027",
     "ids": [
      "6d2175c5a0f0"
     ]
    },
    {
-    "titulo": "Descoberta sobre espécie pré-histórica de lula",
+    "titulo": "Descoberta sobre lula pré-histórica",
     "ids": [
      "a50bf715e48b"
     ]
    },
    {
-    "titulo": "Balanço das tendências e sinais de desaceleração na IA física",
+    "titulo": "Balanço e tendências da inteligência artificial física",
     "ids": [
      "b9e991443f39"
     ]
@@ -1312,13 +1457,13 @@
     ]
    },
    {
-    "titulo": "Impacto das tempestades na Califórnia e adiamento do Desfile das Rosas",
+    "titulo": "Tempestades na Califórnia e adiamento da Parada das Rosas",
     "ids": [
      "0cb1bc3a7bb9"
     ]
    },
    {
-    "titulo": "Instabilidade no app e site da Caixa durante a Mega da Virada",
+    "titulo": "Instabilidade no app e site da Caixa durante apostas da Mega da Virada",
     "ids": [
      "2fbff5e85855"
     ]
@@ -1330,21 +1475,25 @@
     ]
    },
    {
-    "titulo": "Oferta e promoções de produtos de áudio e vídeo na Amazon",
+    "titulo": "Oferta do headset JBL Quantum 100M2 na Amazon",
     "ids": [
-     "68af639f3bad",
-     "f9448c6a3b98",
-     "7d4e115926a4"
+     "68af639f3bad"
     ]
    },
    {
-    "titulo": "Lei do Alerta Pri para envio de avisos sobre pessoas desaparecidas",
+    "titulo": "Sanção da Lei do Alerta Pri para pessoas desaparecidas",
     "ids": [
      "b61255f63486"
     ]
    },
    {
-    "titulo": "Crescimento do navegador Firefox impulsionado por regras da UE",
+    "titulo": "Oferta da Smart TV TCL QLED de 55 polegadas na Amazon",
+    "ids": [
+     "f9448c6a3b98"
+    ]
+   },
+   {
+    "titulo": "Crescimento do navegador Firefox com regras da União Europeia",
     "ids": [
      "5996d0d6cb6e"
     ]
@@ -1356,25 +1505,31 @@
     ]
    },
    {
-    "titulo": "Guia de escolha de caixas de som JBL",
+    "titulo": "Oferta dos fones Galaxy Buds 3 FE na Amazon",
+    "ids": [
+     "7d4e115926a4"
+    ]
+   },
+   {
+    "titulo": "Guia de caixas de som Bluetooth da JBL",
     "ids": [
      "e22eef2bdb4c"
     ]
    },
    {
-    "titulo": "Estudo confirma que pães indígenas antigos eram feitos por humanos",
+    "titulo": "Estudo arqueológico sobre pães indígenas e fungos",
     "ids": [
      "32b8cd412efe"
     ]
    },
    {
-    "titulo": "Retrospectiva de arte e tecnologia do ano de 2026",
+    "titulo": "Retrospectiva de 2026 em arte no The Verge",
     "ids": [
      "df54759295f0"
     ]
    },
    {
-    "titulo": "Destaques e reportagens mais lidas da Pesquisa FAPESP em 2026",
+    "titulo": "Retrospectiva das reportagens mais lidas da Pesquisa FAPESP",
     "ids": [
      "88b0f2b5e74b"
     ]
@@ -1386,44 +1541,44 @@
     ]
    },
    {
-    "titulo": "Impacto energético e polêmicas sobre novos data centers de IA",
+    "titulo": "Impacto energético de data center da Meta em Luisiana",
     "ids": [
      "c6effd7a310e"
     ]
    },
    {
-    "titulo": "Avaliação e desempenho do Mercedes-AMG GT 55",
+    "titulo": "Avaliação do Mercedes-AMG GT 55 2027",
     "ids": [
      "f457474579d2"
     ]
    },
    {
-    "titulo": "Acusações de treinamento indevido do Grok da xAI com tecnologia da Anthropic",
+    "titulo": "Acusações de treinamento indevido do Grok com tecnologia da Anthropic",
     "ids": [
      "0960f02c2cf3",
      "68d4cefd3b57"
     ]
    },
    {
-    "titulo": "Iniciativas de Copenhague para transporte marítimo limpo",
+    "titulo": "Caminhos de Copenhague para o transporte marítimo limpo",
     "ids": [
      "ab9d27f1a042"
     ]
    },
    {
-    "titulo": "Sanção da Lei do Streaming no Brasil",
+    "titulo": "Sanção da Lei do Streaming no Brasil com novo tributo e cota nacional",
     "ids": [
      "38a1c9bc14c1"
     ]
    },
    {
-    "titulo": "Dicas de segurança para proteção de celulares em festas de Réveillon",
+    "titulo": "Dicas de segurança para proteção de celulares no Réveillon",
     "ids": [
      "ae0bcad2864e"
     ]
    },
    {
-    "titulo": "Análise estatística sobre risco de morte em bateristas",
+    "titulo": "Análise estatística sobre risco de morte de bateristas",
     "ids": [
      "94bb679db670"
     ]
@@ -1435,49 +1590,49 @@
     ]
    },
    {
-    "titulo": "Homologação de novo fone de ouvido da Samsung no Brasil",
+    "titulo": "Samsung homologa novo fone de ouvido Galaxy Buds Active no Brasil",
     "ids": [
      "6e61c647daa0"
     ]
    },
    {
-    "titulo": "Promoção de Smart TV LG QNED com Mini LED",
+    "titulo": "Promoção de Smart TV LG QNED com Mini LED de 85 polegadas",
     "ids": [
      "986eba6f7427"
     ]
    },
    {
-    "titulo": "Coletânea de entrevistas da Pesquisa FAPESP em 2026",
+    "titulo": "Retrospectiva das principais entrevistas publicadas pela Pesquisa FAPESP em 2026",
     "ids": [
      "3864d589a127"
     ]
    },
    {
-    "titulo": "Desafios e custos enfrentados por empresas de gadgets inteligentes em 2026",
+    "titulo": "Balanço sobre problemas em gadgets inteligentes em 2026",
     "ids": [
      "5b91923a499a"
     ]
    },
    {
-    "titulo": "Desculpas de diretor da Meta após declarações polêmicas sobre humanos e IA",
+    "titulo": "Diretor da Meta pede desculpas após declarações sobre humanos e IA",
     "ids": [
      "44e1ef574fb6"
     ]
    },
    {
-    "titulo": "Mercados de previsão e disputas judiciais em 2026",
+    "titulo": "Decisões judiciais sobre mercados de previsão e apostas esportivas",
     "ids": [
      "35bd4104f821"
     ]
    },
    {
-    "titulo": "Google afirma que hacker acessou códigos de dois modelos de IA",
+    "titulo": "Google afirma que hacker acessou códigos de modelos de IA",
     "ids": [
      "fe1c560f0577"
     ]
    },
    {
-    "titulo": "Profissão do futuro centrada em treinamento de implantes neurais",
+    "titulo": "Profissões do futuro e treinamento de implantes neurais",
     "ids": [
      "443f8329e5c1"
     ]
@@ -1489,13 +1644,13 @@
     ]
    },
    {
-    "titulo": "Divulgação das 10 tecnologias inovadoras de 2027 pela MIT Technology Review",
+    "titulo": "Anúncio das 10 tecnologias inovadoras de 2027 pela MIT Technology Review",
     "ids": [
      "fe37c7b9686b"
     ]
    },
    {
-    "titulo": "Retrospectiva com as notícias mais inusitadas de 2026",
+    "titulo": "Retrospectiva em vídeo com notícias inusitadas de 2026",
     "ids": [
      "d3aaaeb7c3f1"
     ]
@@ -1703,7 +1858,7 @@
      "A prática de destilação é proibida pelos termos da Anthropic, mas amplamente discutida no setor."
     ],
     "enquadramentos": {},
-    "usado_em": 1798846166.9324527
+    "usado_em": 1798867791.7401054
    },
    "fcfebac21d065152": {
     "resumo": "O FBI está investigando um ataque cibernético ao Google ocorrido nos dias 24 e 25 de dezembro, que permitiu a hackers obterem códigos dos modelos de IA Gemini 4 Hydrogen e Carbon. O Google afirmou que o invasor explorou credenciais de funcionários em um ambiente de testes na nuvem, mas garantiu que não houve manipulação de modelos ou roubo de dados de usuários. A extensão do que foi roubado, incluindo os pesos dos modelos, ainda não foi totalmente esclarecida, gerando preocupações sobre segurança.",
@@ -1754,6 +1909,16 @@
     ],
     "enquadramentos": {},
     "usado_em": 1798766282.5589695
+   },
+   "f4816901b5f0fd4c": {
+    "resumo": "A Anthropic admitiu que compartilhou inadvertidamente dados de usuários do Claude com a Sift, uma empresa terceirizada de prevenção de fraudes, por mais de dois anos. As informações enviadas incluíam títulos de conversas, projetos, artefatos, endereços de páginas web e, em alguns casos, dados de localização de dispositivos móveis. A empresa reconheceu que os dados não deveriam ter sido enviados e informou que está trabalhando com a Sift para excluir todas as informações compartilhadas. O episódio levanta preocupações sobre a privacidade dos usuários e ocorre após a remoção de ferramentas de rastreamento de dispositivos pela companhia.",
+    "pontos": [
+     "Anthropic compartilhou dados de usuários do Claude com a Sift por mais de dois anos.",
+     "Dados incluíam títulos de conversas, arquivos e localização de usuários de aplicativos móveis.",
+     "A empresa admitiu o erro e trabalha para apagar as informações enviadas."
+    ],
+    "enquadramentos": {},
+    "usado_em": 1798867791.740103
    }
   }
  },
@@ -2075,7 +2240,7 @@
      "Elon Musk minimizou o uso e afirmou que a questão foi resolvida rapidamente."
     ],
     "enquadramentos": {},
-    "usado_em": 1798846170.5872297
+    "usado_em": 1798867791.7472079
    },
    "75558aa660da5278": {
     "resumo": "Empresas de infraestrutura de IA e neoclouds enfrentam desafios financeiros e tumultos em 2027. A Nvidia apoiou fortemente essas empresas compradoras de seus chips, mas a relação complexa envolve investimentos, fornecimento e concorrência com grandes hyperscalers. Além disso, surgiram escândalos envolvendo desvio de chips para a China e preocupações regulatórias. Paralelamente, empresas de dispositivos inteligentes também cometeram erros que prejudicaram os consumidores.",
@@ -2091,34 +2256,41 @@
   }
  },
  "carros": {
-  "chave": "5fdc440c7d9f5f92",
+  "chave": "5a9b51c6e5333de7",
   "grupos": [
    {
-    "titulo": "Volvo",
+    "titulo": "Posição correta ao dirigir e regulagem de bancos e retrovisores",
     "ids": [
+     "b722d31955c5"
+    ]
+   },
+   {
+    "titulo": "Notícias sobre a Volvo",
+    "ids": [
+     "0f3a7fd27a3a",
      "e58ba4d02f13"
     ]
    },
    {
-    "titulo": "Omoda QQ no Brasil",
+    "titulo": "Omoda QQ terá duas versões no Brasil",
     "ids": [
      "f39edfebf38f"
     ]
    },
    {
-    "titulo": "Carros Clássicos",
+    "titulo": "Notícias sobre carros clássicos",
     "ids": [
      "cc22bb55791d"
     ]
    },
    {
-    "titulo": "Testes de Carros",
+    "titulo": "Testes de carros",
     "ids": [
      "980c0c403ad9"
     ]
    },
    {
-    "titulo": "Carros híbridos mais econômicos de 2026",
+    "titulo": "Carros híbridos mais econômicos testados em 2026",
     "ids": [
      "e0ce623f8ede"
     ]
@@ -2126,23 +2298,23 @@
    {
     "titulo": "Serviços automotivos",
     "ids": [
-     "383043af96a9"
+     "5ef0c49acb15"
     ]
    },
    {
-    "titulo": "MG4",
+    "titulo": "Notícias sobre o MG4",
     "ids": [
      "664049b4b74c"
     ]
    },
    {
-    "titulo": "Carros a combustão mais econômicos de 2026",
+    "titulo": "Carros a combustão mais econômicos testados em 2026",
     "ids": [
      "28cb228a4bc9"
     ]
    },
    {
-    "titulo": "Planos da BYD para 2027",
+    "titulo": "Novidades da BYD para 2027 no Brasil",
     "ids": [
      "855112c428a9"
     ]
@@ -2154,7 +2326,7 @@
     ]
    },
    {
-    "titulo": "Latin NCAP",
+    "titulo": "Resultados do Latin NCAP",
     "ids": [
      "ceeb04f084d0"
     ]
@@ -2168,7 +2340,7 @@
     ]
    },
    {
-    "titulo": "Carros elétricos",
+    "titulo": "Notícias sobre carros elétricos",
     "ids": [
      "836299e6f96f",
      "1423f1971757",
@@ -2177,31 +2349,31 @@
     ]
    },
    {
-    "titulo": "Vendas de carros chineses em dezembro",
+    "titulo": "Participação de carros chineses entre os mais vendidos",
     "ids": [
      "d4cb4466e789"
     ]
    },
    {
-    "titulo": "Picape Grande",
+    "titulo": "Notícias sobre picapes grandes",
     "ids": [
      "3bce08c2569c"
     ]
    },
    {
-    "titulo": "Carros mais silenciosos de 2026",
+    "titulo": "Carros mais silenciosos testados em 2026",
     "ids": [
      "9ab9b550a3ff"
     ]
    },
    {
-    "titulo": "Chegada de marcas chinesas ao Brasil",
+    "titulo": "Chegada de novas marcas chinesas ao Brasil",
     "ids": [
      "7f3964670515"
     ]
    },
    {
-    "titulo": "Lei dos EUA que proíbe carros chineses e retaliação da China",
+    "titulo": "Lei nos EUA que proíbe venda de carros chineses e reação da China",
     "ids": [
      "6f54dd218c14",
      "1dc065a29a87",
@@ -2209,7 +2381,7 @@
     ]
    },
    {
-    "titulo": "Lançamentos de carros no Brasil para 2027",
+    "titulo": "Lançamentos de carros mais aguardados para 2027",
     "ids": [
      "fa2ed1dfc816",
      "8d80c021b722",
@@ -2218,13 +2390,7 @@
     ]
    },
    {
-    "titulo": "Jetour",
-    "ids": [
-     "1c555229bf53"
-    ]
-   },
-   {
-    "titulo": "Cuidados ao abastecer o tanque do carro",
+    "titulo": "Cuidados ao completar o tanque de combustível",
     "ids": [
      "42c88a4b6f03"
     ]
@@ -2236,49 +2402,43 @@
     ]
    },
    {
-    "titulo": "Mitsubishi Triton Savana",
+    "titulo": "Avaliação da nova Mitsubishi Triton Savana",
     "ids": [
      "8a5d164e0b17"
     ]
    },
    {
-    "titulo": "Carros isentos de IPVA por tempo de uso em 2027",
+    "titulo": "Carros usados que deixam de pagar IPVA em 2027",
     "ids": [
      "3b7455d99e88"
     ]
    },
    {
-    "titulo": "Geely compra participação em fábrica da Volvo",
-    "ids": [
-     "c7ab7cd1e147"
-    ]
-   },
-   {
-    "titulo": "Carros mais rápidos testados em 2026",
+    "titulo": "Carros mais rápidos testados pelo Motor1 em 2026",
     "ids": [
      "1eed0ad3b1b9"
     ]
    },
    {
-    "titulo": "Nova moto 250 da Royal Enfield para 2027",
+    "titulo": "Planos da Royal Enfield para nova moto 250 no Brasil",
     "ids": [
      "dce48b5a2d9b"
     ]
    },
    {
-    "titulo": "Nissan Frontier PRO PHEV",
+    "titulo": "Avaliação da Nissan Frontier PRO PHEV",
     "ids": [
      "bc0a15b7a889"
     ]
    },
    {
-    "titulo": "Atualizações na linha 350 da Royal Enfield",
+    "titulo": "Atualizações na linha de motos da Royal Enfield",
     "ids": [
      "3aad22005bb0"
     ]
    },
    {
-    "titulo": "Estreia do Denza Z na China",
+    "titulo": "Lançamento e preços do Denza Z na China",
     "ids": [
      "f3906441ae8f"
     ]
@@ -2422,7 +2582,7 @@
      "Arrecadação dividida igualmente entre estado e municípios, além do Fundeb."
     ],
     "enquadramentos": {},
-    "usado_em": 1798846173.0020728
+    "usado_em": 1798867797.7081444
    },
    "03efa5faa1bb2fe3": {
     "resumo": "O mercado automotivo brasileiro prepara uma série de lançamentos aguardados para 2027, incluindo novas picapes, SUVs e veículos eletrificados. Entre os destaques estão a picape Volkswagen Tukan produzida no Paraná, a nova geração da Amarok vinda da Argentina e modelos híbridos e elétricos de marcas como BYD, Chevrolet, Toyota e Renault. As novidades visam disputar diferentes segmentos, desde compactos até picapes e utilitários esportivos.",
@@ -2432,172 +2592,185 @@
      "Chegada de novos modelos eletrificados e híbridos flex nacionais e importados."
     ],
     "enquadramentos": {},
-    "usado_em": 1798846173.002075
+    "usado_em": 1798867797.7081456
    }
   }
  },
  "politica": {
-  "chave": "9a9f5ca576b7c76a",
+  "chave": "df5d50bcdaed851f",
   "grupos": [
    {
-    "titulo": "Ataques dos EUA e de Israel contra o Irã",
+    "titulo": "Casos jurídicos cotidianos e direitos do consumidor",
     "ids": [
-     "0016f42221da",
-     "9aa6e4a6d231",
-     "e4347cbc3151",
-     "54d2766ae4a5",
-     "99781a20b1a9",
+     "d808d518db46",
+     "f37ec5088143",
+     "00ce303031fd",
+     "195bf280b856",
+     "614945f06608",
+     "0810f45f919b",
+     "eaf558a286ec",
+     "b4609e05472d",
+     "d119d12a15ac",
+     "7182d89a1ec9"
+    ]
+   },
+   {
+    "titulo": "Liderança e conjuntura da oposição no Brasil",
+    "ids": [
+     "c64124ba8055",
+     "c1b3ae105cbc"
+    ]
+   },
+   {
+    "titulo": "Negociações políticas e relação entre Executivo e Congresso no governo Lula",
+    "ids": [
+     "ac424e7a9b80",
+     "3792f17e7649",
+     "ee23fd1729d8",
+     "3d71f79753e7",
+     "2b2454bd4fa8",
+     "ae4c31f98071"
+    ]
+   },
+   {
+    "titulo": "Turismo e patrimônio histórico em Serro",
+    "ids": [
+     "44a7df87cf8c"
+    ]
+   },
+   {
+    "titulo": "Ataque militar dos EUA e de Israel contra o Irã",
+    "ids": [
+     "81ad091371d6",
+     "13b4d0512480",
+     "e1fd8646d403",
+     "85429494ea99",
+     "7b1f85cdb65a",
+     "a144ef982c2e",
+     "094cebdcd971",
+     "bcfc99e8f72f",
+     "3e43c0c882a8",
+     "57b8b230c844"
+    ]
+   },
+   {
+    "titulo": "Expectativas para governadores e cenário político estadual",
+    "ids": [
+     "8df54a108b46",
+     "e79eb5f7cc7f"
+    ]
+   },
+   {
+    "titulo": "Transição e gestão na administração pública do Rio de Janeiro",
+    "ids": [
+     "ef56766f879b",
+     "0cd592ca42c6",
+     "3aecde1e9407"
+    ]
+   },
+   {
+    "titulo": "Presença internacional e preparativos para a posse do presidente Lula",
+    "ids": [
+     "4b8ed1e67636",
+     "20c506c28e3f",
+     "bbc3acfa7cf7"
+    ]
+   },
+   {
+    "titulo": "Posicionamentos e declarações políticas de aliados",
+    "ids": [
+     "4a3087b1364c"
+    ]
+   },
+   {
+    "titulo": "Relações diplomáticas dos EUA com Cuba e Venezuela",
+    "ids": [
+     "e6eef3778ec8",
      "083b994ccaef"
     ]
    },
    {
-    "titulo": "Ferrovia Norte-Sul é concluída após mais de 35 anos",
+    "titulo": "Notícias gerais de São Paulo",
     "ids": [
-     "e45ff2fba7d5"
+     "29440692a352",
+     "96b8064085e2",
+     "6950fd2b3a14",
+     "9453cae2e00b",
+     "9ae96aba22cd",
+     "053df045be2f",
+     "e8b18f621125"
     ]
    },
    {
-    "titulo": "Record Brasília comemora 1 milhão de seguidores com fã de 7 anos",
+    "titulo": "Riscos à saúde associados ao uso de máscaras de LED",
+    "ids": [
+     "fdb60507404b"
+    ]
+   },
+   {
+    "titulo": "Esportes e conquistas de equipes brasileiras",
+    "ids": [
+     "63e016bc5f8a"
+    ]
+   },
+   {
+    "titulo": "Comemorações e repercussão de seguidores da RECORD Brasília",
     "ids": [
      "51ddb55f3fd0",
      "54a4567ae009"
     ]
    },
    {
-    "titulo": "Decreto do GDF exonera comissionados e reorganiza governo",
-    "ids": [
-     "0cd592ca42c6",
-     "3aecde1e9407",
-     "1baf9b764b55"
-    ]
-   },
-   {
-    "titulo": "Famílias aproveitam o Lago Paranoá no primeiro dia de 2027",
+    "titulo": "Comemorações de Ano Novo e lazer em Brasília",
     "ids": [
      "8b1e8597e210",
-     "5937895b6f3a"
+     "5937895b6f3a",
+     "1e1bd5c19619",
+     "f06c69780dde"
     ]
    },
    {
-    "titulo": "Dicas e curiosidades sobre culinária e história",
+    "titulo": "Proposta de Fux para alterações no regimento do STF",
     "ids": [
-     "25e6ad2d5ed0",
-     "f4d9b66e1ebd",
-     "1797cd8c0b3f",
-     "9f8985ac2b2d",
-     "b5dbfc53c1a6",
-     "924dbdace8f8"
+     "7d9ed275ece5",
+     "607abbf6e695",
+     "06dc08245f30",
+     "ef622df64154",
+     "d20e68472ae1"
     ]
    },
    {
-    "titulo": "Crescimento global do antissemitismo em 2026",
+    "titulo": "Mudanças e nomeações na equipe ministerial do governo",
     "ids": [
-     "c88c11e54428"
+     "224b46ac1685",
+     "9e53ced3ec72",
+     "b427e592fad2",
+     "da49d1049b1d",
+     "8c99a027866f",
+     "08e51e7369b3",
+     "e5528fda63d7"
     ]
    },
    {
-    "titulo": "Prisão de piloto de lancha na morte de goleiro do Santos",
+    "titulo": "Financiamento empresarial e investimentos públicos",
     "ids": [
-     "5d68d8ade4da",
-     "c23ea285b48e",
-     "09539d580082"
+     "7855813b0934"
     ]
    },
    {
-    "titulo": "Apreensão de objetos cortantes no Réveillon da Esplanada",
+    "titulo": "Segurança pública e atuação de autoridades estaduais",
     "ids": [
-     "1e1bd5c19619"
+     "4ef27e62bf94"
     ]
    },
    {
-    "titulo": "Novas regras para o crédito rotativo do cartão de crédito",
+    "titulo": "Análise de sistemas bibliotecários internacionais",
     "ids": [
-     "32356cc35135"
+     "c82173d13186"
     ]
    },
    {
-    "titulo": "Articulação política e medidas do governo Lula",
-    "ids": [
-     "1aebb3656903",
-     "ae4c31f98071",
-     "ae9aff54ee94",
-     "e9b5692862dd"
-    ]
-   },
-   {
-    "titulo": "Punições e regras para o descarte de lixo em veículos",
-    "ids": [
-     "b6c9462b3505"
-    ]
-   },
-   {
-    "titulo": "Programa A Força do Agro",
-    "ids": [
-     "08ef9a5748be"
-    ]
-   },
-   {
-    "titulo": "Notícias de São Paulo",
-    "ids": [
-     "9453cae2e00b",
-     "9ae96aba22cd",
-     "053df045be2f",
-     "e8b18f621125",
-     "e352e28b32e5"
-    ]
-   },
-   {
-    "titulo": "Alertas de tempestades e Defesa Civil em Minas Gerais e no Brasil",
-    "ids": [
-     "0cef326ac85a",
-     "3ea045cdbba8",
-     "6e0703d09ede",
-     "91bc0eddf7b9"
-    ]
-   },
-   {
-    "titulo": "Apuração do CNJ sobre atuação de Sergio Moro e prisões",
-    "ids": [
-     "98234874b545",
-     "9e4b8fc83631"
-    ]
-   },
-   {
-    "titulo": "Fidelidade partidária na Câmara dos Deputados",
-    "ids": [
-     "3d71f79753e7"
-    ]
-   },
-   {
-    "titulo": "Comemorações de Ano Novo na Esplanada dos Ministérios",
-    "ids": [
-     "f06c69780dde",
-     "0e981210abd0",
-     "e0f1b4ff6ebd"
-    ]
-   },
-   {
-    "titulo": "Críticas de parlamentares a vetos e escolhas de Lula",
-    "ids": [
-     "ac4fa2c4b089",
-     "b427e592fad2"
-    ]
-   },
-   {
-    "titulo": "Recaptura de Lindemberg Alves, assassino de Eloá",
-    "ids": [
-     "c8d65f9f0e67",
-     "5c80567c79c0"
-    ]
-   },
-   {
-    "titulo": "Entrada em vigor do novo salário-paternidade",
-    "ids": [
-     "9b8ce577c86e"
-    ]
-   },
-   {
-    "titulo": "Acidente e internação de trabalhador na montagem da posse presidencial",
+    "titulo": "Acidente durante a montagem da estrutura para a posse presidencial",
     "ids": [
      "4cd1e5e01421",
      "329175ceb7cb",
@@ -2605,219 +2778,176 @@
     ]
    },
    {
-    "titulo": "Balanço do lixo recolhido no Réveillon do Rio de Janeiro",
+    "titulo": "Desafios econômicos e perspectivas para o governo federal",
     "ids": [
-     "1287c1a586f3"
-    ]
-   },
-   {
-    "titulo": "Desaparecimento de jovens em Cidade Ocidental",
-    "ids": [
-     "6bf9dd6d23c9"
-    ]
-   },
-   {
-    "titulo": "Tentativa de fuga na Penitenciária II da Papuda",
-    "ids": [
-     "d0e3ed9c8ecd"
-    ]
-   },
-   {
-    "titulo": "Aumento de taxa ambiental em Ubatuba",
-    "ids": [
-     "bcea828965c7"
-    ]
-   },
-   {
-    "titulo": "Cotação do Bitcoin",
-    "ids": [
-     "bcec782ffb5f"
-    ]
-   },
-   {
-    "titulo": "Propostas de Luiz Fux para mudanças no STF",
-    "ids": [
-     "7d9ed275ece5",
-     "607abbf6e695",
-     "06dc08245f30",
-     "d20e68472ae1",
-     "ef622df64154"
-    ]
-   },
-   {
-    "titulo": "Mudanças na Secretaria Nacional de Política sobre Drogas",
-    "ids": [
-     "224b46ac1685"
-    ]
-   },
-   {
-    "titulo": "Confirmações de presença na posse do presidente Lula",
-    "ids": [
-     "bbc3acfa7cf7"
-    ]
-   },
-   {
-    "titulo": "Enchentes e impacto do El Niño no Paraguai",
-    "ids": [
-     "bf5f13a4aa9c"
-    ]
-   },
-   {
-    "titulo": "Segurança e desafios políticos para governadores e mandatos",
-    "ids": [
-     "4ef27e62bf94",
-     "e79eb5f7cc7f",
-     "c1d6997f3cd2",
-     "86ff548e6551"
-    ]
-   },
-   {
-    "titulo": "Bibliotecas australianas e inspirações para o Brasil",
-    "ids": [
-     "c82173d13186"
-    ]
-   },
-   {
-    "titulo": "Desistência de Bráulio Borges na equipe econômica",
-    "ids": [
-     "9e53ced3ec72"
-    ]
-   },
-   {
-    "titulo": "Pesquisa Datafolha sobre o pessimismo dos brasileiros",
-    "ids": [
+     "86ff548e6551",
      "4a433a840831"
     ]
    },
    {
-    "titulo": "Humor e cultura pop com o personagem Reels da Silva",
+    "titulo": "Balanço de presentes diplomáticos recebidos pelo presidente",
+    "ids": [
+     "c6d3c1cd49c0"
+    ]
+   },
+   {
+    "titulo": "Humor e sátira política nas redes sociais",
     "ids": [
      "6c8ae0ffccb0"
     ]
    },
    {
-    "titulo": "Articulações na Polícia Rodoviária Federal para o novo governo",
+    "titulo": "Articulação de cargos e equipes na Polícia Rodoviária Federal",
     "ids": [
      "387dd8182f57"
     ]
    },
    {
-    "titulo": "Demissões na cúpula da segurança pública do DF",
-    "ids": [
-     "93cf4cdb4112"
-    ]
-   },
-   {
-    "titulo": "Pedido de inclusão de chefes de facções no indulto de Natal",
+    "titulo": "Pedidos judiciais sobre indultos e o decreto de Natal",
     "ids": [
      "c922deb17534"
     ]
    },
    {
-    "titulo": "Disputa pela Mesa Diretora e articulações no Congresso",
+    "titulo": "Mudanças na composição do Senado para a nova legislatura",
     "ids": [
-     "c1b3ae105cbc",
-     "131c679466be"
-    ]
-   },
-   {
-    "titulo": "Perspectivas e desafios da direita no Congresso para 2027",
-    "ids": [
-     "da49d1049b1d",
-     "8c99a027866f",
-     "13dd812c4ebd",
      "cdc179547795",
-     "16bf24b9ddba",
-     "6f26ffc710ef",
      "b696180efe13"
     ]
    },
    {
-    "titulo": "Daniel Vorcaro recebe alta hospitalar em Brasília",
+    "titulo": "Projetos e prioridades da oposição no Congresso",
+    "ids": [
+     "16bf24b9ddba",
+     "6f26ffc710ef"
+    ]
+   },
+   {
+    "titulo": "Previsões astrológicas e horóscopo diário",
+    "ids": [
+     "e800bbfa4327"
+    ]
+   },
+   {
+    "titulo": "Internação hospitalar e saúde do empresário Daniel Vorcaro",
     "ids": [
      "6450a88ff275",
      "1113ab82d1d6"
     ]
    },
    {
-    "titulo": "Análise e otimismo político para o quarto mandato de Lula",
+    "titulo": "Mensagens motivacionais sobre inspiração para o novo ano",
     "ids": [
-     "fa231473635f",
-     "3a33940fb767"
+     "fa231473635f"
     ]
    },
    {
-    "titulo": "Indicação de advogado para o Ministério da Justiça",
-    "ids": [
-     "08e51e7369b3"
-    ]
-   },
-   {
-    "titulo": "Movimentações partidárias e filiações no Congresso",
-    "ids": [
-     "c5dba2d6a8a6"
-    ]
-   },
-   {
-    "titulo": "Gleisi Hoffmann revela tratamento de tumor no intestino",
+    "titulo": "Cirurgia e tratamento de saúde da deputada Gleisi Hoffmann",
     "ids": [
      "ab1a20899388",
-     "102be6d96d4c",
      "1d3f3d0394a8"
     ]
    },
    {
-    "titulo": "Substituto de Marina Silva no Ministério do Meio Ambiente",
-    "ids": [
-     "e5528fda63d7"
-    ]
-   },
-   {
-    "titulo": "Mensagem de fim de ano do presidente do STF, Edson Fachin",
+    "titulo": "Pronunciamentos e diretrizes do Poder Judiciário",
     "ids": [
      "c9807b95cc1c"
     ]
    },
    {
-    "titulo": "Criação de comissão para reforma do Judiciário",
+    "titulo": "Disputas políticas e composição de mesas no Senado",
+    "ids": [
+     "131c679466be"
+    ]
+   },
+   {
+    "titulo": "Criação de comissão para a reforma do Judiciário",
     "ids": [
      "b8f9c45131d4"
     ]
    },
    {
-    "titulo": "Sistema split payment de tributos e comparações internacionais",
+    "titulo": "Decisões sobre tributação de combustíveis e manutenção de benefícios",
     "ids": [
-     "373ae83776fb"
+     "ae9aff54ee94"
     ]
    },
    {
-    "titulo": "Presentes recebidos pelo presidente Lula em seu mandato",
-    "ids": [
-     "c6d3c1cd49c0"
-    ]
-   },
-   {
-    "titulo": "STJ nega pedido de retorno de líder do PCC a hospital psiquiátrico",
+    "titulo": "Negativa de recursos judiciais para transferência de líderes criminosos",
     "ids": [
      "9dafac2f528e"
     ]
    },
    {
-    "titulo": "Lula veta regra que permitia a ex-parlamentares manter controle sobre emendas",
+    "titulo": "Inmet emite alerta amarelo de tempestade para 12 estados; veja as cidades",
     "ids": [
-     "50daa1e3414f"
+     "6e0703d09ede"
     ]
    },
    {
-    "titulo": "O retorno do financiamento empresarial: por que dizer sim, mas com regras claras",
+    "titulo": "Defesa Civil emite alerta severo de chuvas intensas em Santa Catarina; veja as cidades",
     "ids": [
-     "7855813b0934"
+     "ba621440a848"
     ]
    },
    {
-    "titulo": "PT terá os maiores orçamentos em 2027, mas Centrão ficará com ministérios mais recheados de emendas",
+    "titulo": "Previsão do tempo hoje para São Miguel dos Milagres (AL): Muitas nuvens durante o dia; chuva isolada à noite",
     "ids": [
-     "2b2454bd4fa8"
+     "f80bf4cd2ae1"
+    ]
+   },
+   {
+    "titulo": "Previsão do tempo hoje para Vitória (ES): Muitas nuvens, com máxima de 31°C",
+    "ids": [
+     "1173b2fcf3a5"
+    ]
+   },
+   {
+    "titulo": "Previsão do tempo hoje em Campos do Jordão (SP)",
+    "ids": [
+     "774dda3cbc91"
+    ]
+   },
+   {
+    "titulo": "Previsão do tempo hoje para Parnaíba (PI): Muitas nuvens de manhã e à noite; poucas nuvens à tarde",
+    "ids": [
+     "130718817fce"
+    ]
+   },
+   {
+    "titulo": "Previsão do tempo hoje para Cabo Frio (RJ): Muitas nuvens de manhã e à noite; chuva isolada à tarde",
+    "ids": [
+     "c60aa0eaab7b"
+    ]
+   },
+   {
+    "titulo": "Previsão do tempo hoje para Santarém (PA): Muitas nuvens, com máxima de 37°C",
+    "ids": [
+     "0efba5fc9e7c"
+    ]
+   },
+   {
+    "titulo": "Previsão do tempo hoje para Parintins (AM): Muitas nuvens com chuva isolada, com máxima de 36°C",
+    "ids": [
+     "053a9863e776"
+    ]
+   },
+   {
+    "titulo": "Previsão do tempo hoje para Ouro Preto (MG): Claro de manhã; poucas nuvens à tarde e à noite",
+    "ids": [
+     "c5a9b7e61632"
+    ]
+   },
+   {
+    "titulo": "Previsão do tempo hoje em Paraty (RJ)",
+    "ids": [
+     "27b1585f6012"
+    ]
+   },
+   {
+    "titulo": "Previsão do tempo hoje em Porto Seguro (BA)",
+    "ids": [
+     "99dcdb47a93b"
     ]
    }
   ],
@@ -3813,7 +3943,7 @@
      "d20e68472ae1": "Apresenta a medida em tópicos objetivos, detalhando os sete pontos principais da proposta enviada a Edson Fachin.",
      "ef622df64154": "Destaca o histórico recente de disputas internas no STF, citando o atrito entre Fux e Flávio Dino."
     },
-    "usado_em": 1798846189.154724
+    "usado_em": 1798867815.8273373
    },
    "f35ed4a5b94eab43": {
     "resumo": "Estados Unidos e Israel realizaram novos ataques contra o Irã nesta sexta-feira. A ofensiva incluiu bombardeios em cidades como Mashhad e Teerã, gerando explosões e danos materiais. O governo iraniano prometeu responder à agressão, enquanto líderes internacionais reagiram aos ataques.",
@@ -3842,7 +3972,7 @@
      "329175ceb7cb": "Apresenta apenas a manchete informando a internação do trabalhador.",
      "91733f679b64": "Foca nos detalhes do atendimento de primeiros socorros e na programação oficial da cerimônia de posse."
     },
-    "usado_em": 1798846189.154727
+    "usado_em": 1798867815.8273392
    },
    "a56d6ca6128a9a49": {
     "resumo": "Políticos de destaque e aliados históricos do governo falharam em se eleger para o Senado nas eleições de outubro de 2026. O PL consolidou a maior bancada da casa para a nova legislatura, fortalecendo a oposição. Muitos derrotados buscam acomodação em cargos no Poder Executivo.",
@@ -3933,7 +4063,7 @@
      "6450a88ff275": "Detalha a alta hospitalar e relembra o histórico das prisões e investigações envolvendo o banqueiro.",
      "1113ab82d1d6": "Enfatiza o retorno do empresário à Papudinha e a continuidade das dores relatadas pela defesa."
     },
-    "usado_em": 1798846189.1547287
+    "usado_em": 1798867815.8273416
    },
    "0a0d368579713849": {
     "resumo": "A Justiça do Rio de Janeiro manteve a prisão preventiva do piloto da lancha envolvida no acidente que resultou na morte de quatro pessoas, incluindo o goleiro Diógenes Vinícius, em Búzios. O condutor é investigado por homicídio doloso e negligência em medidas de segurança.",
@@ -3960,6 +4090,89 @@
      "9e4b8fc83631": "Foca nos questionamentos políticos sobre a motivação real da apuração aberta pelo órgão de controle."
     },
     "usado_em": 1798846189.1547291
+   },
+   "cb21bc2cbc458fe5": {
+    "resumo": "O governo federal registrou um recorde no pagamento de emendas parlamentares em 2026, atingindo R$ 46,12 bilhões, impulsionado pelo avanço do Congresso sobre o Orçamento. Enquanto isso, o arranjo político para 2027 mostra que o PT comandará ministérios com maiores orçamentos, ao passo que partidos do Centrão ficarão com pastas mais dependentes de emendas. Em paralelo, levantamentos apontam o comportamento das bancadas na Câmara, destacando a fidelidade do PCdoB e divergências pontuais na oposição.",
+    "pontos": [
+     "Pagamento de emendas parlamentares bateu recorde em 2026 com R$ 46,12 bilhões.",
+     "Ministérios do PT concentrarão os maiores orçamentos em 2027, enquanto o Centrão liderará pastas com mais emendas.",
+     "O PCdoB superou o PT em fidelidade ao governo em termos de orientações seguidas na Câmara entre 2023 e 2026."
+    ],
+    "enquadramentos": {
+     "3792f17e7649": "Foca na pauta legislativa e judicial prevista para o início de 2027.",
+     "ee23fd1729d8": "Enfatiza o volume recorde de recursos repassados pelo governo ao Legislativo e detalha o funcionamento das emendas.",
+     "3d71f79753e7": "Analisa o alinhamento partidário na Câmara, destacando a fidelidade do PCdoB em relação ao PT e dissidências na oposição.",
+     "2b2454bd4fa8": "Enquadra a distribuição da Esplanada em 2027 apontando a divisão entre o controle orçamentário petista e as pastas de emendas do Centrão."
+    },
+    "usado_em": 1798867815.8273351
+   },
+   "359ee38de7e5598e": {
+    "resumo": "O início do novo mandato presidencial é marcado por ajustes e nomeações na equipe ministerial, incluindo a recusa de Marta Machado em permanecer na Secretaria de Política sobre Drogas e a desistência do economista Bráulio Borges de integrar a equipe econômica. Além disso, o cenário traz debates sobre a representatividade de gênero nas indicações futuras para tribunais superiores e a transição no Ministério do Meio Ambiente, onde Jorge Viana sucederá Marina Silva com promessas de continuidade.",
+    "pontos": [
+     "Marta Machado recusou permanecer na Secretaria sobre Drogas e indicou Michele dos Ramos.",
+     "Bráulio Borges desistiu de cargo na Fazenda para focar no doutorado e cobrou ajuste fiscal.",
+     "Lula terá diversas indicações para tribunais superiores com cobranças por maior igualdade de gênero."
+    ],
+    "enquadramentos": {
+     "224b46ac1685": "Destaca os bastidores das nomeações no Ministério da Justiça e a escolha de mulheres para secretarias.",
+     "9e53ced3ec72": "Foca na recusa de cargo econômico por motivos acadêmicos e aproveita para detalhar cobranças e projeções de ajuste fiscal.",
+     "da49d1049b1d": "Enquadra as futuras vagas em tribunais superiores como um teste para a diversidade de gênero e representatividade na Justiça.",
+     "e5528fda63d7": "Aborda a transição na pasta ambiental, contrapondo a saída de Marina Silva com as declarações de seu sucessor, Jorge Viana."
+    },
+    "usado_em": 1798867815.8273385
+   },
+   "5ecf4534151d39e2": {
+    "resumo": "A administração pública estadual do Rio de Janeiro passa por momentos de transição e gestão intensa. O presidente do Tribunal de Justiça, Ricardo Couto, encerra sua passagem marcada por acúmulo de funções executivas, desafios com chuvas e auditorias, ao mesmo tempo em que ocorrem movimentações políticas e administrativas no Distrito Federal.",
+    "pontos": [
+     "Ricardo Couto encerra gestão como governador interino do Rio de Janeiro após atuar de forma acumulada com o Judiciário.",
+     "O período foi marcado por auditorias, desafios com chuvas intensas e rusgas com sucessores políticos.",
+     "O Distrito Federal registra movimentações administrativas com exonerações e nomeações de secretários."
+    ],
+    "enquadramentos": {
+     "ef56766f879b": "Retrata o desgaste e os desafios de um magistrado acumulando o comando do Executivo fluminense em meio a crises e auditorias.",
+     "0cd592ca42c6": "Foca puramente no ato administrativo de exoneração de cargos comissionados no GDF.",
+     "3aecde1e9407": "Registra de forma direta a nomeação de novos secretários no governo distrital."
+    },
+    "usado_em": 1798867815.8273387
+   },
+   "83c83f2e09654388": {
+    "resumo": "A oposição e a articulação no Congresso Nacional enfrentam divisões internas, especialmente no PL. Enquanto parlamentares criticam a postura de Luiz Philippe de Orleans e Bragança na disputa pela presidência da Câmara contra Hugo Motta, o partido lida com alas pragmáticas e ideológicas e desafios de liderança.",
+    "pontos": [
+     "Deputados do PL criticam a atuação de Luiz Philippe de Orleans e Bragança em sua candidatura à presidência da Câmara.",
+     "A disputa expõe divisões entre alas pragmáticas e ideológicas dentro do partido de oposição.",
+     "Hugo Motta desponta como favorito e busca apoios amplos, inclusive entre parlamentares da oposição."
+    ],
+    "enquadramentos": {
+     "c64124ba8055": "Aponta ameaças à liderança oposicionista decorrentes do fim de mandato e distância geográfica.",
+     "c1b3ae105cbc": "Exponencia as fissuras internas do PL na disputa pela Mesa Diretora da Câmara e critica a apatia de candidatos alternativos."
+    },
+    "usado_em": 1798867815.8273404
+   },
+   "9e5f8e741f47b7c3": {
+    "resumo": "Os preparativos para a posse presidencial reúnem dezenas de países e organismos internacionais, destacando-se o envio de representantes de alto nível pela China e pela Rússia, que integram o Brics com o Brasil. Em contrapartida, os Estados Unidos enviarão uma delegação de segundo escalão liderada por Juan Pablo Segura, o que é visto por diplomatas como um sinal de diálogo positivo após conversas bilaterais.",
+    "pontos": [
+     "China e Rússia enviarão representantes de nível superior ao dos Estados Unidos para a posse presidencial.",
+     "Os EUA serão representados por Juan Pablo Segura e pelo novo embaixador após articulação diplomática.",
+     "Mais de 130 países e dezenas de organismos internacionais confirmaram presença no evento."
+    ],
+    "enquadramentos": {
+     "4b8ed1e67636": "Destaca o alinhamento geopolítico com potências do Brics e avalia o nível da representação norte-americana na posse.",
+     "20c506c28e3f": "Enfatiza a ampla adesão internacional com números expressivos de delegações presentes."
+    },
+    "usado_em": 1798867815.8273406
+   },
+   "928f49f326248289": {
+    "resumo": "Pesquisa Datafolha revelou que o pessimismo dos brasileiros em relação ao ano de 2027 atingiu o maior patamar da série histórica, com alta na porcentagem de pessoas que preveem piora na situação pessoal e geral. Apesar disso, o otimismo permanece elevado entre eleitores governistas e faixas de menor renda, tendo como principais metas financeiras a economia de recursos e o empreendedorismo.",
+    "pontos": [
+     "Pessimismo com o novo ano bateu recorde na série histórica do Datafolha.",
+     "A expectativa positiva é maior entre eleitores do atual governo e parcelas de menor renda.",
+     "Economizar dinheiro e buscar empreendedorismo são as principais metas apontadas pelos brasileiros para o período."
+    ],
+    "enquadramentos": {
+     "86ff548e6551": "Aborda de forma panorâmica os desafios futuros da gestão federal.",
+     "4a433a840831": "Utiliza dados de sondagem de opinião para evidenciar o recorde de pessimismo e o contraste de expectativas entre diferentes eleitorados."
+    },
+    "usado_em": 1798867815.8273408
    }
   }
  }
